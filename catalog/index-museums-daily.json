@@ -166,5 +166,167 @@
   "museum": "Philadelphia Museum of Art",
   "gallery": "Philadelphia Museum of Art",
   "added": "2026-11-19"
+ },
+ {
+  "shard": "accademiafirenze-0000",
+  "museum": "Galleria dell'Accademia (Florence)",
+  "gallery": "Galleria dell'Accademia",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "accademiavenezia-0000",
+  "museum": "Gallerie dell'Accademia (Venice)",
+  "gallery": "Gallerie dell'Accademia",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "ambrosiana-0000",
+  "museum": "Pinacoteca Ambrosiana (Milan)",
+  "gallery": "Pinacoteca Ambrosiana",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "borghese-0000",
+  "museum": "Galleria Borghese (Rome)",
+  "gallery": "Galleria Borghese",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "brera-0000",
+  "museum": "Pinacoteca di Brera (Milan)",
+  "gallery": "Pinacoteca di Brera",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "capitoline-0000",
+  "museum": "Capitoline Museums (Rome)",
+  "gallery": "Capitoline Museums",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "capodimonte-0000",
+  "museum": "Museo di Capodimonte (Naples)",
+  "gallery": "Museo di Capodimonte",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "carrara-0000",
+  "museum": "Accademia Carrara (Bergamo)",
+  "gallery": "Accademia Carrara",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "castelvecchio-0000",
+  "museum": "Castelvecchio Museum (Verona)",
+  "gallery": "Castelvecchio Museum",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "correr-0000",
+  "museum": "Museo Correr (Venice)",
+  "gallery": "Museo Correr",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "doriapamphilj-0000",
+  "museum": "Galleria Doria Pamphilj (Rome)",
+  "gallery": "Galleria Doria Pamphilj",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "ducale-0000",
+  "museum": "Doge's Palace (Venice)",
+  "gallery": "Doge's Palace",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "galleriemilano-0000",
+  "museum": "Gallerie d'Italia, Milan",
+  "gallery": "Gallerie d'Italia - Milan",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "gammilano-0000",
+  "museum": "Galleria d'arte moderna di Milano",
+  "gallery": "Galleria d'arte moderna di Milano",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "gnaa-0000",
+  "museum": "Galleria Nazionale d'Arte Antica (Palazzo Barberini + Palazzo Corsini, Rome)",
+  "gallery": "Galleria Nazionale d'Arte Antica",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "gnamrome-0000",
+  "museum": "Galleria Nazionale d'Arte Moderna e Contemporanea (Rome)",
+  "gallery": "Galleria Nazionale d'Arte Moderna e Contemporanea di Roma",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "parma-0000",
+  "museum": "Galleria nazionale di Parma (Pilotta)",
+  "gallery": "Galleria nazionale di Parma",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "pinacotecabologna-0000",
+  "museum": "Pinacoteca Nazionale di Bologna",
+  "gallery": "Pinacoteca Nazionale di Bologna",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "pitti-0000",
+  "museum": "Palazzo Pitti (Palatine Gallery + Gallery of Modern Art, Florence)",
+  "gallery": "Palazzo Pitti",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "poldipezzoli-0000",
+  "museum": "Museo Poldi Pezzoli (Milan)",
+  "gallery": "Museo Poldi Pezzoli",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "rezzonico-0000",
+  "museum": "Ca' Rezzonico (Venice)",
+  "gallery": "Ca' Rezzonico",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "sabauda-0000",
+  "museum": "Galleria Sabauda (Turin)",
+  "gallery": "Galleria Sabauda",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "sanmarco-0000",
+  "museum": "Museum of San Marco (Florence)",
+  "gallery": "Museum of San Marco",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "siena-0000",
+  "museum": "Pinacoteca Nazionale di Siena",
+  "gallery": "Pinacoteca Nazionale di Siena",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "stradanuova-0000",
+  "museum": "Musei di Strada Nuova (Palazzo Rosso, Bianco, Tursi, Genoa)",
+  "gallery": "Musei di Strada Nuova",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "tosio-0000",
+  "museum": "Pinacoteca Tosio Martinengo (Brescia)",
+  "gallery": "Tosio Martinengo Gallery",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "umbria-0000",
+  "museum": "Galleria Nazionale dell'Umbria (Perugia)",
+  "gallery": "National Gallery of Umbria",
+  "added": "2026-11-28"
  }
 ]
