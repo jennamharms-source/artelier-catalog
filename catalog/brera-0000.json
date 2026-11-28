@@ -2780,27 +2780,6 @@
   "artist_wikidata_id": "Q3810216"
  },
  {
-  "title": "Head of Christ",
-  "artist": "Leonardo da Vinci",
-  "year": "1494",
-  "medium": "Painting",
-  "gallery": "Pinacoteca di Brera",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%2C_testa_di_cristo%2C_1494_circa%2C_pinacoteca_di_brera.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo%2C_testa_di_cristo%2C_1494_circa%2C_pinacoteca_di_brera.jpg",
-  "source_key": "wikidata:Q3985169",
-  "same_as": [
-   "commons:Leonardo, testa di cristo, 1494 circa, pinacoteca di brera.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-auto-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "Italy",
-  "title_language": "en",
-  "artist_death_year": 1519,
-  "artist_wikidata_id": "Q762"
- },
- {
   "title": "The Adoration of the Magi",
   "artist": "Lorenzo Costa",
   "year": "1505",

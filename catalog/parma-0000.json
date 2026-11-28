@@ -852,28 +852,6 @@
   "artist_wikidata_id": "Q3219465"
  },
  {
-  "title": "Head of a Woman",
-  "artist": "Leonardo da Vinci",
-  "year": "1500s",
-  "medium": "Painting",
-  "gallery": "Galleria nazionale di Parma",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lascapigliata.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Lascapigliata.jpg",
-  "source_key": "wikidata:Q797902",
-  "same_as": [
-   "commons:Lascapigliata.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-100-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "Italy",
-  "title_language": "en",
-  "artist_death_year": 1519,
-  "inventory_number": "362",
-  "artist_wikidata_id": "Q762"
- },
- {
   "title": "Turkish Slave",
   "artist": "Parmigianino",
   "year": "1533",
