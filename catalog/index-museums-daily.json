@@ -412,5 +412,269 @@
   "museum": "Musée Hyacinthe-Rigaud (Perpignan)",
   "gallery": "Musée Hyacinthe-Rigaud",
   "added": "2026-11-28"
+ },
+ {
+  "shard": "conde-0000",
+  "museum": "Condé Museum",
+  "gallery": "Condé Museum",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "lille-0000",
+  "museum": "Palais des Beaux-Arts de Lille",
+  "gallery": "Palais des Beaux-Arts de Lille",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "reims-0000",
+  "museum": "Museum of Fine Arts of Reims",
+  "gallery": "Museum of Fine Arts of Reims",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "dijon-0000",
+  "museum": "Musée des Beaux-Arts de Dijon",
+  "gallery": "Musée des Beaux-Arts de Dijon",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "strasbourg-0000",
+  "museum": "Musée des Beaux-Arts de Strasbourg",
+  "gallery": "Musée des Beaux-Arts de Strasbourg",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "grenoble-0000",
+  "museum": "Museum of Grenoble",
+  "gallery": "Museum of Grenoble",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "besancon-0000",
+  "museum": "Musée des Beaux-Arts et d'Archéologie de Besançon",
+  "gallery": "Musée des Beaux-Arts et d'Archéologie de Besançon",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "magnin-0000",
+  "museum": "Musée Magnin",
+  "gallery": "Musée Magnin",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "brest-0000",
+  "museum": "Musée des Beaux-Arts de Brest",
+  "gallery": "Musée des Beaux-Arts de Brest",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "carcassonne-0000",
+  "museum": "Musée des Beaux-Arts de Carcassonne",
+  "gallery": "Musée des Beaux-Arts de Carcassonne",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "nantes-0000",
+  "museum": "Nantes Museum of Arts",
+  "gallery": "Nantes Museum of Arts",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "rouen-0000",
+  "museum": "Musée des Beaux-Arts de Rouen",
+  "gallery": "Musée des Beaux-Arts de Rouen",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "narbonne-0000",
+  "museum": "Musée d'art et d'histoire de Narbonne",
+  "gallery": "Musée d'art et d'histoire de Narbonne",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "mamcs-0000",
+  "museum": "Strasbourg Museum of Modern and Contemporary Art",
+  "gallery": "Strasbourg Museum of Modern and Contemporary Art",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "rennes-0000",
+  "museum": "Musée des Beaux-Arts de Rennes",
+  "gallery": "Musée des Beaux-Arts de Rennes",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "picardie-0000",
+  "museum": "Musée de Picardie",
+  "gallery": "Musée de Picardie",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "bemberg-0000",
+  "museum": "Fondation Bemberg",
+  "gallery": "Fondation Bemberg",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "quimper-0000",
+  "museum": "Musée des Beaux-Arts de Quimper",
+  "gallery": "Musée des Beaux-Arts de Quimper",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "unterlinden-0000",
+  "museum": "Unterlinden Museum",
+  "gallery": "Unterlinden Museum",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "saintbrieuc-0000",
+  "museum": "Musée d'art et d'histoire de Saint-Brieuc",
+  "gallery": "Musée d'art et d'histoire de Saint-Brieuc",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "nancy-0000",
+  "museum": "Museum of Fine Arts of Nancy",
+  "gallery": "Museum of Fine Arts of Nancy",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "fesch-0000",
+  "museum": "Musée Fesch",
+  "gallery": "Musée Fesch",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "valenciennes-0000",
+  "museum": "Musée des Beaux-Arts de Valenciennes",
+  "gallery": "Musée des Beaux-Arts de Valenciennes",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "muma-0000",
+  "museum": "MuMa Museum of modern art André Malraux",
+  "gallery": "MuMa Museum of modern art André Malraux",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "tours-0000",
+  "museum": "Musée des Beaux-Arts de Tours",
+  "gallery": "Musée des Beaux-Arts de Tours",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "orleans-0000",
+  "museum": "Musée des Beaux-Arts d'Orléans",
+  "gallery": "Musée des Beaux-Arts d'Orléans",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "toulon-0000",
+  "museum": "Musée d'Art de Toulon",
+  "gallery": "Musée d'Art de Toulon",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "mulhouse-0000",
+  "museum": "Musée des beaux-arts de Mulhouse",
+  "gallery": "Musée des beaux-arts de Mulhouse",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "angers-0000",
+  "museum": "Musée des Beaux-Arts d'Angers",
+  "gallery": "Musée des Beaux-Arts d'Angers",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "goya-0000",
+  "museum": "Goya Museum",
+  "gallery": "Goya Museum",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "caen-0000",
+  "museum": "Musée des Beaux-Arts de Caen",
+  "gallery": "Musée des Beaux-Arts de Caen",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "douai-0000",
+  "museum": "Musée de la Chartreuse de Douai",
+  "gallery": "Musée de la Chartreuse de Douai",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "vizille-0000",
+  "museum": "Museum of the French Revolution",
+  "gallery": "Museum of the French Revolution",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "salies-0000",
+  "museum": "Musée Salies",
+  "gallery": "Musée Salies",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "rabastens-0000",
+  "museum": "Musée du Pays rabastinois",
+  "gallery": "Musée du Pays rabastinois",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "gaillac-0000",
+  "museum": "Musée des Beaux-Arts de Gaillac",
+  "gallery": "Musée des Beaux-Arts de Gaillac",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "mnac-0000",
+  "museum": "Museu Nacional d'Art de Catalunya",
+  "gallery": "Museu Nacional d'Art de Catalunya",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "cordoba-0000",
+  "museum": "Museo de Bellas Artes de Córdoba",
+  "gallery": "Museo de Bellas Artes de Córdoba",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "balaguer-0000",
+  "museum": "Biblioteca Museu Víctor Balaguer",
+  "gallery": "Biblioteca Museu Víctor Balaguer",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "valencia-0000",
+  "museum": "Museu de Belles Arts de València",
+  "gallery": "Museu de Belles Arts de València",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "carmenthyssen-0000",
+  "museum": "Museo Carmen Thyssen Málaga",
+  "gallery": "Museo Carmen Thyssen Málaga",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "sevilla-0000",
+  "museum": "Museo de Bellas Artes de Sevilla",
+  "gallery": "Museo de Bellas Artes de Sevilla",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "bilbao-0000",
+  "museum": "Bilbao Fine Arts Museum",
+  "gallery": "Bilbao Fine Arts Museum",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "romerotorres-0000",
+  "museum": "Museo Julio Romero de Torres",
+  "gallery": "Museo Julio Romero de Torres",
+  "added": "2026-11-28"
  }
 ]
