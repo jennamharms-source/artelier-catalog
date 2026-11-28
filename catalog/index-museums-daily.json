@@ -676,5 +676,53 @@
   "museum": "Museo Julio Romero de Torres",
   "gallery": "Museo Julio Romero de Torres",
   "added": "2026-11-28"
+ },
+ {
+  "shard": "estense-0000",
+  "museum": "Galleria Estense",
+  "gallery": "Galleria Estense",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "sforzesco-0000",
+  "museum": "Pinacoteca del Castello Sforzesco",
+  "gallery": "Pinacoteca del Castello Sforzesco",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "naturamorta-0000",
+  "museum": "Museo della Natura Morta",
+  "gallery": "Museo della Natura Morta",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "cremona-0000",
+  "museum": "Museo Civico Ala Ponzone",
+  "gallery": "Museo Civico Ala Ponzone",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "querini-0000",
+  "museum": "Pinacoteca Querini Stampalia",
+  "gallery": "Pinacoteca Querini Stampalia",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "troyes-0000",
+  "museum": "Musée des Beaux-Arts de Troyes",
+  "gallery": "Musée des Beaux-Arts de Troyes",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "compiegne-0000",
+  "museum": "Château de Compiègne",
+  "gallery": "Château de Compiègne",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "chartres-0000",
+  "museum": "Musée des Beaux-Arts de Chartres",
+  "gallery": "Musée des Beaux-Arts de Chartres",
+  "added": "2026-11-28"
  }
 ]
