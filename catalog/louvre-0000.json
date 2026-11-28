@@ -2622,7 +2622,7 @@
   "artist": "Agnolo di Domenico del Mazziere",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Flagellation_du_Christ.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:La_Flagellation_du_Christ.jpg",
   "source_key": "wikidata:Q115673570",
@@ -2637,14 +2637,15 @@
   "title_language": "fr",
   "artist_death_year": 1513,
   "inventory_number": "Campana 424",
-  "artist_wikidata_id": "Q18217672"
+  "artist_wikidata_id": "Q18217672",
+  "city": "Avignon"
  },
  {
   "title": "Saint Léonard et saint Jacques",
   "artist": "Agnolo di Domenico del Mazziere",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agnolo_di_Domenico_del_Mazziere-Saints_L%C3%A9onard_et_Jacques.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Agnolo_di_Domenico_del_Mazziere-Saints_L%C3%A9onard_et_Jacques.jpg",
   "source_key": "wikidata:Q115671978",
@@ -2659,7 +2660,8 @@
   "title_language": "fr",
   "artist_death_year": 1513,
   "inventory_number": "Campana 413",
-  "artist_wikidata_id": "Q18217672"
+  "artist_wikidata_id": "Q18217672",
+  "city": "Avignon"
  },
  {
   "title": "Annunciation",
@@ -6318,7 +6320,7 @@
   "artist": "Ansano di Michele Ciampanti",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ansano_di_Michele_Ciampanti_-_La_Vierge.et_l%27Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ansano_di_Michele_Ciampanti_-_La_Vierge.et_l%27Enfant.jpg",
   "source_key": "wikidata:Q115674323",
@@ -6333,14 +6335,15 @@
   "title_language": "fr",
   "artist_death_year": 1532,
   "inventory_number": "Campana 254",
-  "artist_wikidata_id": "Q97571259"
+  "artist_wikidata_id": "Q97571259",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge et l'Enfant entre saint Jean Évangéliste, sainte Brigitte de Suède et deux anges",
   "artist": "Ansano di Michele Ciampanti",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ansano_di_Michele_Ciampanti_-_La_Vierge.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ansano_di_Michele_Ciampanti_-_La_Vierge.jpg",
   "source_key": "wikidata:Q115673201",
@@ -6355,7 +6358,8 @@
   "title_language": "fr",
   "artist_death_year": 1532,
   "inventory_number": "Campana 255",
-  "artist_wikidata_id": "Q97571259"
+  "artist_wikidata_id": "Q97571259",
+  "city": "Avignon"
  },
  {
   "title": "Standing Man Holding a Hat",
@@ -8122,7 +8126,7 @@
   "artist": "Antoniazzo Romano",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoniazzo_Romano_-_Navicella.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antoniazzo_Romano_-_Navicella.jpg",
   "source_key": "wikidata:Q115672917",
@@ -8137,14 +8141,15 @@
   "title_language": "fr",
   "artist_death_year": 1508,
   "inventory_number": "Campana 399",
-  "artist_wikidata_id": "Q598649"
+  "artist_wikidata_id": "Q598649",
+  "city": "Avignon"
  },
  {
   "title": "Saint Barthélemy",
   "artist": "Antonio Aleotti",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Aleotti_-_saint_Barthelemy.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Aleotti_-_saint_Barthelemy.jpg",
   "source_key": "wikidata:Q115675482",
@@ -8159,14 +8164,15 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "Campana 219",
-  "artist_wikidata_id": "Q3619156"
+  "artist_wikidata_id": "Q3619156",
+  "city": "Avignon"
  },
  {
   "title": "Saint Jean Évangéliste",
   "artist": "Antonio Aleotti",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Aleotti_-_saint_Jean.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Aleotti_-_saint_Jean.jpg",
   "source_key": "wikidata:Q115675845",
@@ -8181,14 +8187,15 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "Campana 239",
-  "artist_wikidata_id": "Q3619156"
+  "artist_wikidata_id": "Q3619156",
+  "city": "Avignon"
  },
  {
   "title": "Saint Laurent",
   "artist": "Antonio Aleotti",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Aleotti_-_saint_Laurent.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Aleotti_-_saint_Laurent.jpg",
   "source_key": "wikidata:Q115674193",
@@ -8203,14 +8210,15 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "Campana 220",
-  "artist_wikidata_id": "Q3619156"
+  "artist_wikidata_id": "Q3619156",
+  "city": "Avignon"
  },
  {
   "title": "Saint Nicolas",
   "artist": "Antonio Aleotti",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Aleotti_-_saint_Nicolas.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Aleotti_-_saint_Nicolas.jpg",
   "source_key": "wikidata:Q115674194",
@@ -8225,7 +8233,8 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "Campana 240",
-  "artist_wikidata_id": "Q3619156"
+  "artist_wikidata_id": "Q3619156",
+  "city": "Avignon"
  },
  {
   "title": "Mysteries of Christ's Passion",
@@ -8320,7 +8329,7 @@
   "artist": "Antonio Vivarini",
   "year": "1450",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vivarini_-_saints_P%C3%A9trone_et_Jacques.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vivarini_-_saints_P%C3%A9trone_et_Jacques.jpg",
   "source_key": "wikidata:Q115669982",
@@ -8335,7 +8344,8 @@
   "title_language": "fr",
   "artist_death_year": 1480,
   "inventory_number": "Campana 294",
-  "artist_wikidata_id": "Q935534"
+  "artist_wikidata_id": "Q935534",
+  "city": "Avignon"
  },
  {
   "title": "St. Louis of Toulouse",
@@ -9178,7 +9188,7 @@
   "artist": "Barnaba da Modena",
   "year": "14th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barnaba_da_Modena-La_Vierge_et_l%27enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Barnaba_da_Modena-La_Vierge_et_l%27enfant.jpg",
   "source_key": "wikidata:Q115670786",
@@ -9193,7 +9203,8 @@
   "title_language": "fr",
   "artist_death_year": 1386,
   "inventory_number": "Campana 65",
-  "artist_wikidata_id": "Q808410"
+  "artist_wikidata_id": "Q808410",
+  "city": "Avignon"
  },
  {
   "title": "Katharina von Gail",
@@ -9838,7 +9849,7 @@
   "artist": "Bartolommeo Bononi",
   "year": "1507",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bononi_-_Vierge_saint_Fran%C3%A7ois_et_saint_Ambroise.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bononi_-_Vierge_saint_Fran%C3%A7ois_et_saint_Ambroise.jpg",
   "source_key": "wikidata:Q115670793",
@@ -9853,7 +9864,8 @@
   "title_language": "fr",
   "artist_death_year": 1528,
   "inventory_number": "Campana 310",
-  "artist_wikidata_id": "Q4865531"
+  "artist_wikidata_id": "Q4865531",
+  "city": "Avignon"
  },
  {
   "title": "Saint Diego of Alcalá before the cross",
@@ -10124,7 +10136,7 @@
   "artist": "Benozzo Gozzoli",
   "year": "1450",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benozzo_Gozzoli%2C_Pala_di_Santa_Maria_Maddalena._Madonna_col_Bambino_e_angeli_tra_i_Santi_Giovanni_Battista%2C_Maria_Maddalena%2C_Agostino_e_Marta%2C_Predella_con_Beata_Fina_e_Santa_Maria_Maddalena%2C_Tempera_e_oro_su_tavola%2C_Avignone%2C_Mus%C3%A9e_du.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Benozzo_Gozzoli%2C_Pala_di_Santa_Maria_Maddalena._Madonna_col_Bambino_e_angeli_tra_i_Santi_Giovanni_Battista%2C_Maria_Maddalena%2C_Agostino_e_Marta%2C_Predella_con_Beata_Fina_e_Santa_Maria_Maddalena%2C_Tempera_e_oro_su_tavola%2C_Avignone%2C_Mus%C3%A9e_du.jpg",
   "source_key": "wikidata:Q115669965",
@@ -10139,7 +10151,8 @@
   "title_language": "fr",
   "artist_death_year": 1497,
   "inventory_number": "Campana 375",
-  "artist_wikidata_id": "Q248615"
+  "artist_wikidata_id": "Q248615",
+  "city": "Avignon"
  },
  {
   "title": "Triumph of St. Thomas Aquinas",
@@ -10212,7 +10225,7 @@
   "artist": "Benvenuto di Giovanni",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/BENVENUTO_DI_GIOVANNI_-_Saint_Jerome_Dans_Le_Desert.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:BENVENUTO_DI_GIOVANNI_-_Saint_Jerome_Dans_Le_Desert.jpg",
   "source_key": "wikidata:Q115668664",
@@ -10227,7 +10240,8 @@
   "title_language": "fr",
   "artist_death_year": 1518,
   "inventory_number": "Campana 266",
-  "artist_wikidata_id": "Q818396"
+  "artist_wikidata_id": "Q818396",
+  "city": "Avignon"
  },
  {
   "title": "Portrait of a Woman",
@@ -10278,7 +10292,7 @@
   "artist": "Bernardino Fungai",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernardino_Fungai_-_Vierge%2C_Enfant_et_deux_anges.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bernardino_Fungai_-_Vierge%2C_Enfant_et_deux_anges.jpg",
   "source_key": "wikidata:Q115673214",
@@ -10293,7 +10307,8 @@
   "title_language": "fr",
   "artist_death_year": 1516,
   "inventory_number": "Campana 340",
-  "artist_wikidata_id": "Q338410"
+  "artist_wikidata_id": "Q338410",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge pleurant le Christ mort",
@@ -10608,7 +10623,7 @@
   "artist": "Bernardo di Stefano Rosselli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bernardo_di_Stefano_Rosselli_-_La_mort_de_Procris.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Bernardo_di_Stefano_Rosselli_-_La_mort_de_Procris.jpg",
   "source_key": "wikidata:Q115671782",
@@ -10623,7 +10638,8 @@
   "title_language": "fr",
   "artist_death_year": 1526,
   "inventory_number": "Campana 131",
-  "artist_wikidata_id": "Q16532130"
+  "artist_wikidata_id": "Q16532130",
+  "city": "Avignon"
  },
  {
   "title": "Saint George dragged through the city of Diospolis",
@@ -11246,7 +11262,7 @@
   "artist": "Carlo Crivelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crivelli%2C_quattro_santi_di_avignone%2C_agostino.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Crivelli%2C_quattro_santi_di_avignone%2C_agostino.jpg",
   "source_key": "wikidata:Q115673448",
@@ -11261,14 +11277,15 @@
   "title_language": "fr",
   "artist_death_year": 1490,
   "inventory_number": "Campana 272",
-  "artist_wikidata_id": "Q348024"
+  "artist_wikidata_id": "Q348024",
+  "city": "Avignon"
  },
  {
   "title": "Saint Nicolas",
   "artist": "Carlo Crivelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crivelli%2C_quattro_santi_di_avignone%2C_nicola.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Crivelli%2C_quattro_santi_di_avignone%2C_nicola.jpg",
   "source_key": "wikidata:Q115672983",
@@ -11283,14 +11300,15 @@
   "title_language": "fr",
   "artist_death_year": 1490,
   "inventory_number": "Campana 272",
-  "artist_wikidata_id": "Q348024"
+  "artist_wikidata_id": "Q348024",
+  "city": "Avignon"
  },
  {
   "title": "Sainte Catherine de Sienne",
   "artist": "Carlo Crivelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlo_Crivelli_-_Saint_Catherine_of_Siena.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_-_Saint_Catherine_of_Siena.jpg",
   "source_key": "wikidata:Q115669858",
@@ -11305,14 +11323,15 @@
   "title_language": "fr",
   "artist_death_year": 1490,
   "inventory_number": "Campana 271",
-  "artist_wikidata_id": "Q348024"
+  "artist_wikidata_id": "Q348024",
+  "city": "Avignon"
  },
  {
   "title": "Sainte Lucie",
   "artist": "Carlo Crivelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crivelli%2C_quattro_santi_di_avignone%2C_lucia.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Crivelli%2C_quattro_santi_di_avignone%2C_lucia.jpg",
   "source_key": "wikidata:Q115674259",
@@ -11327,7 +11346,8 @@
   "title_language": "fr",
   "artist_death_year": 1490,
   "inventory_number": "Campana 271",
-  "artist_wikidata_id": "Q348024"
+  "artist_wikidata_id": "Q348024",
+  "city": "Avignon"
  },
  {
   "title": "The Angel of the Annunciation",
@@ -11664,7 +11684,7 @@
   "artist": "Cecco di Pietro",
   "year": "14th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecco_di_Pietro-Saint_Barth%C3%A9lemy.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Cecco_di_Pietro-Saint_Barth%C3%A9lemy.jpg",
   "source_key": "wikidata:Q115673259",
@@ -11679,14 +11699,15 @@
   "title_language": "fr",
   "artist_death_year": 1402,
   "inventory_number": "Campana 29",
-  "artist_wikidata_id": "Q2023906"
+  "artist_wikidata_id": "Q2023906",
+  "city": "Avignon"
  },
  {
   "title": "Saint Jean Baptiste",
   "artist": "Cecco di Pietro",
   "year": "14th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecco_di_Pietro-Saint_Jean-Baptiste.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Cecco_di_Pietro-Saint_Jean-Baptiste.jpg",
   "source_key": "wikidata:Q115673204",
@@ -11701,14 +11722,15 @@
   "title_language": "fr",
   "artist_death_year": 1402,
   "inventory_number": "Campana 32",
-  "artist_wikidata_id": "Q2023906"
+  "artist_wikidata_id": "Q2023906",
+  "city": "Avignon"
  },
  {
   "title": "Saint Nicolas",
   "artist": "Cecco di Pietro",
   "year": "14th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecco_di_Pietro-Saint_Nicolas.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Cecco_di_Pietro-Saint_Nicolas.jpg",
   "source_key": "wikidata:Q115669954",
@@ -11723,14 +11745,15 @@
   "title_language": "fr",
   "artist_death_year": 1402,
   "inventory_number": "Campana 31",
-  "artist_wikidata_id": "Q2023906"
+  "artist_wikidata_id": "Q2023906",
+  "city": "Avignon"
  },
  {
   "title": "Saint Pierre",
   "artist": "Cecco di Pietro",
   "year": "14th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cecco_di_Pietro-Saint_Pierre.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Cecco_di_Pietro-Saint_Pierre.jpg",
   "source_key": "wikidata:Q115668677",
@@ -11745,7 +11768,8 @@
   "title_language": "fr",
   "artist_death_year": 1402,
   "inventory_number": "Campana 30",
-  "artist_wikidata_id": "Q2023906"
+  "artist_wikidata_id": "Q2023906",
+  "city": "Avignon"
  },
  {
   "title": "Achille à Scyros reconnu par Ulysse",
@@ -21935,7 +21959,7 @@
   "artist": "Francesco di Antonio di Bartolomeo",
   "year": "1430",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Colombini_-_Francesco_d%27Antonio_-_Mus%C3%A9e_du_Louvre_INV_20686_-_d%C3%A9p%C3%B4t_Mus%C3%A9e_du_Petit_Palais.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Colombini_-_Francesco_d%27Antonio_-_Mus%C3%A9e_du_Louvre_INV_20686_-_d%C3%A9p%C3%B4t_Mus%C3%A9e_du_Petit_Palais.jpg",
   "source_key": "wikidata:Q115668690",
@@ -21950,14 +21974,15 @@
   "title_language": "fr",
   "artist_death_year": 1433,
   "inventory_number": "Campana 106",
-  "artist_wikidata_id": "Q3750864"
+  "artist_wikidata_id": "Q3750864",
+  "city": "Avignon"
  },
  {
   "title": "Le Songe de saint Jérôme (élément de la prédelle du Retable Rinieri)",
   "artist": "Francesco di Antonio di Bartolomeo",
   "year": "1430",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Songe_de_saint_J%C3%A9r%C3%B4me_-_Francesco_d%27Antonio_-_Mus%C3%A9e_du_Louvre_MI_475_-_d%C3%A9p%C3%B4t_Mus%C3%A9e_du_Petit_Palais.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Le_Songe_de_saint_J%C3%A9r%C3%B4me_-_Francesco_d%27Antonio_-_Mus%C3%A9e_du_Louvre_MI_475_-_d%C3%A9p%C3%B4t_Mus%C3%A9e_du_Petit_Palais.jpg",
   "source_key": "wikidata:Q115676495",
@@ -21972,14 +21997,15 @@
   "title_language": "fr",
   "artist_death_year": 1433,
   "inventory_number": "Campana 159",
-  "artist_wikidata_id": "Q3750864"
+  "artist_wikidata_id": "Q3750864",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child",
   "artist": "Francesco di Giorgio",
   "year": "1470s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francesco_di_Giorgio%2C_Madonna_and_Child_avignone.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Francesco_di_Giorgio%2C_Madonna_and_Child_avignone.jpg",
   "source_key": "wikidata:Q115668691",
@@ -21994,7 +22020,8 @@
   "title_language": "en",
   "artist_death_year": 1501,
   "inventory_number": "Campana 276",
-  "artist_wikidata_id": "Q434425"
+  "artist_wikidata_id": "Q434425",
+  "city": "Avignon"
  },
  {
   "title": "La Déploration",
@@ -27545,7 +27572,7 @@
   "artist": "Giacomo Pacchiarotti",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Pacchiarotti_-_Le_jugement_de_Daniel.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giacomo_Pacchiarotti_-_Le_jugement_de_Daniel.jpg",
   "source_key": "wikidata:Q115671789",
@@ -27560,14 +27587,15 @@
   "title_language": "fr",
   "artist_death_year": 1540,
   "inventory_number": "Campana 410",
-  "artist_wikidata_id": "Q1522152"
+  "artist_wikidata_id": "Q1522152",
+  "city": "Avignon"
  },
  {
   "title": "Le Jugement de Salomon",
   "artist": "Giacomo Pacchiarotti",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giacomo_Pacchiarotti-jugement_de_Salomon.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giacomo_Pacchiarotti-jugement_de_Salomon.jpg",
   "source_key": "wikidata:Q115670432",
@@ -27582,7 +27610,8 @@
   "title_language": "fr",
   "artist_death_year": 1540,
   "inventory_number": "Campana 411",
-  "artist_wikidata_id": "Q1522152"
+  "artist_wikidata_id": "Q1522152",
+  "city": "Avignon"
  },
  {
   "title": "Death of Cleopatra",
@@ -27831,7 +27860,7 @@
   "artist": "Giovanni Angelo d'Antonio",
   "year": "1450",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Angelo_D%27Antonio_-_St_John_the_Baptist_-_WGA09374.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Angelo_D%27Antonio_-_St_John_the_Baptist_-_WGA09374.jpg",
   "source_key": "wikidata:Q115670829",
@@ -27846,7 +27875,8 @@
   "title_language": "fr",
   "artist_death_year": 1481,
   "inventory_number": "Campana 275",
-  "artist_wikidata_id": "Q3106999"
+  "artist_wikidata_id": "Q3106999",
+  "city": "Avignon"
  },
  {
   "title": "Virgin and Child with Sts John the Baptist and Sebastian",
@@ -28359,7 +28389,7 @@
   "artist": "Giovanni Battista Cima da Conegliano",
   "year": "1489",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cima_da_Conegliano%2C_Madonna_con_Bambino_tra_san_Giovanni_Battista_e_san_Francesco%2C_Avignon.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Cima_da_Conegliano%2C_Madonna_con_Bambino_tra_san_Giovanni_Battista_e_san_Francesco%2C_Avignon.jpg",
   "source_key": "wikidata:Q3842572",
@@ -28374,7 +28404,8 @@
   "title_language": "en",
   "artist_death_year": 1517,
   "inventory_number": "Campana 286",
-  "artist_wikidata_id": "Q8453"
+  "artist_wikidata_id": "Q8453",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child",
@@ -29678,7 +29709,7 @@
   "artist": "Giovanni Francesco da Rimini",
   "year": "1455",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Francesco_da_Rimini_-_Nativit%C3%A9.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Francesco_da_Rimini_-_Nativit%C3%A9.jpg",
   "source_key": "wikidata:Q115670827",
@@ -29693,7 +29724,8 @@
   "title_language": "fr",
   "artist_death_year": 1470,
   "inventory_number": "Campana 118",
-  "artist_wikidata_id": "Q3107190"
+  "artist_wikidata_id": "Q3107190",
+  "city": "Avignon"
  },
  {
   "title": "The Angel Appearing to Joachim",
@@ -29920,7 +29952,7 @@
   "artist": "Giovanni Mazone",
   "year": "1489",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Mazone-triptyque_della_Rovere.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Mazone-triptyque_della_Rovere.jpg",
   "source_key": "wikidata:Q115675487",
@@ -29935,7 +29967,8 @@
   "title_language": "fr",
   "artist_death_year": 1512,
   "inventory_number": "INV 382",
-  "artist_wikidata_id": "Q3107271"
+  "artist_wikidata_id": "Q3107271",
+  "city": "Avignon"
  },
  {
   "title": "Ruines de monuments antiques",
@@ -29964,7 +29997,7 @@
   "artist": "Giovanni Pagani",
   "year": "1506",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Pagani_-_Vierge_du_secours.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Pagani_-_Vierge_du_secours.jpg",
   "source_key": "wikidata:Q115670407",
@@ -29979,7 +30012,8 @@
   "title_language": "fr",
   "artist_death_year": 1544,
   "inventory_number": "Campana 432",
-  "artist_wikidata_id": "Q3107298"
+  "artist_wikidata_id": "Q3107298",
+  "city": "Avignon"
  },
  {
   "title": "Concert in a Circular Gallery",
@@ -30470,7 +30504,7 @@
   "artist": "Giovanni di Paolo",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_di_Paolo-La_nativit%C3%A9.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_di_Paolo-La_nativit%C3%A9.jpg",
   "source_key": "wikidata:Q115670551",
@@ -30485,7 +30519,8 @@
   "title_language": "fr",
   "artist_death_year": 1482,
   "inventory_number": "Campana 361",
-  "artist_wikidata_id": "Q946420"
+  "artist_wikidata_id": "Q946420",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child",
@@ -30514,7 +30549,7 @@
   "artist": "Giovanni di Tommasino Crivelli",
   "year": "1440",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_di_Tommasino_Crivelli-Annonciation.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_di_Tommasino_Crivelli-Annonciation.jpg",
   "source_key": "wikidata:Q115668904",
@@ -30529,14 +30564,15 @@
   "title_language": "fr",
   "artist_death_year": 1481,
   "inventory_number": "Campana 378",
-  "artist_wikidata_id": "Q116872367"
+  "artist_wikidata_id": "Q116872367",
+  "city": "Avignon"
  },
  {
   "title": "Le Christ en croix adoré par saint François d'Assise",
   "artist": "Giovanni di Tommasino Crivelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_di_Tommasino_Crivelli-Le_Christ_en_croix.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_di_Tommasino_Crivelli-Le_Christ_en_croix.jpg",
   "source_key": "wikidata:Q115673641",
@@ -30551,14 +30587,15 @@
   "title_language": "fr",
   "artist_death_year": 1481,
   "inventory_number": "RF 2006 5",
-  "artist_wikidata_id": "Q116872367"
+  "artist_wikidata_id": "Q116872367",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child with two Angels",
   "artist": "Giovanni di ser Giovanni Guidi",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lo_scheggia%2C_madonna_col_bambino_e_due_angeli%2C_01.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Lo_scheggia%2C_madonna_col_bambino_e_due_angeli%2C_01.jpg",
   "source_key": "wikidata:Q112671448",
@@ -30573,14 +30610,15 @@
   "title_language": "en",
   "artist_death_year": 1486,
   "inventory_number": "Campana 76",
-  "artist_wikidata_id": "Q2738832"
+  "artist_wikidata_id": "Q2738832",
+  "city": "Avignon"
  },
  {
   "title": "Le Christ portant sa croix",
   "artist": "Girolamo Marchesi",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girolamo_Marchesi_-_Christ_portant_la_croix.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Girolamo_Marchesi_-_Christ_portant_la_croix.jpg",
   "source_key": "wikidata:Q115672995",
@@ -30595,7 +30633,8 @@
   "title_language": "fr",
   "artist_death_year": 1550,
   "inventory_number": "Campana 322",
-  "artist_wikidata_id": "Q5564770"
+  "artist_wikidata_id": "Q5564770",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child",
@@ -30668,7 +30707,7 @@
   "artist": "Girolamo di Benvenuto di Giovanni del Guasta",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Death_of_st_Catherine_of_Siena._Petit_Palais.Avignon.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:The_Death_of_st_Catherine_of_Siena._Petit_Palais.Avignon.jpg",
   "source_key": "wikidata:Q115676503",
@@ -30683,7 +30722,8 @@
   "title_language": "en",
   "artist_death_year": 1524,
   "inventory_number": "Campana 188",
-  "artist_wikidata_id": "Q1334726"
+  "artist_wikidata_id": "Q1334726",
+  "city": "Avignon"
  },
  {
   "title": "Vestale",
@@ -37202,7 +37242,7 @@
   "artist": "Jacopo del Sellaio",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo_del_Sellaio_-_Vierge_et_Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Jacopo_del_Sellaio_-_Vierge_et_Enfant.jpg",
   "source_key": "wikidata:Q115676465",
@@ -37217,14 +37257,15 @@
   "title_language": "fr",
   "artist_death_year": 1493,
   "inventory_number": "Campana 205",
-  "artist_wikidata_id": "Q2525549"
+  "artist_wikidata_id": "Q2525549",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge et l'Enfant entre le petit saint Jean Baptiste et un ange",
   "artist": "Jacopo del Sellaio",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacopo_del_Sellaio-Vierge-Enfant-Jean-Ange.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Jacopo_del_Sellaio-Vierge-Enfant-Jean-Ange.jpg",
   "source_key": "wikidata:Q115670421",
@@ -37239,7 +37280,8 @@
   "title_language": "fr",
   "artist_death_year": 1493,
   "inventory_number": "Campana 313",
-  "artist_wikidata_id": "Q2525549"
+  "artist_wikidata_id": "Q2525549",
+  "city": "Avignon"
  },
  {
   "title": "Le Couronnement d'Esther par Assuérus",
@@ -52862,7 +52904,7 @@
   "artist": "Liberale da Verona",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Liberale_da_Verona_-_L%27enl%C3%A8vement_d%27H%C3%A9l%C3%A8ne.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Liberale_da_Verona_-_L%27enl%C3%A8vement_d%27H%C3%A9l%C3%A8ne.jpg",
   "source_key": "wikidata:Q115668735",
@@ -52877,7 +52919,8 @@
   "title_language": "fr",
   "artist_death_year": 1527,
   "inventory_number": "Campana 234",
-  "artist_wikidata_id": "Q1374872"
+  "artist_wikidata_id": "Q1374872",
+  "city": "Avignon"
  },
  {
   "title": "Virgin and Child",
@@ -53126,7 +53169,7 @@
   "artist": "Lorenzo da Sanseverino",
   "year": "1470",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lorenzo_d%27Alessandro_-_Le_calavire.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Lorenzo_d%27Alessandro_-_Le_calavire.jpg",
   "source_key": "wikidata:Q115668780",
@@ -53141,7 +53184,8 @@
   "title_language": "fr",
   "artist_death_year": 1501,
   "inventory_number": "Campana 363",
-  "artist_wikidata_id": "Q1158989"
+  "artist_wikidata_id": "Q1158989",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child with St. Julian and St. Nicholas",
@@ -55062,7 +55106,7 @@
   "artist": "Luca Signorelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Signorelli_-_Le_Calvaire%2C_INV_20799.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Signorelli_-_Le_Calvaire%2C_INV_20799.jpg",
   "source_key": "wikidata:Q115670543",
@@ -55077,7 +55121,8 @@
   "title_language": "fr",
   "artist_death_year": 1523,
   "inventory_number": "Campana 438",
-  "artist_wikidata_id": "Q7031"
+  "artist_wikidata_id": "Q7031",
+  "city": "Avignon"
  },
  {
   "title": "The Penitent St. Jerome in Ecstasy",
@@ -55106,7 +55151,7 @@
   "artist": "Luca di Paolo da Matelica",
   "year": "1488",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luca_di_Paolo_-_Vierge_et_Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Luca_di_Paolo_-_Vierge_et_Enfant.jpg",
   "source_key": "wikidata:Q115668905",
@@ -55121,7 +55166,8 @@
   "title_language": "fr",
   "artist_death_year": 1491,
   "inventory_number": "Campana 289",
-  "artist_wikidata_id": "Q28030740"
+  "artist_wikidata_id": "Q28030740",
+  "city": "Avignon"
  },
  {
   "title": "Venus in a Landscape",
@@ -55722,7 +55768,7 @@
   "artist": "Ludovico Brea",
   "year": "",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludovico_Brea_-_Assomption.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ludovico_Brea_-_Assomption.jpg",
   "source_key": "wikidata:Q115676486",
@@ -55737,14 +55783,15 @@
   "title_language": "fr",
   "artist_death_year": 1523,
   "inventory_number": "Campana 606",
-  "artist_wikidata_id": "Q1147374"
+  "artist_wikidata_id": "Q1147374",
+  "city": "Avignon"
  },
  {
   "title": "La Présentation au Temple",
   "artist": "Ludovico Brea",
   "year": "",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brea_-_Pr%C3%A9sentation_au_temple.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Brea_-_Pr%C3%A9sentation_au_temple.jpg",
   "source_key": "wikidata:Q115676485",
@@ -55759,7 +55806,8 @@
   "title_language": "fr",
   "artist_death_year": 1523,
   "inventory_number": "Campana 605",
-  "artist_wikidata_id": "Q1147374"
+  "artist_wikidata_id": "Q1147374",
+  "city": "Avignon"
  },
  {
   "title": "Madonna and Child Appearing to Saint Hyacinth",
@@ -55810,7 +55858,7 @@
   "artist": "Ludovico Urbani",
   "year": "1480s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludovico_Urbani_-_Vierge_et_Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ludovico_Urbani_-_Vierge_et_Enfant.jpg",
   "source_key": "wikidata:Q115670424",
@@ -55825,7 +55873,8 @@
   "title_language": "fr",
   "artist_death_year": 1493,
   "inventory_number": "Campana 319",
-  "artist_wikidata_id": "Q637543"
+  "artist_wikidata_id": "Q637543",
+  "city": "Avignon"
  },
  {
   "title": "Promenade",
@@ -56558,7 +56607,7 @@
   "artist": "Mariotto di Nardo",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariotto_di_Nardo6La_Vierge_avec_quatre_saints_et_trois_anges_musiciens.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Mariotto_di_Nardo6La_Vierge_avec_quatre_saints_et_trois_anges_musiciens.jpg",
   "source_key": "wikidata:Q115674325",
@@ -56573,7 +56622,8 @@
   "title_language": "en",
   "artist_death_year": 1424,
   "inventory_number": "Campana 98",
-  "artist_wikidata_id": "Q1645722"
+  "artist_wikidata_id": "Q1645722",
+  "city": "Avignon"
  },
  {
   "title": "portrait of Louis-Charles Maigret",
@@ -56888,7 +56938,7 @@
   "artist": "Master of Tavarnelle",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%C3%AEtre_des_Cassoni_Campana-Ariane_abandonn%C3%A9e_%C3%A0_Naxos.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ma%C3%AEtre_des_Cassoni_Campana-Ariane_abandonn%C3%A9e_%C3%A0_Naxos.jpg",
   "source_key": "wikidata:Q115669860",
@@ -56903,14 +56953,15 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "MI 529",
-  "artist_wikidata_id": "Q1918736"
+  "artist_wikidata_id": "Q1918736",
+  "city": "Avignon"
  },
  {
   "title": "La Prise d'Athènes par Minos, roi de Crète, en vengeance de la mort de son fils Androginos",
   "artist": "Master of Tavarnelle",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%C3%AEtre_des_Cassoni_Campana-_prise_d%27Ath%C3%A8nes.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ma%C3%AEtre_des_Cassoni_Campana-_prise_d%27Ath%C3%A8nes.jpg",
   "source_key": "wikidata:Q115672985",
@@ -56925,14 +56976,15 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "Campana 248",
-  "artist_wikidata_id": "Q1918736"
+  "artist_wikidata_id": "Q1918736",
+  "city": "Avignon"
  },
  {
   "title": "Les Amours de Pasiphaé",
   "artist": "Master of Tavarnelle",
   "year": "16th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%C3%AEtre_des_Cassoni_Campana-Les_amours_de_Pasipha%C3%A9.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ma%C3%AEtre_des_Cassoni_Campana-Les_amours_de_Pasipha%C3%A9.jpg",
   "source_key": "wikidata:Q115670848",
@@ -56947,7 +56999,8 @@
   "title_language": "fr",
   "artist_death_year": 1600,
   "inventory_number": "Campana 250",
-  "artist_wikidata_id": "Q1918736"
+  "artist_wikidata_id": "Q1918736",
+  "city": "Avignon"
  },
  {
   "title": "Mocking of Christ",
@@ -58558,7 +58611,7 @@
   "artist": "Niccolò da Foligno",
   "year": "1480s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Niccolo_da_Foligno_-_Ascension.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Niccolo_da_Foligno_-_Ascension.jpg",
   "source_key": "wikidata:Q115670402",
@@ -58573,14 +58626,15 @@
   "title_language": "fr",
   "artist_death_year": 1502,
   "inventory_number": "Campana 364",
-  "artist_wikidata_id": "Q970559"
+  "artist_wikidata_id": "Q970559",
+  "city": "Avignon"
  },
  {
   "title": "Panneaux du polyptyque de San Venanziano de Camerino : La Nativité",
   "artist": "Niccolò da Foligno",
   "year": "1480s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Niccolo_da_Foligno_-_Nativit%C3%A9.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Niccolo_da_Foligno_-_Nativit%C3%A9.jpg",
   "source_key": "wikidata:Q115674328",
@@ -58595,7 +58649,8 @@
   "title_language": "fr",
   "artist_death_year": 1502,
   "inventory_number": "Campana 367",
-  "artist_wikidata_id": "Q970559"
+  "artist_wikidata_id": "Q970559",
+  "city": "Avignon"
  },
  {
   "title": "Crucifixion",
@@ -58646,7 +58701,7 @@
   "artist": "Niccolò da Foligno",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Petit_Palais_-_collections_italiennes_8.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Petit_Palais_-_collections_italiennes_8.jpg",
   "source_key": "wikidata:Q116284760",
@@ -58661,7 +58716,8 @@
   "title_language": "fr",
   "artist_death_year": 1502,
   "inventory_number": "Campana 372",
-  "artist_wikidata_id": "Q970559"
+  "artist_wikidata_id": "Q970559",
+  "city": "Avignon"
  },
  {
   "title": "Christ in the Garden of Gethsemane",
@@ -58712,7 +58768,7 @@
   "artist": "Niccolò da Foligno",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Niccolo_da_Foligno_-_Christ_de_piti%C3%A9.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Niccolo_da_Foligno_-_Christ_de_piti%C3%A9.jpg",
   "source_key": "wikidata:Q115670905",
@@ -58727,7 +58783,8 @@
   "title_language": "fr",
   "artist_death_year": 1502,
   "inventory_number": "Campana 371",
-  "artist_wikidata_id": "Q970559"
+  "artist_wikidata_id": "Q970559",
+  "city": "Avignon"
  },
  {
   "title": "Two Angels Bearing a Scroll",
@@ -58756,7 +58813,7 @@
   "artist": "Niccolò di Pietro Gerini",
   "year": "1370s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Niccolo_Gerini_-_Vierge_et_Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Niccolo_Gerini_-_Vierge_et_Enfant.jpg",
   "source_key": "wikidata:Q115668692",
@@ -58771,7 +58828,8 @@
   "title_language": "fr",
   "artist_death_year": 1415,
   "inventory_number": "Campana 111",
-  "artist_wikidata_id": "Q1077403"
+  "artist_wikidata_id": "Q1077403",
+  "city": "Avignon"
  },
  {
   "title": "The Feast of Balthazar",
@@ -61880,7 +61938,7 @@
   "artist": "Ottaviano Nelli",
   "year": "1430",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ottaviano_Nelli-La_Vierge_d%27humilit%C3%A9.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ottaviano_Nelli-La_Vierge_d%27humilit%C3%A9.jpg",
   "source_key": "wikidata:Q115671371",
@@ -61895,14 +61953,15 @@
   "title_language": "fr",
   "artist_death_year": 1448,
   "inventory_number": "Campana 142",
-  "artist_wikidata_id": "Q3357727"
+  "artist_wikidata_id": "Q3357727",
+  "city": "Avignon"
  },
  {
   "title": "Saint Jérôme guérissant le lion",
   "artist": "Ottaviano Nelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ottaviano_Nelli-Saint_J%C3%A9r%C3%B4me_et_le_lion.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ottaviano_Nelli-Saint_J%C3%A9r%C3%B4me_et_le_lion.jpg",
   "source_key": "wikidata:Q115668755",
@@ -61917,7 +61976,8 @@
   "title_language": "fr",
   "artist_death_year": 1448,
   "inventory_number": "Campana 69",
-  "artist_wikidata_id": "Q3357727"
+  "artist_wikidata_id": "Q3357727",
+  "city": "Avignon"
  },
  {
   "title": "Snakes and butterflies",
@@ -62562,7 +62622,7 @@
   "artist": "Paolo da Visso",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paolo_da_Visso-Vierge_et_enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Paolo_da_Visso-Vierge_et_enfant.jpg",
   "source_key": "wikidata:Q115668767",
@@ -62577,7 +62637,8 @@
   "title_language": "fr",
   "artist_death_year": 1481,
   "inventory_number": "Campana 107",
-  "artist_wikidata_id": "Q3362681"
+  "artist_wikidata_id": "Q3362681",
+  "city": "Avignon"
  },
  {
   "title": "Flora",
@@ -69007,7 +69068,7 @@
   "artist": "Pietro di Giovanni Lianori",
   "year": "1420",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietro_di_Giovanni_Lianori-homme_bon_et_saint_Christophe.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Pietro_di_Giovanni_Lianori-homme_bon_et_saint_Christophe.jpg",
   "source_key": "wikidata:Q115670845",
@@ -69022,7 +69083,8 @@
   "title_language": "fr",
   "artist_death_year": 1460,
   "inventory_number": "Campana 99",
-  "artist_wikidata_id": "Q18217582"
+  "artist_wikidata_id": "Q18217582",
+  "city": "Avignon"
  },
  {
   "title": "The Beheading of St. Bartholomew",
@@ -69205,7 +69267,7 @@
   "artist": "Pseudo Jacopino di Francesco",
   "year": "1320",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_crucifixion_%28Pseudo-Jacopino_di_Francesco%29.JPG?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:La_crucifixion_%28Pseudo-Jacopino_di_Francesco%29.JPG",
   "source_key": "wikidata:Q51079008",
@@ -69220,7 +69282,8 @@
   "title_language": "en",
   "artist_death_year": 1383,
   "inventory_number": "Campana 145",
-  "artist_wikidata_id": "Q3409605"
+  "artist_wikidata_id": "Q3409605",
+  "city": "Avignon"
  },
  {
   "title": "L'Ensevelissement du Christ",
@@ -71075,7 +71138,7 @@
   "artist": "Sandro Botticelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-Vierge_et_Enfant_avec_un_ange.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Botticelli-Vierge_et_Enfant_avec_un_ange.jpg",
   "source_key": "wikidata:Q116284768",
@@ -71090,7 +71153,8 @@
   "title_language": "en",
   "artist_death_year": 1510,
   "inventory_number": "Campana 233",
-  "artist_wikidata_id": "Q5669"
+  "artist_wikidata_id": "Q5669",
+  "city": "Avignon"
  },
  {
   "title": "Portrait of a Young Man",
@@ -71119,7 +71183,7 @@
   "artist": "Sandro Botticelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-V%C3%A9nus_et_trois_putti.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Botticelli-V%C3%A9nus_et_trois_putti.jpg",
   "source_key": "wikidata:Q29651893",
@@ -71134,14 +71198,15 @@
   "title_language": "fr",
   "artist_death_year": 1510,
   "inventory_number": "Campana 227",
-  "artist_wikidata_id": "Q5669"
+  "artist_wikidata_id": "Q5669",
+  "city": "Avignon"
  },
  {
   "title": "Angel of the annunciation",
   "artist": "Sano di Pietro",
   "year": "1440s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sano_di_Pietro-L%27ange_de_l%27Annonciation.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Sano_di_Pietro-L%27ange_de_l%27Annonciation.jpg",
   "source_key": "wikidata:Q19606385",
@@ -71156,7 +71221,8 @@
   "title_language": "en",
   "artist_death_year": 1481,
   "inventory_number": "Campana 140",
-  "artist_wikidata_id": "Q1379714"
+  "artist_wikidata_id": "Q1379714",
+  "city": "Avignon"
  },
  {
   "title": "The Apparition of St. Jerome to Sulpicius Severus",
@@ -72593,7 +72659,7 @@
   "artist": "Taddeo di Bartolo",
   "year": "1400",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taddeo_di_Bartolo-Vierge_de_l%27Annonciation.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Taddeo_di_Bartolo-Vierge_de_l%27Annonciation.jpg",
   "source_key": "wikidata:Q51008653",
@@ -72608,14 +72674,15 @@
   "title_language": "fr",
   "artist_death_year": 1422,
   "inventory_number": "Campana 137",
-  "artist_wikidata_id": "Q740231"
+  "artist_wikidata_id": "Q740231",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge et l'Enfant",
   "artist": "Taddeo di Bartolo",
   "year": "1400",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taddeo_di_Bartolo-Vierge_%C3%A0_l%27enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Taddeo_di_Bartolo-Vierge_%C3%A0_l%27enfant.jpg",
   "source_key": "wikidata:Q51008646",
@@ -72630,7 +72697,8 @@
   "title_language": "fr",
   "artist_death_year": 1422,
   "inventory_number": "Campana 134",
-  "artist_wikidata_id": "Q740231"
+  "artist_wikidata_id": "Q740231",
+  "city": "Avignon"
  },
  {
   "title": "La Crucifixion avec saint François agenouillé portant les stigmates",
@@ -75871,7 +75939,7 @@
   "artist": "Tommaso Lunetti",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommaso-Vierge-Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Tommaso-Vierge-Enfant.jpg",
   "source_key": "wikidata:Q115674143",
@@ -75886,7 +75954,8 @@
   "title_language": "fr",
   "artist_death_year": 1564,
   "inventory_number": "Campana 243",
-  "artist_wikidata_id": "Q21851468"
+  "artist_wikidata_id": "Q21851468",
+  "city": "Avignon"
  },
  {
   "title": "Coronation of the Virgin",
@@ -76067,7 +76136,7 @@
   "artist": "Unknown artist",
   "year": "1400",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%C3%AEtre_de_la_Madonna_del_Parto_-_saint_Louis_de_Toulouse.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Ma%C3%AEtre_de_la_Madonna_del_Parto_-_saint_Louis_de_Toulouse.jpg",
   "source_key": "wikidata:Q115669752",
@@ -76080,7 +76149,8 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "Campana 86"
+  "inventory_number": "Campana 86",
+  "city": "Avignon"
  },
  {
   "title": "Jean sans Peur, Duc de Bourgogne",
@@ -76227,7 +76297,7 @@
   "artist": "Unknown artist",
   "year": "14th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dormition_de_la_Vierge%2C_mus%C3%A9e_du_Petit_Palais.JPG?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Dormition_de_la_Vierge%2C_mus%C3%A9e_du_Petit_Palais.JPG",
   "source_key": "wikidata:Q115674326",
@@ -76240,7 +76310,8 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "RF 2258"
+  "inventory_number": "RF 2258",
+  "city": "Avignon"
  },
  {
   "title": "Portrait of John II of France, king of France (1319-1364)",
@@ -76767,7 +76838,7 @@
   "artist": "Unknown artist",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_d%C3%A9ploration_du_Christ.JPG?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:La_d%C3%A9ploration_du_Christ.JPG",
   "source_key": "wikidata:Q115675058",
@@ -76780,14 +76851,15 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "Campana 151"
+  "inventory_number": "Campana 151",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge d'Humilité entourée d'anges musiciens",
   "artist": "Unknown artist",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vierge_et_enfant%2C_avec_anges_musiciens.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vierge_et_enfant%2C_avec_anges_musiciens.jpg",
   "source_key": "wikidata:Q115675878",
@@ -76800,14 +76872,15 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "RF 2066"
+  "inventory_number": "RF 2066",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge et l'Enfant (au-dessu, dans un quadrilobe : Dieu le Père),  saint Dominique, sainte Madeleine",
   "artist": "Unknown artist",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vierge_et_Enfant%2C_saint_Dominique%2C_sainte_Madeleine.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vierge_et_Enfant%2C_saint_Dominique%2C_sainte_Madeleine.jpg",
   "source_key": "wikidata:Q115675484",
@@ -76820,7 +76893,8 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "Campana 362"
+  "inventory_number": "Campana 362",
+  "city": "Avignon"
  },
  {
   "title": "Le Miracle du saint Voult",
@@ -76967,7 +77041,7 @@
   "artist": "Unknown artist",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonyme_Saint_Ambroise.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Anonyme_Saint_Ambroise.jpg",
   "source_key": "wikidata:Q115672074",
@@ -76980,7 +77054,8 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "RF 3697 C"
+  "inventory_number": "RF 3697 C",
+  "city": "Avignon"
  },
  {
   "title": "Saint Jérôme (15th century), RF 1938 9",
@@ -77007,7 +77082,7 @@
   "artist": "Unknown artist",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anonyme-Saint_J%C3%A9r%C3%B4me.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Anonyme-Saint_J%C3%A9r%C3%B4me.jpg",
   "source_key": "wikidata:Q115669222",
@@ -77020,7 +77095,8 @@
   "attribution": "Wikimedia Commons",
   "country": "",
   "title_language": "fr",
-  "inventory_number": "RF 3697 B"
+  "inventory_number": "RF 3697 B",
+  "city": "Avignon"
  },
  {
   "title": "St. Joan Evangelis",
@@ -78787,7 +78863,7 @@
   "artist": "Vittore Carpaccio",
   "year": "1500",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vittore_Carpaccio_-_Sacra_Conversazione_-_Musee_de_Petit_Palais_-_Avignone.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vittore_Carpaccio_-_Sacra_Conversazione_-_Musee_de_Petit_Palais_-_Avignone.jpg",
   "source_key": "wikidata:Q115668847",
@@ -78802,7 +78878,8 @@
   "title_language": "fr",
   "artist_death_year": 1526,
   "inventory_number": "Campana 278",
-  "artist_wikidata_id": "Q5581"
+  "artist_wikidata_id": "Q5581",
+  "city": "Avignon"
  },
  {
   "title": "The Sermon of St. Stephen",
@@ -78831,7 +78908,7 @@
   "artist": "Vittore Crivelli",
   "year": "1490s",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vittorio_Crivelli_-_Saint_Julien.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vittorio_Crivelli_-_Saint_Julien.jpg",
   "source_key": "wikidata:Q115668686",
@@ -78846,14 +78923,15 @@
   "title_language": "fr",
   "artist_death_year": 1501,
   "inventory_number": "Campana 274",
-  "artist_wikidata_id": "Q1349738"
+  "artist_wikidata_id": "Q1349738",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge adorant l'Enfant entre deux angelots musiciens",
   "artist": "Vittore Crivelli",
   "year": "15th century",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vittorio_Crivelli_-_La_Vierge_adorant_l%27Enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vittorio_Crivelli_-_La_Vierge_adorant_l%27Enfant.jpg",
   "source_key": "wikidata:Q115670812",
@@ -78868,14 +78946,15 @@
   "title_language": "fr",
   "artist_death_year": 1501,
   "inventory_number": "Campana 268",
-  "artist_wikidata_id": "Q1349738"
+  "artist_wikidata_id": "Q1349738",
+  "city": "Avignon"
  },
  {
   "title": "La Vierge et l'Enfant trônant entre deux anges",
   "artist": "Vittore Crivelli",
   "year": "",
   "medium": "Painting",
-  "gallery": "Petit Palais",
+  "gallery": "Musée du Petit Palais - Avignon",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vittorio_Crivelli_-_Vierge_et_enfant.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vittorio_Crivelli_-_Vierge_et_enfant.jpg",
   "source_key": "wikidata:Q115669959",
@@ -78890,7 +78969,8 @@
   "title_language": "fr",
   "artist_death_year": 1501,
   "inventory_number": "Campana 273",
-  "artist_wikidata_id": "Q1349738"
+  "artist_wikidata_id": "Q1349738",
+  "city": "Avignon"
  },
  {
   "title": "Portrait des princesses Elena (1787-1869) et Alexandra (1788-1819) Kourakine, avec leur chien, 1802",

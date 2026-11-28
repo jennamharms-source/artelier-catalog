@@ -334,5 +334,83 @@
   "museum": "Museu Nacional Soares dos Reis (Porto)",
   "gallery": "National Museum Soares dos Reis",
   "added": "2026-11-28"
+ },
+ {
+  "shard": "fabre-0000",
+  "museum": "Musée Fabre (Montpellier)",
+  "gallery": "Musée Fabre",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "augustins-0000",
+  "museum": "Musée des Augustins (Toulouse)",
+  "gallery": "Musée des Augustins",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "bordeaux-0000",
+  "museum": "Musée des Beaux-Arts de Bordeaux",
+  "gallery": "Musée des Beaux-Arts de Bordeaux",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "marseille-0000",
+  "museum": "Musée des Beaux-Arts de Marseille (Palais Longchamp)",
+  "gallery": "Musée des beaux-arts de Marseille",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "granet-0000",
+  "museum": "Musée Granet (Aix-en-Provence)",
+  "gallery": "Musée Granet",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "nimes-0000",
+  "museum": "Musée des Beaux-Arts de Nîmes",
+  "gallery": "Musée des beaux-arts de Nîmes",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "pau-0000",
+  "museum": "Musée des Beaux-Arts de Pau",
+  "gallery": "Musée des Beaux-Arts de Pau",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "calvet-0000",
+  "museum": "Musée Calvet (Avignon)",
+  "gallery": "Calvet Museum",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "petitpalaisavignon-0000",
+  "museum": "Musée du Petit Palais (Avignon)",
+  "gallery": "Musée du Petit Palais - Avignon",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "museelautrec-0000",
+  "museum": "Musée Toulouse-Lautrec (Albi)",
+  "gallery": "Musée Toulouse-Lautrec",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "ingresbourdelle-0000",
+  "museum": "Musée Ingres Bourdelle (Montauban)",
+  "gallery": "Museum Ingres Bourdelle",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "bonnathelleu-0000",
+  "museum": "Musée Bonnat-Helleu (Bayonne)",
+  "gallery": "Musée Bonnat-Helleu",
+  "added": "2026-11-28"
+ },
+ {
+  "shard": "museerigaud-0000",
+  "museum": "Musée Hyacinthe-Rigaud (Perpignan)",
+  "gallery": "Musée Hyacinthe-Rigaud",
+  "added": "2026-11-28"
  }
 ]

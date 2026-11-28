@@ -29,7 +29,7 @@ TITLE_LANGS = ['en', 'fr', 'mul', 'de', 'it', 'es', 'nl', 'ru', 'pl', 'sv', 'da'
 COPY_QUAL = {'P1773', 'P1774', 'P1775', 'P1776', 'P1777', 'P1780', 'P1877', 'P1778'}  # attributed, workshop, follower, circle, manner, school, after, forgery
 QUAL_NAME = {'P1773': 'Attributed to', 'P1774': 'Workshop of', 'P1775': 'Follower of', 'P1776': 'Circle of', 'P1777': 'Manner of',
              'P1780': 'School of', 'P1877': 'After'}
-LOC_NAMES = {'Musée du Petit Palais': 'Petit Palais', 'Petit Palais': 'Petit Palais', 'National Gallery': 'National Gallery',
+LOC_NAMES = {'Musée du Petit Palais': 'Musée du Petit Palais - Avignon', 'Petit Palais': 'Petit Palais', 'Musée des Beaux-Arts de la ville de Paris': 'Petit Palais', 'National Gallery': 'National Gallery',
              'National Portrait Gallery': 'National Portrait Gallery', "Musée d'Orsay": "Musée d'Orsay", 'Tate Britain': 'Tate Britain',
              'Tate Modern': 'Tate Modern', 'Louvre Museum': 'Louvre Museum', 'Museo del Prado': 'Prado Museum',
              'Museum of Fine Arts, Boston': 'Museum of Fine Arts, Boston'}
