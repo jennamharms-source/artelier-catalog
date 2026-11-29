@@ -1908,26 +1908,6 @@
   "title_language": "en"
  },
  {
-  "title": "bust of woman",
-  "artist": "Circle of Giovanni Bellini",
-  "year": "1485",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_een_vrouw%2C_SK-A-3993.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_een_vrouw%2C_SK-A-3993.jpg",
-  "source_key": "wikidata:Q112231841",
-  "same_as": [
-   "commons:Portret van een vrouw, SK-A-3993.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "CC0",
-  "license_basis": "CC0",
-  "attribution": "Wikimedia Commons",
-  "country": "",
-  "title_language": "en",
-  "inventory_number": "SK-A-3993"
- },
- {
   "title": "Portrait of Anna Isabella Gonzaga Novelare (  -1703)",
   "artist": "Circle of Harmen de Bye",
   "year": "17th century",
@@ -1986,28 +1966,6 @@
   "country": "",
   "title_language": "en",
   "inventory_number": "SPKK s6"
- },
- {
-  "title": "La Corniche near Monaco",
-  "artist": "Claude Monet",
-  "year": "1884",
-  "medium": "Painting",
-  "gallery": "Van Gogh Museum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_La_Corniche_near_Monaco_-_Google_Art_Project.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Corniche_near_Monaco_-_Google_Art_Project.jpg",
-  "source_key": "wikidata:Q17324913",
-  "same_as": [
-   "commons:Claude Monet - La Corniche near Monaco - Google Art Project.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-auto-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "France",
-  "title_language": "en",
-  "artist_death_year": 1926,
-  "inventory_number": "SK-A-1892",
-  "artist_wikidata_id": "Q296"
  },
  {
   "title": "View of a River",
@@ -4550,50 +4508,6 @@
   "artist_death_year": 1785,
   "inventory_number": "SK-A-3826",
   "artist_wikidata_id": "Q18516540"
- },
- {
-  "title": "De doop van Christus in de Jordaan, rechter paneel van een drieluik",
-  "artist": "Hans van Coninxloo (I)",
-  "year": "1557",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Coninxloo_%28II%29_-_De_doop_van_Christus_in_de_Jordaan%2C_rechter_paneel_van_een_drieluik_-_SK-A-2587-3_-_Rijksmuseum.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Coninxloo_%28II%29_-_De_doop_van_Christus_in_de_Jordaan%2C_rechter_paneel_van_een_drieluik_-_SK-A-2587-3_-_Rijksmuseum.jpg",
-  "source_key": "wikidata:Q56045665",
-  "same_as": [
-   "commons:Jan van Coninxloo (II) - De doop van Christus in de Jordaan, rechter paneel van een drieluik - SK-A-2587-3 - Rijksmuseum.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-auto-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "Belgium",
-  "title_language": "en",
-  "artist_death_year": 1595,
-  "inventory_number": "SK-A-2587-3",
-  "artist_wikidata_id": "Q26429318"
- },
- {
-  "title": "De prediking van Johannes de Doper, linkerpaneel van een drieluik (1557), SK-A-2587-2 (2)",
-  "artist": "Hans van Coninxloo (I)",
-  "year": "1557",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_van_Coninxloo_%28II%29_-_De_prediking_van_Johannes_de_Doper%2C_linkerpaneel_van_een_drieluik_-_SK-A-2587-2_-_Rijksmuseum.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Coninxloo_%28II%29_-_De_prediking_van_Johannes_de_Doper%2C_linkerpaneel_van_een_drieluik_-_SK-A-2587-2_-_Rijksmuseum.jpg",
-  "source_key": "wikidata:Q56045663",
-  "same_as": [
-   "commons:Jan van Coninxloo (II) - De prediking van Johannes de Doper, linkerpaneel van een drieluik - SK-A-2587-2 - Rijksmuseum.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-auto-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "Belgium",
-  "title_language": "en",
-  "artist_death_year": 1595,
-  "inventory_number": "SK-A-2587-2",
-  "artist_wikidata_id": "Q26429318"
  },
  {
   "title": "Haven met zeilschepen en ponteveer",
@@ -9987,28 +9901,6 @@
   "artist_wikidata_id": "Q6789796"
  },
  {
-  "title": "John the Baptist",
-  "artist": "Matthias Stom",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum Twenthe",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthias_Stomer_-_Johannes_de_Doper_-_BR1383_-_Rijksmuseum_Twenthe.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Matthias_Stomer_-_Johannes_de_Doper_-_BR1383_-_Rijksmuseum_Twenthe.jpg",
-  "source_key": "wikidata:Q43085252",
-  "same_as": [
-   "commons:Matthias Stomer - Johannes de Doper - BR1383 - Rijksmuseum Twenthe.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-auto-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "Netherlands",
-  "title_language": "en",
-  "artist_death_year": 1660,
-  "inventory_number": "SK-A-216",
-  "artist_wikidata_id": "Q949627"
- },
- {
   "title": "The Noord-West-Buitensingel in The Hague",
   "artist": "Matthijs Maris",
   "year": "1860s",
@@ -10095,28 +9987,6 @@
   "artist_death_year": 1917,
   "inventory_number": "SK-A-3687",
   "artist_wikidata_id": "Q1375830"
- },
- {
-  "title": "A Watermill (1664), 884",
-  "artist": "Meindert Hobbema",
-  "year": "1664",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Een_watermolen_Rijksmuseum_SK-A-156.jpeg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Een_watermolen_Rijksmuseum_SK-A-156.jpeg",
-  "source_key": "wikidata:Q17319863",
-  "same_as": [
-   "commons:Een watermolen Rijksmuseum SK-A-156.jpeg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "CC0",
-  "attribution": "Wikimedia Commons",
-  "country": "Netherlands",
-  "title_language": "en",
-  "artist_death_year": 1709,
-  "inventory_number": "884",
-  "artist_wikidata_id": "Q336908"
  },
  {
   "title": "A Watermill (1664), SA 7512",
@@ -10973,28 +10843,6 @@
   "artist_wikidata_id": "Q18608031"
  },
  {
-  "title": "Kartenspieler mit einer pfeiferauchenden Frau",
-  "artist": "Pieter Jansz Quast",
-  "year": "17th century",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaartspelers_met_een_pijprokende_vrouw%2C_SK-A-1298.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kaartspelers_met_een_pijprokende_vrouw%2C_SK-A-1298.jpg",
-  "source_key": "wikidata:Q114298383",
-  "same_as": [
-   "commons:Kaartspelers met een pijprokende vrouw, SK-A-1298.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "CC0",
-  "license_basis": "CC0",
-  "attribution": "Wikimedia Commons",
-  "country": "Netherlands",
-  "title_language": "de",
-  "artist_death_year": 1647,
-  "inventory_number": "SK-A-1298",
-  "artist_wikidata_id": "Q874537"
- },
- {
   "title": "Jacoba of Bavaria (1401-1436), countess of Holland and Zeeland",
   "artist": "Pieter Sebes",
   "year": "1879",
@@ -11213,49 +11061,6 @@
   "artist_death_year": 1842,
   "inventory_number": "B134",
   "artist_wikidata_id": "Q5102063"
- },
- {
-  "title": "Zacharias in the temple",
-  "artist": "Rembrandt van Rijn",
-  "year": "1633",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Zacharius-vis-high-res-sRGB.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Zacharius-vis-high-res-sRGB.jpg",
-  "source_key": "wikidata:Q21856038",
-  "same_as": [
-   "commons:Rembrandt - Zacharius-vis-high-res-sRGB.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "Public domain",
-  "license_basis": "PD-old-100-expired",
-  "attribution": "Wikimedia Commons",
-  "country": "Netherlands",
-  "title_language": "en",
-  "artist_death_year": 1669,
-  "artist_wikidata_id": "Q5598"
- },
- {
-  "title": "Oopjen Coppit (1611-1689)",
-  "artist": "Rembrandt van Rijn",
-  "year": "1634",
-  "medium": "Painting",
-  "gallery": "Rijksmuseum",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oopjen_Coppit_%281611-1689%29_Portret_van_Oopjen_Coppit%2C_SK-C-1768.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Oopjen_Coppit_%281611-1689%29_Portret_van_Oopjen_Coppit%2C_SK-C-1768.jpg",
-  "source_key": "wikidata:Q19421160",
-  "same_as": [
-   "commons:Oopjen Coppit (1611-1689) Portret van Oopjen Coppit, SK-C-1768.jpg"
-  ],
-  "is_age_restricted": false,
-  "license": "CC0",
-  "license_basis": "CC0",
-  "attribution": "Wikimedia Commons",
-  "country": "Netherlands",
-  "title_language": "en",
-  "artist_death_year": 1669,
-  "inventory_number": "RF 2016 2",
-  "artist_wikidata_id": "Q5598"
  },
  {
   "title": "Landscape with Cottages on the Heath",
