@@ -736,5 +736,143 @@
   "museum": "Nelson-Atkins Museum of Art",
   "gallery": "Nelson-Atkins Museum of Art",
   "added": "2026-11-29"
+ },
+ {
+  "shard": "petitpalais-0000",
+  "museum": "Petit Palais (Paris)",
+  "gallery": "Petit Palais",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "carnavalet-0000",
+  "museum": "Musée Carnavalet",
+  "gallery": "Musée Carnavalet",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "versailles-0000",
+  "museum": "Palace of Versailles",
+  "gallery": "Palace of Versailles",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "thyssen-0000",
+  "museum": "Thyssen-Bornemisza Museum",
+  "gallery": "Thyssen-Bornemisza Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "cognacqjay-0000",
+  "museum": "Musée Cognacq-Jay",
+  "gallery": "Musée Cognacq-Jay",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "marineparis-0000",
+  "museum": "Musée national de la Marine (Paris)",
+  "gallery": "Musée national de la Marine - Paris",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "sanfernando-0000",
+  "museum": "Royal Academy of Fine Arts of San Fernando",
+  "gallery": "Royal Academy of Fine Arts of San Fernando",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "marmottan-0000",
+  "museum": "Musée Marmottan Monet",
+  "gallery": "Musée Marmottan Monet",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "victorhugo-0000",
+  "museum": "Maison de Victor Hugo",
+  "gallery": "Maison de Victor Hugo",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "lazarogaldiano-0000",
+  "museum": "Lázaro Galdiano Museum",
+  "gallery": "Lázaro Galdiano Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "orangerie-0000",
+  "museum": "Musée de l'Orangerie (Walter-Guillaume collection)",
+  "gallery": "Musée de l'Orangerie",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "reinasofia-0000",
+  "museum": "Museo Reina Sofía",
+  "gallery": "Museo Nacional Centro de Arte Reina Sofía",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "vieromantique-0000",
+  "museum": "Musée de la Vie romantique",
+  "gallery": "Musée de la Vie romantique",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "mamparis-0000",
+  "museum": "Musée d'Art Moderne de Paris",
+  "gallery": "Musée d'Art Moderne de Paris",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "artsdecoratifs-0000",
+  "museum": "Musée des Arts Décoratifs",
+  "gallery": "Musée des Arts Décoratifs",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "museearmee-0000",
+  "museum": "Musée de l'Armée",
+  "gallery": "Musée de l'Armée",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "amsterdammuseum-0000",
+  "museum": "Amsterdam Museum",
+  "gallery": "Amsterdam Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "boijmans-0000",
+  "museum": "Museum Boijmans Van Beuningen",
+  "gallery": "Museum Boijmans Van Beuningen",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "mskgent-0000",
+  "museum": "Museum of Fine Arts Ghent",
+  "gallery": "Museum of Fine Arts Ghent (MSK)",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "friesmuseum-0000",
+  "museum": "Fries Museum",
+  "gallery": "Fries Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "centraalmuseum-0000",
+  "museum": "Centraal Museum",
+  "gallery": "Centraal Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "groninger-0000",
+  "museum": "Groninger Museum",
+  "gallery": "Groninger Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "dordrecht-0000",
+  "museum": "Dordrechts Museum",
+  "gallery": "Dordrechts Museum",
+  "added": "2026-11-29"
  }
 ]
