@@ -13951,8 +13951,8 @@
     "drawing": 0,
     "total": 88
    },
-   "artelier_works": 2,
-   "artelier_checked": "2026-11-03"
+   "artelier_works": 30,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q23649001",
@@ -23460,8 +23460,8 @@
     "drawing": 0,
     "total": 59
    },
-   "artelier_works": 0,
-   "artelier_checked": "2026-11-05",
+   "artelier_works": 3,
+   "artelier_checked": "2026-11-29",
    "commons_clean": 36,
    "commons_checked": "2026-11-05"
   },
@@ -25153,8 +25153,8 @@
     "drawing": 5,
     "total": 55
    },
-   "artelier_works": 0,
-   "artelier_checked": "2026-11-08",
+   "artelier_works": 13,
+   "artelier_checked": "2026-11-29",
    "commons_clean": 36,
    "commons_checked": "2026-11-08"
   },
@@ -29615,7 +29615,9 @@
     "total": 48
    },
    "artelier_works": 2,
-   "artelier_checked": "2026-11-12"
+   "artelier_checked": "2026-11-29",
+   "commons_clean": 46,
+   "commons_checked": "2026-11-29"
   },
   {
    "qid": "Q474810",
@@ -30026,7 +30028,9 @@
     "total": 47
    },
    "artelier_works": 1,
-   "artelier_checked": "2026-11-12"
+   "artelier_checked": "2026-11-29",
+   "commons_clean": 48,
+   "commons_checked": "2026-11-29"
   },
   {
    "qid": "Q2070040",
@@ -30094,8 +30098,8 @@
     "drawing": 2,
     "total": 47
    },
-   "artelier_works": 1,
-   "artelier_checked": "2026-11-03"
+   "artelier_works": 15,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q2401049",
@@ -33704,7 +33708,7 @@
     "total": 42
    },
    "artelier_works": 5,
-   "artelier_checked": "2026-11-12",
+   "artelier_checked": "2026-11-29",
    "commons_clean": 42,
    "commons_checked": "2026-11-12"
   },
@@ -33774,7 +33778,7 @@
     "total": 42
    },
    "artelier_works": 0,
-   "artelier_checked": "2026-11-12",
+   "artelier_checked": "2026-11-29",
    "commons_clean": 41,
    "commons_checked": "2026-11-12"
   },
@@ -34903,8 +34907,8 @@
     "drawing": 0,
     "total": 40
    },
-   "artelier_works": 1,
-   "artelier_checked": "2026-11-12"
+   "artelier_works": 5,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q1258585",

@@ -938,5 +938,21 @@
   "death_year": 1854,
   "nationality": "United Kingdom of Great Britain and Ireland",
   "description": "English customs official and artist (1778–1854)"
+ },
+ {
+  "shard": "brickdale-0000",
+  "artist": "Eleanor Fortescue-Brickdale",
+  "qid": "Q434282",
+  "added": "2026-11-29",
+  "birth_year": 1872,
+  "death_year": 1945,
+  "nationality": "United Kingdom",
+  "description": "British artist (1872-1945)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanor_Fortescue-Brickdale.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Eleanor_Fortescue-Brickdale.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
  }
 ]
