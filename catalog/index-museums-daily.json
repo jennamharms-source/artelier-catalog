@@ -724,5 +724,17 @@
   "museum": "Musée des Beaux-Arts de Chartres",
   "gallery": "Musée des Beaux-Arts de Chartres",
   "added": "2026-11-28"
+ },
+ {
+  "shard": "walters-0000",
+  "museum": "Walters Art Museum",
+  "gallery": "The Walters Art Museum",
+  "added": "2026-11-29"
+ },
+ {
+  "shard": "nelsonatkins-0000",
+  "museum": "Nelson-Atkins Museum of Art",
+  "gallery": "Nelson-Atkins Museum of Art",
+  "added": "2026-11-29"
  }
 ]
