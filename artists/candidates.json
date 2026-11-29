@@ -1353,7 +1353,9 @@
     "print": 46,
     "drawing": 4,
     "total": 442
-   }
+   },
+   "artelier_works": 97,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q270658",
@@ -1412,7 +1414,11 @@
     "print": 402,
     "drawing": 4,
     "total": 425
-   }
+   },
+   "artelier_works": 2,
+   "artelier_checked": "2026-11-29",
+   "commons_clean": 424,
+   "commons_checked": "2026-11-29"
   },
   {
    "qid": "Q110701399",
@@ -1448,7 +1454,11 @@
     "print": 415,
     "drawing": 3,
     "total": 421
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-11-29",
+   "commons_clean": 425,
+   "commons_checked": "2026-11-29"
   },
   {
    "qid": "Q6226471",
@@ -1580,7 +1590,11 @@
     "print": 0,
     "drawing": 0,
     "total": 398
-   }
+   },
+   "artelier_works": 1,
+   "artelier_checked": "2026-11-29",
+   "commons_clean": 398,
+   "commons_checked": "2026-11-29"
   },
   {
    "qid": "Q448555",
@@ -1877,7 +1891,11 @@
     "print": 0,
     "drawing": 0,
     "total": 360
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-11-29",
+   "commons_clean": 360,
+   "commons_checked": "2026-11-29"
   },
   {
    "qid": "Q252357",
@@ -1895,7 +1913,9 @@
     "print": 48,
     "drawing": 4,
     "total": 357
-   }
+   },
+   "artelier_works": 74,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q58310588",
@@ -3566,7 +3586,9 @@
     "print": 0,
     "drawing": 2,
     "total": 240
-   }
+   },
+   "artelier_works": 30,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q29231",
@@ -3731,7 +3753,9 @@
     "print": 6,
     "drawing": 0,
     "total": 232
-   }
+   },
+   "artelier_works": 45,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q48566",
@@ -4934,7 +4958,9 @@
     "print": 0,
     "drawing": 10,
     "total": 188
-   }
+   },
+   "artelier_works": 40,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q320980",
@@ -5002,7 +5028,9 @@
     "print": 1,
     "drawing": 3,
     "total": 187
-   }
+   },
+   "artelier_works": 15,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q314889",
@@ -6280,7 +6308,9 @@
     "print": 0,
     "drawing": 6,
     "total": 162
-   }
+   },
+   "artelier_works": 50,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q265820",
@@ -7864,7 +7894,9 @@
     "print": 0,
     "drawing": 0,
     "total": 137
-   }
+   },
+   "artelier_works": 40,
+   "artelier_checked": "2026-11-29"
   },
   {
    "qid": "Q704585",
@@ -29188,8 +29220,8 @@
     "drawing": 1,
     "total": 48
    },
-   "artelier_works": 0,
-   "artelier_checked": "2026-11-10",
+   "artelier_works": 34,
+   "artelier_checked": "2026-11-29",
    "commons_clean": 48,
    "commons_checked": "2026-11-10"
   },

@@ -894,5 +894,49 @@
    "image_license": "public_domain",
    "image_credit": "Anonymous Unknown author"
   }
+ },
+ {
+  "shard": "audubon-0000",
+  "artist": "John James Audubon",
+  "qid": "Q182882",
+  "added": "2026-11-29",
+  "birth_year": 1785,
+  "death_year": 1851,
+  "nationality": "France",
+  "art_movement": "Naturalism",
+  "description": "French-American ornithologist, naturalist, and painter (1785–1851)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/John_James_Audubon_1826.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:John_James_Audubon_1826.jpg",
+   "image_license": "public_domain",
+   "image_credit": "John Syme"
+  }
+ },
+ {
+  "shard": "mednyanszky-0000",
+  "artist": "László Mednyánszky",
+  "qid": "Q652975",
+  "added": "2026-11-29",
+  "birth_year": 1852,
+  "death_year": 1919,
+  "nationality": "Hungary",
+  "art_movement": "Impressionism",
+  "description": "Hungarian artist, painter (1852-1919)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ladislav_Medny%C3%A1nszky.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ladislav_Medny%C3%A1nszky.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "hastings-0000",
+  "artist": "Thomas Hastings",
+  "qid": "Q18672468",
+  "added": "2026-11-29",
+  "birth_year": 1778,
+  "death_year": 1854,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "description": "English customs official and artist (1778–1854)"
  }
 ]
