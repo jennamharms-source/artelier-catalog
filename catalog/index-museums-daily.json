@@ -880,5 +880,17 @@
   "museum": "Rijksmuseum",
   "gallery": "Rijksmuseum",
   "added": "2026-11-30"
+ },
+ {
+  "shard": "lacma-0000",
+  "museum": "Los Angeles County Museum of Art",
+  "gallery": "Los Angeles County Museum of Art",
+  "added": "2026-11-30"
+ },
+ {
+  "shard": "saam-0000",
+  "museum": "Smithsonian American Art Museum",
+  "gallery": "Smithsonian American Art Museum",
+  "added": "2026-11-30"
  }
 ]
