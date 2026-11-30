@@ -2055,6 +2055,12 @@
   "image_license": "public_domain",
   "image_credit": "Unknown authorUnknown author"
  },
+ "Q1389068": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Pennell.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Pennell.jpg",
+  "image_license": "public_domain",
+  "image_credit": "William Shewell Ellis (1876-1931)"
+ },
  "Q1391765": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guariento.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Guariento.jpg",
@@ -5031,6 +5037,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_J.C._Hamburger_%281840-1842%29_door_Nicolaas_Pieneman.jpg",
   "image_license": "public_domain",
   "image_credit": "Nicolaas Pieneman"
+ },
+ "Q204936": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate_Greenaway_by_Elliott_%26_Fry_%28cropped%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Kate_Greenaway_by_Elliott_%26_Fry_%28cropped%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Elliott & Fry"
  },
  "Q2052063": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_de_schilder_Antonie_Sminck_Pitloo_door_Pieter_Van_Hanselaere_%28ca._1814%29.jpg?width=500",
