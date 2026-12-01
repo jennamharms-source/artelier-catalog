@@ -1002,5 +1002,45 @@
    "image_license": "public_domain",
    "image_credit": "Shitao ( 石濤 )"
   }
+ },
+ {
+  "shard": "offor-0000",
+  "artist": "Beatrice Offor",
+  "qid": "Q4877182",
+  "added": "2026-12-01",
+  "birth_year": 1864,
+  "death_year": 1920,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "description": "British painter (1864-1920)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beatrice_Offor.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Beatrice_Offor.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "gillray-0000",
+  "artist": "James Gillray",
+  "qid": "Q520806",
+  "added": "2026-12-01",
+  "birth_year": 1756,
+  "death_year": 1815,
+  "nationality": "United Kingdom",
+  "description": "British caricaturist and printmaker (1756-1815)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jamesgillrayportrait.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Jamesgillrayportrait.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Charles Turner, after James Gillray"
+  }
+ },
+ {
+  "shard": "freire-0000",
+  "artist": "José Joaquim Freire",
+  "qid": "Q53500837",
+  "added": "2026-12-01",
+  "birth_year": 1760,
+  "death_year": 1847
  }
 ]
