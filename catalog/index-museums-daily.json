@@ -1144,5 +1144,17 @@
   "museum": "Het Loo Palace",
   "gallery": "Het Loo Palace",
   "added": "2026-11-30"
+ },
+ {
+  "shard": "ngv-0000",
+  "museum": "National Gallery of Victoria",
+  "gallery": "National Gallery of Victoria",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "detroit-0000",
+  "museum": "Detroit Institute of Arts",
+  "gallery": "Detroit Institute of Arts",
+  "added": "2026-12-01"
  }
 ]
