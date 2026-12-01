@@ -1156,5 +1156,53 @@
   "museum": "Detroit Institute of Arts",
   "gallery": "Detroit Institute of Arts",
   "added": "2026-12-01"
+ },
+ {
+  "shard": "belvedere-0000",
+  "museum": "Belvedere",
+  "gallery": "Belvedere",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "slovakng-0000",
+  "museum": "Slovak National Gallery",
+  "gallery": "Slovak National Gallery",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "ngireland-0000",
+  "museum": "National Gallery of Ireland",
+  "gallery": "National Gallery of Ireland",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "krakownm-0000",
+  "museum": "National Museum in Kraków",
+  "gallery": "National Museum in Kraków",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "artestonia-0000",
+  "museum": "Art Museum of Estonia",
+  "gallery": "Kumu Art Museum",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "skdresden-0000",
+  "museum": "Staatliche Kunstsammlungen Dresden",
+  "gallery": "Gemäldegalerie Alte Meister",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "npgsweden-0000",
+  "museum": "National Portrait Gallery of Sweden",
+  "gallery": "National Portrait Gallery of Sweden",
+  "added": "2026-12-01"
+ },
+ {
+  "shard": "ngprague-0000",
+  "museum": "National Gallery Prague",
+  "gallery": "National Gallery Prague",
+  "added": "2026-12-01"
  }
 ]
