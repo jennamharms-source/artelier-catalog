@@ -6791,6 +6791,12 @@
   "image_license": "public_domain",
   "image_credit": "Unknown authorUnknown author"
  },
+ "Q2591521": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Henry_Thomas_Alken_as_Ben_Tally_O.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_Thomas_Alken_as_Ben_Tally_O.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Gilbey, Walter"
+ },
  "Q25918077": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9_Pujos_Selfportrait.png?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Pujos_Selfportrait.png",
@@ -15453,6 +15459,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Domenico_Tintoretto_%28Domenico_Robusti%29_-_Bildnis_eines_Malers_-_965_-_Bavarian_State_Painting_Collections.jpg",
   "image_license": "public_domain",
   "image_credit": "Domenico Tintoretto"
+ },
+ "Q707101": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschvogel_Self_Portrait.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Hirschvogel_Self_Portrait.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Wikimedia Commons"
  },
  "Q707239": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9rard_Audran_Gallica.jpg?width=500",

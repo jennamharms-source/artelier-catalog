@@ -114,6 +114,7 @@ CITY_TYPES = {'Q515', 'Q1549591', 'Q5119', 'Q1637706', 'Q200250', 'Q1093829', 'Q
               'Q856076', 'Q7930989', 'Q1763214', 'Q15127012', 'Q1906268', 'Q2264924', 'Q1187811', 'Q1115575', 'Q532'}
 # Wikidata names (normalized) that Artelier spells differently beyond case, accents, "the" and "&"
 HOLDER_ALIASES = {
+    'pinacoteca de sao paulo': 'Pinacoteca de São Paulo - Pina Luz',   # Artelier splits the Pinacoteca by building; the collection's main building is Pina Luz
     'aberdeen archives gallery and museums collections': 'Aberdeen Art Gallery',   # Aberdeen City Council umbrella (Q113672012)
     'musee du petit palais': 'Musée du Petit Palais - Avignon', 'musee des beaux arts de la ville de paris': 'Petit Palais',   # Wikidata's "Musée du Petit Palais" is Avignon (Q1664416)
     'musee national d art moderne': 'Maison Pompidou', 'musee d art moderne de paris': "Musée d'Art Moderne de Paris",

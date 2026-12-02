@@ -1042,5 +1042,48 @@
   "added": "2026-12-01",
   "birth_year": 1760,
   "death_year": 1847
+ },
+ {
+  "shard": "brofeldt-0000",
+  "artist": "Venny Soldan-Brofeldt",
+  "qid": "Q4009687",
+  "added": "2026-12-02",
+  "birth_year": 1863,
+  "death_year": 1945,
+  "nationality": "Finland",
+  "description": "Finland Swedish visual artist and painter (1863-1945)"
+ },
+ {
+  "shard": "hirschvogel-0000",
+  "artist": "Augustin Hirschvogel",
+  "qid": "Q707101",
+  "added": "2026-12-02",
+  "birth_year": 1503,
+  "death_year": 1553,
+  "nationality": "Germany",
+  "art_movement": "German Renaissance",
+  "description": "16th century German artist, mathematician, and cartographer (1503-1553)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hirschvogel_Self_Portrait.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Hirschvogel_Self_Portrait.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Wikimedia Commons"
+  }
+ },
+ {
+  "shard": "alken-0000",
+  "artist": "Henry Thomas Alken",
+  "qid": "Q2591521",
+  "added": "2026-12-02",
+  "birth_year": 1784,
+  "death_year": 1851,
+  "nationality": "Kingdom of Great Britain",
+  "description": "British artist (1785-1851)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Henry_Thomas_Alken_as_Ben_Tally_O.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_Thomas_Alken_as_Ben_Tally_O.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Gilbey, Walter"
+  }
  }
 ]
