@@ -1216,5 +1216,113 @@
   "museum": "Minneapolis Institute of Art",
   "gallery": "Minneapolis Institute of Art",
   "added": "2026-12-03"
+ },
+ {
+  "shard": "staatkunst-0000",
+  "museum": "Staatliche Kunsthalle Karlsruhe",
+  "gallery": "Staatliche Kunsthalle Karlsruhe",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "kunstzuric-0000",
+  "museum": "Kunsthaus Zürich",
+  "gallery": "Kunsthaus Zürich",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "wallr-0000",
+  "museum": "Wallraf–Richartz Museum",
+  "gallery": "Wallraf–Richartz Museum",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "altenatio-0000",
+  "museum": "Alte Nationalgalerie",
+  "gallery": "Alte Nationalgalerie",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "hunga-0000",
+  "museum": "Hungarian National Gallery",
+  "gallery": "Hungarian National Gallery",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "germanatio-0000",
+  "museum": "Germanisches Nationalmuseum",
+  "gallery": "Germanisches Nationalmuseum",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "tartupaint-0000",
+  "museum": "Tartu Art Museum",
+  "gallery": "Tartu Art Museum",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "oslo-0000",
+  "museum": "Oslo Museum",
+  "gallery": "Oslo Museum",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "kunstbasel-0000",
+  "museum": "Kunstmuseum Basel",
+  "gallery": "Kunstmuseum Basel",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "gothe-0000",
+  "museum": "Gothenburg Museum of Art",
+  "gallery": "Gothenburg Museum of Art",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "hambukunst-0000",
+  "museum": "Hamburger Kunsthalle",
+  "gallery": "Hamburger Kunsthalle",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "lenba-0000",
+  "museum": "Lenbachhaus",
+  "gallery": "Lenbachhaus",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "eastslova-0000",
+  "museum": "East Slovak Gallery",
+  "gallery": "East Slovak Gallery",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "augus-0000",
+  "museum": "Augustiner Museum",
+  "gallery": "Augustiner Museum",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "palacwilan-0000",
+  "museum": "Wilanów Palace",
+  "gallery": "Wilanów Palace",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "skage-0000",
+  "museum": "Skagens Museum",
+  "gallery": "Skagens Museum",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "berligaler-0000",
+  "museum": "Berlinische Galerie",
+  "gallery": "Berlinische Galerie",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "royalcastl-0000",
+  "museum": "Royal Castle in Warsaw",
+  "gallery": "Royal Castle in Warsaw",
+  "added": "2026-12-03"
  }
 ]
