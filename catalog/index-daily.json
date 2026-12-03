@@ -1085,5 +1085,42 @@
    "image_license": "public_domain",
    "image_credit": "Gilbey, Walter"
   }
+ },
+ {
+  "shard": "haughton-0000",
+  "artist": "Benjamin Haughton",
+  "qid": "Q4888793",
+  "added": "2026-12-03",
+  "birth_year": 1865,
+  "death_year": 1924,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "description": "English painter of landscapes (1865-1924)"
+ },
+ {
+  "shard": "yoshitoshi-0000",
+  "artist": "Tsukioka Yoshitoshi",
+  "qid": "Q467337",
+  "added": "2026-12-03",
+  "birth_year": 1839,
+  "death_year": 1892,
+  "nationality": "Japan",
+  "description": "Japanese artist and printmaker (1839–1892)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsukioka_Yoshitoshi_Photograph_c1882.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Tsukioka_Yoshitoshi_Photograph_c1882.png",
+   "image_license": "public_domain",
+   "image_credit": "Unknown"
+  }
+ },
+ {
+  "shard": "benoist-0000",
+  "artist": "Marie-Guillemine Benoist",
+  "qid": "Q118810",
+  "added": "2026-12-03",
+  "birth_year": 1768,
+  "death_year": 1826,
+  "nationality": "France",
+  "art_movement": "Neoclassicism",
+  "description": "French painter (1768–1826)"
  }
 ]
