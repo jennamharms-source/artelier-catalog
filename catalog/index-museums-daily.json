@@ -1204,5 +1204,17 @@
   "museum": "National Gallery Prague",
   "gallery": "National Gallery Prague",
   "added": "2026-12-01"
+ },
+ {
+  "shard": "ycba-0000",
+  "museum": "Yale Center for British Art",
+  "gallery": "Yale Center for British Art",
+  "added": "2026-12-03"
+ },
+ {
+  "shard": "mia-0000",
+  "museum": "Minneapolis Institute of Art",
+  "gallery": "Minneapolis Institute of Art",
+  "added": "2026-12-03"
  }
 ]
