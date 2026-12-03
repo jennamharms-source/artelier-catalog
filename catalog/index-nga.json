@@ -2,8 +2,8 @@
   "source": "National Gallery of Art open data",
   "source_repo": "https://github.com/NationalGalleryOfArt/opendata",
   "license": "CC0; open-access images only (published_images.openaccess)",
-  "records": 53142,
-  "artists": 6089,
+  "records": 53171,
+  "artists": 6093,
   "shards": 11,
   "shard_files": [
     "nga-0000.json",
