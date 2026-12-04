@@ -1336,5 +1336,455 @@
   "museum": "National Gallery of Canada",
   "gallery": "National Gallery of Canada",
   "added": "2026-12-04"
+ },
+ {
+  "shard": "stuttgart-0000",
+  "museum": "Staatsgalerie Stuttgart",
+  "gallery": "Staatsgalerie Stuttgart",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "antonulrich-0000",
+  "museum": "Herzog Anton Ulrich Museum",
+  "gallery": "Herzog Anton Ulrich Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "nivaagaard-0000",
+  "museum": "Nivaagaard Museum",
+  "gallery": "Nivaagaard Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mdbkleipzig-0000",
+  "museum": "Museum der bildenden Künste",
+  "gallery": "Museum der bildenden Künste",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "lwlmuenster-0000",
+  "museum": "Westphalian State Museum of Art and Cultural History",
+  "gallery": "Westphalian State Museum of Art and Cultural History",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mnpoznan-0000",
+  "museum": "National Museum in Poznań",
+  "gallery": "National Museum in Poznań",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mnwroclaw-0000",
+  "museum": "National Museum in Wrocław",
+  "gallery": "National Museum in Wrocław",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "landesmuseumhannover-0000",
+  "museum": "Landesmuseum Hannover",
+  "gallery": "Landesmuseum Hannover",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "liechtenstein-0000",
+  "museum": "Liechtenstein Museum",
+  "gallery": "Liechtenstein Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "wawel-0000",
+  "museum": "Wawel Castle",
+  "gallery": "Wawel Royal Castle",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "nmslovenia-0000",
+  "museum": "National Museum of Slovenia",
+  "gallery": "National Museum of Slovenia",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "orava-0000",
+  "museum": "Orava Gallery",
+  "gallery": "Orava Gallery",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "zmetak-0000",
+  "museum": "Ernest Zmeták Art Gallery",
+  "gallery": "Ernest Zmeták Art Gallery",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "kunsthallebremen-0000",
+  "museum": "Kunsthalle Bremen",
+  "gallery": "Kunsthalle Bremen",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "schwerin-0000",
+  "museum": "Staatliches Museum Schwerin",
+  "gallery": "Staatliches Museum Schwerin",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "hallwyl-0000",
+  "museum": "Hallwyl Museum",
+  "gallery": "Hallwyl Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mahgeneve-0000",
+  "museum": "Museum of Art and History Geneva",
+  "gallery": "Museum of Art and History Geneva",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "ngslovenia-0000",
+  "museum": "National Gallery of Slovenia",
+  "gallery": "National Gallery of Slovenia",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "hirschsprung-0000",
+  "museum": "Hirschsprung Collection",
+  "gallery": "Hirschsprung Collection",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "skokloster-0000",
+  "museum": "Skokloster Castle",
+  "gallery": "Skokloster Castle",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "johnpaul-0000",
+  "museum": "Museum of John Paul II Collection",
+  "gallery": "Museum of John Paul II Collection",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "gotha-0000",
+  "museum": "Ducal Museum Gotha",
+  "gallery": "Ducal Museum Gotha",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mnkielce-0000",
+  "museum": "National Museum in Kielce",
+  "gallery": "National Museum in Kielce",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "trondheim-0000",
+  "museum": "Trondheim  art museum",
+  "gallery": "Trondheim Kunstmuseum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "norskfolkemuseum-0000",
+  "museum": "Norwegian Museum of Cultural History",
+  "gallery": "Norwegian Museum of Cultural History",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "museumludwig-0000",
+  "museum": "Museum Ludwig",
+  "gallery": "Museum Ludwig",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mnaromania-0000",
+  "museum": "National Museum of Art of Romania",
+  "gallery": "National Museum of Art of Romania",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "lillehammer-0000",
+  "museum": "Lillehammer Art Museum",
+  "gallery": "Lillehammer Art Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "glyptotek-0000",
+  "museum": "Ny Carlsberg Glyptotek",
+  "gallery": "Ny Carlsberg Glyptotek",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "frederiksborg-0000",
+  "museum": "The Museum of National History at Frederiksborg Castle",
+  "gallery": "The Museum of National History at Frederiksborg Castle",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "ngathens-0000",
+  "museum": "National Gallery of Athens",
+  "gallery": "National Gallery of Athens",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "kunstmuseumbern-0000",
+  "museum": "Kunstmuseum Bern",
+  "gallery": "Kunstmuseum Bern",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "flensburg-0000",
+  "museum": "Museumsberg Flensburg",
+  "gallery": "Museumsberg Flensburg",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "thiel-0000",
+  "museum": "Thiel Gallery",
+  "gallery": "Thiel Gallery",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "tartuwatercolor-0000",
+  "museum": "Tartu Art Museum's watercolor collection",
+  "gallery": "Tartu Art Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "kunstpalast-0000",
+  "museum": "Museum Kunstpalast",
+  "gallery": "Museum Kunstpalast",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "kassel-0000",
+  "museum": "Gemäldegalerie Alte Meister",
+  "gallery": "Gemäldegalerie Alte Meister - Kassel",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "ribe-0000",
+  "museum": "Ribe Kunstmuseum",
+  "gallery": "Ribe Kunstmuseum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "vonderheydt-0000",
+  "museum": "Von der Heydt Museum",
+  "gallery": "Von der Heydt Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "serlachius-0000",
+  "museum": "Gösta Serlachius Fine Arts Foundation",
+  "gallery": "Serlachius Museum Gösta",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "leopold-0000",
+  "museum": "Leopold Museum",
+  "gallery": "Leopold Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "akademievienna-0000",
+  "museum": "Academy of Fine Arts Vienna",
+  "gallery": "Academy of Fine Arts Vienna",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "oldenburg-0000",
+  "museum": "Niedersächsisches Landesmuseum für Kunst und Kulturgeschichte",
+  "gallery": "Niedersächsisches Landesmuseum für Kunst und Kulturgeschichte",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "barberini-0000",
+  "museum": "Museum Barberini",
+  "gallery": "Museum Barberini",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "rottenburg-0000",
+  "museum": "Museum of the Diocese of Rottenburg",
+  "gallery": "Museum of the Diocese of Rottenburg",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "folkwang-0000",
+  "museum": "Museum Folkwang",
+  "gallery": "Museum Folkwang",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "slovenethno-0000",
+  "museum": "Slovene Ethnographic Museum",
+  "gallery": "Slovene Ethnographic Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "apiculture-0000",
+  "museum": "Museum of Apiculture, Radovljica",
+  "gallery": "Museum of Apiculture, Radovljica",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "dhm-0000",
+  "museum": "Deutsches Historisches Museum",
+  "gallery": "Deutsches Historisches Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "albertina-0000",
+  "museum": "Albertina",
+  "gallery": "Albertina",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "roemerholz-0000",
+  "museum": "Museum collection Am Römerholz",
+  "gallery": "Oskar Reinhart Collection Am Römerholz",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "neuenationalgalerie-0000",
+  "museum": "Neue Nationalgalerie",
+  "gallery": "Neue Nationalgalerie",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "ordrupgaard-0000",
+  "museum": "Museum Ordrupgaard",
+  "gallery": "Museum Ordrupgaard",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "rigabourse-0000",
+  "museum": "Art Museum Riga Bourse",
+  "gallery": "Art Museum Riga Bourse",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "georgschaefer-0000",
+  "museum": "Museum Georg Schäfer",
+  "gallery": "Museum Georg Schäfer",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "lazienki-0000",
+  "museum": "Łazienki Palace",
+  "gallery": "Łazienki Palace",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "moravian-0000",
+  "museum": "Moravian Gallery in Brno",
+  "gallery": "Moravian Gallery in Brno",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "lodzmuseum-0000",
+  "museum": "Museum of Art in Łódź",
+  "gallery": "Museum of Art in Łódź",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "barockgalerie-0000",
+  "museum": "Deutsche Barockgalerie",
+  "gallery": "Deutsche Barockgalerie",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "suermondt-0000",
+  "museum": "Suermondt-Ludwig-Museum",
+  "gallery": "Suermondt-Ludwig-Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "langmatt-0000",
+  "museum": "Museum Langmatt Sidney and Jenny Brown Foundation",
+  "gallery": "Museum Langmatt",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "thorvaldsen-0000",
+  "museum": "Thorvaldsen Museum",
+  "gallery": "Thorvaldsen Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "bodemuseum-0000",
+  "museum": "Bode Museum",
+  "gallery": "Bode-Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "mngdansk-0000",
+  "museum": "National Museum in Gdańsk",
+  "gallery": "National Museum in Gdańsk",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "bamberghist-0000",
+  "museum": "Historical Museum Bamberg",
+  "gallery": "Historical Museum Bamberg",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "pommersches-0000",
+  "museum": "Pomeranian State Museum",
+  "gallery": "Pomeranian State Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "brukenthal-0000",
+  "museum": "Brukenthal National Museum",
+  "gallery": "Brukenthal National Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "kadriorg-0000",
+  "museum": "Art Museum of Estonia's Foreign Painting Collection",
+  "gallery": "Kadriorg Art Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "czartoryski-0000",
+  "museum": "Czartoryski Museum",
+  "gallery": "Czartoryski Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "hungnatmuseum-0000",
+  "museum": "Hungarian National Museum",
+  "gallery": "Hungarian National Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "npglondon-0000",
+  "museum": "National Portrait Gallery",
+  "gallery": "National Portrait Gallery",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "rmg-0000",
+  "museum": "Royal Museums Greenwich",
+  "gallery": "National Maritime Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "walkerliverpool-0000",
+  "museum": "Walker Art Gallery",
+  "gallery": "Walker Art Gallery",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "fitzwilliam-0000",
+  "museum": "Fitzwilliam Museum",
+  "gallery": "Fitzwilliam Museum",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "bowesmuseum-0000",
+  "museum": "Bowes Museum",
+  "gallery": "Bowes Museum",
+  "added": "2026-12-04"
  }
 ]

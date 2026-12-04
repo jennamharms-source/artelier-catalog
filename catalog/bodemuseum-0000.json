@@ -1,0 +1,88 @@
+[
+ {
+  "title": "Temptation of St. Anthony",
+  "artist": "David Teniers",
+  "year": "1647",
+  "medium": "Painting",
+  "gallery": "Gemäldegalerie Berlin",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Teniers_%28der_J%C3%BCngere%29_%281610_-_1690%29_-_The_temptation_of_Saint_Anthony_-_859_-_Gem%C3%A4ldegalerie.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:David_Teniers_%28der_J%C3%BCngere%29_%281610_-_1690%29_-_The_temptation_of_Saint_Anthony_-_859_-_Gem%C3%A4ldegalerie.jpg",
+  "source_key": "wikidata:Q28890626",
+  "same_as": [
+   "commons:David Teniers (der Jüngere) (1610 - 1690) - The temptation of Saint Anthony - 859 - Gemäldegalerie.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-auto-expired",
+  "attribution": "Wikimedia Commons",
+  "country": "Belgium",
+  "title_language": "en",
+  "artist_death_year": 1690,
+  "inventory_number": "859",
+  "artist_wikidata_id": "Q335022"
+ },
+ {
+  "title": "Portrait of an unknown family on a terrace",
+  "artist": "Gonzales Coques",
+  "year": "1648",
+  "medium": "Painting",
+  "gallery": "Bode-Museum",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gonzales_Coques_-_A_Family_%28Kaiser_Friedrich_Museum%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gonzales_Coques_-_A_Family_%28Kaiser_Friedrich_Museum%29.jpg",
+  "source_key": "wikidata:Q106033729",
+  "same_as": [
+   "commons:Gonzales Coques - A Family (Kaiser Friedrich Museum).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100-expired",
+  "attribution": "Wikimedia Commons",
+  "country": "Belgium",
+  "title_language": "en",
+  "artist_death_year": 1684,
+  "inventory_number": "301",
+  "artist_wikidata_id": "Q1537311"
+ },
+ {
+  "title": "Head of Christ",
+  "artist": "Rembrandt van Rijn",
+  "year": "1640s",
+  "medium": "Painting",
+  "gallery": "Gemäldegalerie Berlin",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christuskopf_-_Gem%C3%A4ldegalerie_Berlin_-_5250510.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Christuskopf_-_Gem%C3%A4ldegalerie_Berlin_-_5250510.jpg",
+  "source_key": "wikidata:Q1304358",
+  "same_as": [
+   "commons:Christuskopf - Gemäldegalerie Berlin - 5250510.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100-expired",
+  "attribution": "Wikimedia Commons",
+  "country": "Netherlands",
+  "title_language": "en",
+  "artist_death_year": 1669,
+  "inventory_number": "811C",
+  "artist_wikidata_id": "Q5598"
+ },
+ {
+  "title": "Portrait of a man",
+  "artist": "Unknown artist",
+  "year": "16th century",
+  "medium": "Painting",
+  "gallery": "Bode-Museum",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%C3%A4nder_-_Early_Netherlandish_Painting%2C_vol._11%2C_pl._152-1.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Friedl%C3%A4nder_-_Early_Netherlandish_Painting%2C_vol._11%2C_pl._152-1.jpg",
+  "source_key": "wikidata:Q114704504",
+  "same_as": [
+   "commons:Friedländer - Early Netherlandish Painting, vol. 11, pl. 152-1.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "",
+  "title_language": "en",
+  "inventory_number": "WRM 0455"
+ }
+]
