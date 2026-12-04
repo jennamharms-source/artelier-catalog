@@ -1122,5 +1122,42 @@
   "nationality": "France",
   "art_movement": "Neoclassicism",
   "description": "French painter (1768–1826)"
+ },
+ {
+  "shard": "atkins-0000",
+  "artist": "Anna Atkins",
+  "qid": "Q264269",
+  "added": "2026-12-04",
+  "birth_year": 1799,
+  "death_year": 1871,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "description": "English botanist and photographer (1799-1871)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna_Atkins_1861.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Anna_Atkins_1861.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "bangda-0000",
+  "artist": "Dong Bangda",
+  "qid": "Q16075853",
+  "added": "2026-12-04",
+  "birth_year": 1699,
+  "death_year": 1769,
+  "nationality": "Qing dynasty",
+  "description": "Chinese artist (1699–1769)"
+ },
+ {
+  "shard": "stradanus-0000",
+  "artist": "Jan van der Straet",
+  "qid": "Q143595",
+  "added": "2026-12-04",
+  "birth_year": 1523,
+  "death_year": 1605,
+  "nationality": "Habsburg Netherlands",
+  "art_movement": "Mannerism",
+  "description": "Flemish painter, draughtsman and tapestry designer (1523–1605)"
  }
 ]

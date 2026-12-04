@@ -3520,7 +3520,9 @@
     "print": 236,
     "drawing": 5,
     "total": 246
-   }
+   },
+   "artelier_works": 5,
+   "artelier_checked": "2026-12-04"
   },
   {
    "qid": "Q326066",
@@ -4085,7 +4087,9 @@
     "print": 0,
     "drawing": 182,
     "total": 228
-   }
+   },
+   "artelier_works": 8,
+   "artelier_checked": "2026-12-04"
   },
   {
    "qid": "Q207447",
@@ -4462,7 +4466,11 @@
     "print": 37,
     "drawing": 116,
     "total": 215
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-12-04",
+   "commons_clean": 218,
+   "commons_checked": "2026-12-04"
   },
   {
    "qid": "Q151152",
@@ -5487,7 +5495,11 @@
     "print": 0,
     "drawing": 2,
     "total": 180
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-12-04",
+   "commons_clean": 176,
+   "commons_checked": "2026-12-04"
   },
   {
    "qid": "Q164696",
@@ -6030,7 +6042,11 @@
     "print": 0,
     "drawing": 0,
     "total": 168
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-12-04",
+   "commons_clean": 168,
+   "commons_checked": "2026-12-04"
   },
   {
    "qid": "Q21727807",
@@ -7375,7 +7391,11 @@
     "print": 0,
     "drawing": 0,
     "total": 146
-   }
+   },
+   "artelier_works": 3,
+   "artelier_checked": "2026-12-04",
+   "commons_clean": 146,
+   "commons_checked": "2026-12-04"
   },
   {
    "qid": "Q2057733",
@@ -7938,7 +7958,11 @@
     "print": 0,
     "drawing": 0,
     "total": 140
-   }
+   },
+   "artelier_works": 5,
+   "artelier_checked": "2026-12-04",
+   "commons_clean": 140,
+   "commons_checked": "2026-12-04"
   },
   {
    "qid": "Q1365771",
@@ -8727,7 +8751,11 @@
     "print": 109,
     "drawing": 3,
     "total": 128
-   }
+   },
+   "artelier_works": 2,
+   "artelier_checked": "2026-12-04",
+   "commons_clean": 128,
+   "commons_checked": "2026-12-04"
   },
   {
    "qid": "Q21455394",
@@ -20557,7 +20585,9 @@
     "print": 0,
     "drawing": 0,
     "total": 66
-   }
+   },
+   "artelier_works": 9,
+   "artelier_checked": "2026-12-04"
   },
   {
    "qid": "Q2519261",
