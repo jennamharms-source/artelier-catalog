@@ -1324,5 +1324,17 @@
   "museum": "Royal Castle in Warsaw",
   "gallery": "Royal Castle in Warsaw",
   "added": "2026-12-03"
+ },
+ {
+  "shard": "agnsw-0000",
+  "museum": "Art Gallery of New South Wales",
+  "gallery": "Art Gallery of New South Wales",
+  "added": "2026-12-04"
+ },
+ {
+  "shard": "ngcanada-0000",
+  "museum": "National Gallery of Canada",
+  "gallery": "National Gallery of Canada",
+  "added": "2026-12-04"
  }
 ]
