@@ -54,6 +54,24 @@
   "collection": "National Museum of Art, Architecture and Design"
  },
  {
+  "title": "Hjemvendende fiskere. Skagen",
+  "artist": "Frits Thaulow",
+  "year": "1879",
+  "medium": "Painting",
+  "gallery": "Skagens Museum",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Hjemvendende_fiskere._Skagen_-_SKM1700_-_Skagens_Museum.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Hjemvendende_fiskere._Skagen_-_SKM1700_-_Skagens_Museum.png",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142193847",
+  "genre": "Genre scene",
+  "license_basis": "PD-old-100",
+  "qid": "Q142193847",
+  "collection": "Skagens Museum"
+ },
+ {
   "title": "On the coast. Motif from Jaeren, Norway",
   "artist": "Frits Thaulow",
   "year": "1879",
@@ -105,6 +123,24 @@
   "genre": "Genre scene",
   "license_basis": "CC0",
   "qid": "Q115386800",
+  "collection": "Oslo Museum"
+ },
+ {
+  "title": "Fra Saxegaardsgate",
+  "artist": "Frits Thaulow",
+  "year": "1880",
+  "medium": "Painting",
+  "gallery": "Oslo Museum",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Fra_Saxegaardsgate_-_OB.01077_-_Oslo_Museum.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Fra_Saxegaardsgate_-_OB.01077_-_Oslo_Museum.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "CC0",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142183969",
+  "genre": "Cityscape",
+  "license_basis": "CC0",
+  "qid": "Q142183969",
   "collection": "Oslo Museum"
  },
  {
@@ -193,6 +229,24 @@
   "license_basis": "PD-old-100",
   "qid": "Q20535958",
   "collection": "Statens Museum for Kunst"
+ },
+ {
+  "title": "Fru Ingeborg Thaulow",
+  "artist": "Frits Thaulow",
+  "year": "1882",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Ingeborg_Thaulow_-_Norsk_portrettarkiv_-_Riksantikvaren_-_T000058_%28cropped%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Ingeborg_Thaulow_-_Norsk_portrettarkiv_-_Riksantikvaren_-_T000058_(cropped).jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142202918",
+  "genre": "Portrait",
+  "license_basis": "PD-old-100",
+  "qid": "Q142202918",
+  "collection": ""
  },
  {
   "title": "Houses in Kragerø",
@@ -384,6 +438,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q55411195",
+  "genre": "Landscape",
   "license_basis": "PD-old-100",
   "qid": "Q55411195",
   "collection": "National Museum of Art, Architecture and Design"
@@ -532,6 +587,23 @@
   "collection": "National Museum of Art, Architecture and Design"
  },
  {
+  "title": "Elvelandskap",
+  "artist": "Frits Thaulow",
+  "year": "1889",
+  "medium": "Drawing",
+  "gallery": "National Museum of Art, Architecture and Design",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Elvelandskap_-_NMK.2018.0332_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Elvelandskap_-_NMK.2018.0332_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142202456",
+  "license_basis": "PD-old-100",
+  "qid": "Q142202456",
+  "collection": "National Museum of Art, Architecture and Design"
+ },
+ {
   "title": "Løvsprett",
   "artist": "Frits Thaulow",
   "year": "1889",
@@ -568,6 +640,23 @@
   "collection": "National Museum of Art, Architecture and Design"
  },
  {
+  "title": "From Dieppe",
+  "artist": "Frits Thaulow",
+  "year": "1890",
+  "medium": "Painting",
+  "gallery": "National Museum of Art, Architecture and Design",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_From_Dieppe_-_NG.M.01251_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_From_Dieppe_-_NG.M.01251_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142202186",
+  "license_basis": "PD-old-100",
+  "qid": "Q142202186",
+  "collection": "National Museum of Art, Architecture and Design"
+ },
+ {
   "title": "Norsk vinterlandskap",
   "artist": "Frits Thaulow",
   "year": "1890",
@@ -583,6 +672,42 @@
   "license_basis": "PD-old-100",
   "qid": "",
   "collection": ""
+ },
+ {
+  "title": "Street in a French Town",
+  "artist": "Frits Thaulow",
+  "year": "1890",
+  "medium": "Painting",
+  "gallery": "National Museum of Art, Architecture and Design",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Street_in_a_French_Town_-_NG.M.01246_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Street_in_a_French_Town_-_NG.M.01246_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142198016",
+  "genre": "Cityscape",
+  "license_basis": "PD-old-100",
+  "qid": "Q142198016",
+  "collection": "National Museum of Art, Architecture and Design"
+ },
+ {
+  "title": "The River at Beaulieu",
+  "artist": "Frits Thaulow",
+  "year": "1890",
+  "medium": "Painting",
+  "gallery": "Reading Public Museum",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_The_River_at_Beaulieu_-_1928.60.1_-_Reading_Public_Museum.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_The_River_at_Beaulieu_-_1928.60.1_-_Reading_Public_Museum.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q103876703",
+  "genre": "Landscape",
+  "license_basis": "PD-old-100",
+  "qid": "Q103876703",
+  "collection": "Reading Public Museum"
  },
  {
   "title": "The Sailing Boat",
@@ -892,6 +1017,23 @@
   "license_basis": "PD-old-80",
   "qid": "",
   "collection": ""
+ },
+ {
+  "title": "Snow-covered Buildings along a Canal",
+  "artist": "Frits Thaulow",
+  "year": "1895",
+  "medium": "Painting",
+  "gallery": "Museum of Fine Arts Boston",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Snow-covered_Buildings_along_a_Canal_-_23.498_-_Museum_of_Fine_Arts.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Snow-covered_Buildings_along_a_Canal_-_23.498_-_Museum_of_Fine_Arts.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q20540776",
+  "license_basis": "PD-old-100",
+  "qid": "Q20540776",
+  "collection": "Museum of Fine Arts Boston"
  },
  {
   "title": "Under the Rialto Bridge of Venice",
@@ -1211,6 +1353,23 @@
   "collection": "National Museum of Art, Architecture and Design"
  },
  {
+  "title": "Moonlight on a Canal, Venice",
+  "artist": "Frits Thaulow",
+  "year": "1899",
+  "medium": "Painting",
+  "gallery": "Museum of Fine Arts Boston",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Moonlight_on_a_Canal%2C_Venice_-_32.107_-_Museum_of_Fine_Arts.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Moonlight_on_a_Canal,_Venice_-_32.107_-_Museum_of_Fine_Arts.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q20540779",
+  "license_basis": "PD-old-100",
+  "qid": "Q20540779",
+  "collection": "Museum of Fine Arts Boston"
+ },
+ {
   "title": "Picquigny",
   "artist": "Frits Thaulow",
   "year": "1899",
@@ -1226,6 +1385,23 @@
   "license_basis": "CC0",
   "qid": "Q111729983",
   "collection": "Metropolitan Museum of Art"
+ },
+ {
+  "title": "Venice",
+  "artist": "Frits Thaulow",
+  "year": "1899",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "Norway",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_thaulow_venice105833%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_thaulow_venice105833).jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q105477256",
+  "license_basis": "PD-old-100",
+  "qid": "Q105477256",
+  "collection": ""
  },
  {
   "title": "Clergy House in Norway",
@@ -1518,6 +1694,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q55411436",
+  "genre": "Landscape",
   "license_basis": "PD-old-100",
   "qid": "Q55411436",
   "collection": "National Museum of Art, Architecture and Design"
@@ -1644,23 +1821,6 @@
   "collection": "Nationalmuseum"
  },
  {
-  "title": "Moonlight on a Canal, Venice",
-  "artist": "Frits Thaulow",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "Museum of Fine Arts Boston",
-  "country": "Norway",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Moonlight_on_a_Canal%2C_Venice_-_32.107_-_Museum_of_Fine_Arts.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Moonlight_on_a_Canal,_Venice_-_32.107_-_Museum_of_Fine_Arts.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q20540779",
-  "license_basis": "PD-old-100",
-  "qid": "Q20540779",
-  "collection": "Museum of Fine Arts Boston"
- },
- {
   "title": "Orillas del río en primavera",
   "artist": "Frits Thaulow",
   "year": "",
@@ -1747,23 +1907,6 @@
   "collection": "Nationalmuseum"
  },
  {
-  "title": "Snow-covered Buildings along a Canal",
-  "artist": "Frits Thaulow",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "Museum of Fine Arts Boston",
-  "country": "Norway",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_Snow-covered_Buildings_along_a_Canal_-_23.498_-_Museum_of_Fine_Arts.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Snow-covered_Buildings_along_a_Canal_-_23.498_-_Museum_of_Fine_Arts.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q20540776",
-  "license_basis": "PD-old-100",
-  "qid": "Q20540776",
-  "collection": "Museum of Fine Arts Boston"
- },
- {
   "title": "Soleil couchant sur l'Arques à Péquigny",
   "artist": "Frits Thaulow",
   "year": "",
@@ -1813,41 +1956,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q119958469",
   "collection": "Bradford Museums and Galleries"
- },
- {
-  "title": "The River at Beaulieu",
-  "artist": "Frits Thaulow",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "Reading Public Museum",
-  "country": "Norway",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_Thaulow_-_The_River_at_Beaulieu_-_1928.60.1_-_Reading_Public_Museum.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_The_River_at_Beaulieu_-_1928.60.1_-_Reading_Public_Museum.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q103876703",
-  "genre": "Landscape",
-  "license_basis": "PD-old-100",
-  "qid": "Q103876703",
-  "collection": "Reading Public Museum"
- },
- {
-  "title": "Venice",
-  "artist": "Frits Thaulow",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "Norway",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frits_thaulow_venice105833%29.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Frits_thaulow_venice105833).jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q105477256",
-  "license_basis": "PD-old-100",
-  "qid": "Q105477256",
-  "collection": ""
  },
  {
   "title": "Winter in Paris",

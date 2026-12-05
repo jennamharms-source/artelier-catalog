@@ -1153,7 +1153,7 @@
   "is_age_restricted": true,
   "source_key": "wikidata:Q124377812",
   "genre": "Portrait",
-  "license_basis": "PD-old",
+  "license_basis": "PD-Art",
   "qid": "Q124377812",
   "collection": "Von der Heydt Museum"
  },
@@ -2012,6 +2012,24 @@
   "collection": ""
  },
  {
+  "title": "La Femme aux gants",
+  "artist": "Henri de Toulouse-Lautrec",
+  "year": "1890",
+  "medium": "Painting",
+  "gallery": "Musée d'Orsay",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toulouse-Lautrec_-_La_Femme_aux_gants%2C_RF_1953_29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Toulouse-Lautrec_-_La_Femme_aux_gants,_RF_1953_29.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q17491969",
+  "genre": "Portrait",
+  "license_basis": "PD-old",
+  "qid": "Q17491969",
+  "collection": "Musée d'Orsay"
+ },
+ {
   "title": "La loge au mascaron doré",
   "artist": "Henri de Toulouse-Lautrec",
   "year": "1890",
@@ -2163,7 +2181,7 @@
   "is_age_restricted": false,
   "source_key": "wikidata:Q3602924",
   "genre": "Genre scene",
-  "license_basis": "PD-old",
+  "license_basis": "PD-Art",
   "qid": "Q3602924",
   "collection": "Museum of Fine Arts Boston"
  },
@@ -5369,7 +5387,7 @@
   "is_age_restricted": false,
   "source_key": "wikidata:Q64491272",
   "genre": "Self-portrait",
-  "license_basis": "PD-old",
+  "license_basis": "PD-Art",
   "qid": "Q64491272",
   "collection": "Musée d'Orsay"
  },
@@ -8765,6 +8783,24 @@
   "license_basis": "CC0",
   "qid": "Q66153955",
   "collection": "Henry and Rose Pearlman collection"
+ },
+ {
+  "title": "Octave Raquin by Toulouse Lautrec",
+  "artist": "Henri de Toulouse-Lautrec",
+  "year": "1901",
+  "medium": "Painting",
+  "gallery": "São Paulo Museum of Art",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Octave_Raquin%2C_by_Henri_de_Toulouse-Lautrec%2C_1901%2C_oil_on_canvas_-_Museu_de_Arte_de_S%C3%A3o_Paulo_-_DSC07396.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Octave_Raquin,_by_Henri_de_Toulouse-Lautrec,_1901,_oil_on_canvas_-_Museu_de_Arte_de_S%C3%A3o_Paulo_-_DSC07396.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q49869146",
+  "genre": "Portrait",
+  "license_basis": "CC0",
+  "qid": "Q49869146",
+  "collection": "São Paulo Museum of Art"
  },
  {
   "title": "Paul Viaud em almirante do século XVIII",

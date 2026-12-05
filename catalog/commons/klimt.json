@@ -1752,7 +1752,7 @@
   "artist": "Gustav Klimt",
   "year": "1902",
   "medium": "Painting",
-  "gallery": "Kunstmuseum Solothurn",
+  "gallery": "Art Museum (building)",
   "country": "Austria",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimt_-_Goldfische_-_1901-02.jpeg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Klimt_-_Goldfische_-_1901-02.jpeg",
@@ -1762,7 +1762,7 @@
   "source_key": "wikidata:Q104120179",
   "license_basis": "PD-old",
   "qid": "Q104120179",
-  "collection": "Kunstmuseum Solothurn"
+  "collection": "Art Museum (building)"
  },
  {
   "title": "Gorgonen",
@@ -2898,7 +2898,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q17001535",
   "license_basis": "PD-old-100",
   "qid": "Q17001535",
@@ -3369,7 +3369,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:KlimtPanna.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q5967091",
   "genre": "Religious",
   "license_basis": "PD-old-100",
@@ -3884,6 +3884,23 @@
   "collection": "Belvedere"
  },
  {
+  "title": "Lady with a Fan",
+  "artist": "Gustav Klimt",
+  "year": "1917",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "Austria",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q106522623",
+  "license_basis": "PD-old-100",
+  "qid": "Q106522623",
+  "collection": ""
+ },
+ {
   "title": "Portrait of Amalie Zuckerkandl",
   "artist": "Gustav Klimt",
   "year": "1917",
@@ -3971,23 +3988,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q28009030",
   "collection": "Belvedere"
- },
- {
-  "title": "Woman With a Fan",
-  "artist": "Gustav Klimt",
-  "year": "1917",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "Austria",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Dame_mit_F%C3%A4cher.jpeg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q106522623",
-  "license_basis": "PD-old-100",
-  "qid": "Q106522623",
-  "collection": ""
  },
  {
   "title": "Adam und Eva",

@@ -350,6 +350,24 @@
   "collection": "National Gallery of Art"
  },
  {
+  "title": "Woman Reading",
+  "artist": "Mary Cassatt",
+  "year": "1878",
+  "medium": "Painting",
+  "gallery": "Joslyn Art Museum",
+  "country": "United States",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Cassatt_-_Woman_Reading_-_JAM_1942.38.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_Woman_Reading_-_JAM_1942.38.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142337268",
+  "genre": "Portrait",
+  "license_basis": "PD-old-100",
+  "qid": "Q142337268",
+  "collection": "Joslyn Art Museum"
+ },
+ {
   "title": "In the Box",
   "artist": "Mary Cassatt",
   "year": "1879",
@@ -399,6 +417,24 @@
   "license_basis": "PD-old",
   "qid": "Q20270963",
   "collection": "Art Institute of Chicago"
+ },
+ {
+  "title": "Portrait of Madame J",
+  "artist": "Mary Cassatt",
+  "year": "1879",
+  "medium": "Painting",
+  "gallery": "Baltimore Museum of Art",
+  "country": "United States",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Cassatt_-_Portrait_of_Madame_J_%28Young_Woman_in_Black%29_-_MSA_SC_4680-10-0010.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_Portrait_of_Madame_J_(Young_Woman_in_Black)_-_MSA_SC_4680-10-0010.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q123537462",
+  "genre": "Portrait",
+  "license_basis": "PD-old",
+  "qid": "Q123537462",
+  "collection": "Baltimore Museum of Art"
  },
  {
   "title": "Portrait of a Little Girl",
@@ -885,6 +921,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q138302110",
+  "genre": "Portrait",
   "license_basis": "PD-old",
   "qid": "Q138302110",
   "collection": "Flint Institute of Arts"
@@ -2881,6 +2918,23 @@
   "collection": "Musée d'Orsay"
  },
  {
+  "title": "In the Park",
+  "artist": "Mary Cassatt",
+  "year": "1894",
+  "medium": "Painting",
+  "gallery": "Sarofim Foundation",
+  "country": "United States",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Cassatt_-_In_the_Park.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_In_the_Park.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142337271",
+  "license_basis": "PD-old-100",
+  "qid": "Q142337271",
+  "collection": "Sarofim Foundation"
+ },
+ {
   "title": "Peasant Mother and Child",
   "artist": "Mary Cassatt",
   "year": "1894",
@@ -3033,23 +3087,6 @@
   "license_basis": "PD-old-70",
   "qid": "Q56243397",
   "collection": "Hammer Museum"
- },
- {
-  "title": "Louisine Havemeyer and her daughter Electra",
-  "artist": "Mary Cassatt",
-  "year": "1895",
-  "medium": "Painting",
-  "gallery": "Shelburne Museum",
-  "country": "United States",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cassatt_Electra_Havemeyer_and_mother.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Cassatt_Electra_Havemeyer_and_mother.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q138007638",
-  "license_basis": "PD-old",
-  "qid": "Q138007638",
-  "collection": "Shelburne Museum"
  },
  {
   "title": "Ellen Mary in a White Coat",
@@ -4145,22 +4182,21 @@
   "collection": ""
  },
  {
-  "title": "Portrait von Louisine W. Havemeyer",
+  "title": "Mrs Alexander J. Cassatt at a Tapestry Frame",
   "artist": "Mary Cassatt",
   "year": "",
   "medium": "Painting",
-  "gallery": "Shelburne Museum",
+  "gallery": "",
   "country": "United States",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cassatthavemeyer.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Cassatthavemeyer.jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mrs_Alexander_J_Cassatt_at_a_Tapestry_Frame.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mrs_Alexander_J_Cassatt_at_a_Tapestry_Frame.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
-  "source_key": "wikidata:Q138302118",
-  "genre": "Portrait",
+  "source_key": "wikidata:Q142079596",
   "license_basis": "PD-old",
-  "qid": "Q138302118",
-  "collection": "Shelburne Museum"
+  "qid": "Q142079596",
+  "collection": ""
  },
  {
   "title": "Simone Seated On The Grass Next To Her Mother",

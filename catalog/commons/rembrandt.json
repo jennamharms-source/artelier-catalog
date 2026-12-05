@@ -377,14 +377,14 @@
   "collection": "Musée des Beaux-Arts de Tours"
  },
  {
-  "title": "The Parable of the Rich Fool",
+  "title": "The Money Changer",
   "artist": "Rembrandt",
   "year": "1627",
   "medium": "Painting",
-  "gallery": "Cook collection",
+  "gallery": "Gemäldegalerie Berlin",
   "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Der_Geldwechsler_-_Gem%C3%A4ldegalerie_Berlin_-_5210540.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Der_Geldwechsler_-_Gem%C3%A4ldegalerie_Berlin_-_5210540.jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_The_Parable_of_the_Rich_Fool.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Parable_of_the_Rich_Fool.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
@@ -392,7 +392,7 @@
   "genre": "Religious",
   "license_basis": "PD-old-100",
   "qid": "Q11830152",
-  "collection": "Cook collection"
+  "collection": "Gemäldegalerie Berlin"
  },
  {
   "title": "Artist in his studio",
@@ -3947,7 +3947,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q661378",
   "genre": "Portrait",
   "license_basis": "PD-old-100",
@@ -4324,24 +4324,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q21369078",
   "collection": "Bavarian State Painting Collections"
- },
- {
-  "title": "Portrait of Cornelia Pronck",
-  "artist": "Rembrandt",
-  "year": "1633",
-  "medium": "Painting",
-  "gallery": "Department of Paintings of the Louvre",
-  "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Cornelia_Pronck.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Cornelia_Pronck.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q21528907",
-  "genre": "Portrait",
-  "license_basis": "PD-old-100",
-  "qid": "Q21528907",
-  "collection": "Department of Paintings of the Louvre"
  },
  {
   "title": "Portrait of Jan Harmensz. Krul",
@@ -5211,7 +5193,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Joseph_and_Potiphar%27s_wife.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q17006542",
   "license_basis": "PD-old-100",
   "qid": "Q17006542",
@@ -5685,7 +5667,7 @@
   "collection": "National Gallery of Art"
  },
  {
-  "title": "Self-portrait in a Velvet Beret",
+  "title": "Self-Portrait with a Velvet Beret and a Fur Collar",
   "artist": "Rembrandt",
   "year": "1634",
   "medium": "Painting",
@@ -11558,7 +11540,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Le_Lit_%C3%A0_la_fran%C3%A7aise.png",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q39075570",
   "license_basis": "PD-old-70",
   "qid": "Q39075570",
@@ -11982,24 +11964,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q21832753",
   "collection": "Musée Bonnat-Helleu"
- },
- {
-  "title": "Susanna and the Elders",
-  "artist": "Rembrandt",
-  "year": "1647",
-  "medium": "Painting",
-  "gallery": "Charles Sedelmeyer collection",
-  "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_-_Susanna_and_the_Elders.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_Susanna_and_the_Elders.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": true,
-  "source_key": "wikidata:Q16913597",
-  "genre": "Nude",
-  "license_basis": "PD-old",
-  "qid": "Q16913597",
-  "collection": "Charles Sedelmeyer collection"
  },
  {
   "title": "The Hundred Guilder Print",
@@ -12624,23 +12588,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q112619716",
   "collection": "British Museum"
- },
- {
-  "title": "Faust",
-  "artist": "Rembrandt",
-  "year": "1650",
-  "medium": "Engraving",
-  "gallery": "Rijksmuseum",
-  "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/B270_Rembrandt.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:B270_Rembrandt.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q4481543",
-  "license_basis": "PD",
-  "qid": "Q4481543",
-  "collection": "Rijksmuseum"
  },
  {
   "title": "Figures on the Anthoniesdijk Entering Houtewael [verso]",
@@ -14225,6 +14172,23 @@
   "license_basis": "CC0",
   "qid": "Q65024674",
   "collection": "National Gallery of Art"
+ },
+ {
+  "title": "Faust",
+  "artist": "Rembrandt",
+  "year": "1652",
+  "medium": "Engraving",
+  "gallery": "Rijksmuseum",
+  "country": "Netherlands",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/B270_Rembrandt.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:B270_Rembrandt.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q4481543",
+  "license_basis": "PD",
+  "qid": "Q4481543",
+  "collection": "Rijksmuseum"
  },
  {
   "title": "Faust",
@@ -17076,7 +17040,7 @@
   "collection": "Frederiksborg Palace"
  },
  {
-  "title": "Moses Smashing the Tablets of the Law",
+  "title": "Moses Breaking the Tablets of the Law",
   "artist": "Rembrandt",
   "year": "1659",
   "medium": "Painting",
@@ -18615,24 +18579,6 @@
   "collection": "Amsterdam Museum"
  },
  {
-  "title": "El retorno del hijo gey",
-  "artist": "Rembrandt",
-  "year": "1668",
-  "medium": "Painting",
-  "gallery": "Hermitage Museum",
-  "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q512755",
-  "genre": "Religious",
-  "license_basis": "PD-old-100",
-  "qid": "Q512755",
-  "collection": "Hermitage Museum"
- },
- {
   "title": "Portrait of Titus van Rijn",
   "artist": "Rembrandt",
   "year": "1668",
@@ -18666,6 +18612,24 @@
   "license_basis": "PD-old",
   "qid": "Q3937684",
   "collection": "Herzog Anton Ulrich Museum"
+ },
+ {
+  "title": "Return of the Prodigal Son",
+  "artist": "Rembrandt",
+  "year": "1668",
+  "medium": "Painting",
+  "gallery": "Hermitage Museum",
+  "country": "Netherlands",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q512755",
+  "genre": "Religious",
+  "license_basis": "PD-old-100",
+  "qid": "Q512755",
+  "collection": "Hermitage Museum"
  },
  {
   "title": "Self-portrait as Zeuxis Laughing",

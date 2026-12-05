@@ -932,6 +932,24 @@
   "collection": "National Gallery Prague"
  },
  {
+  "title": "Still Life with Flowers",
+  "artist": "Egon Schiele",
+  "year": "1911",
+  "medium": "Painting",
+  "gallery": "National Gallery Prague",
+  "country": "Austria",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1911_Schiele_Stilleben_mit_Blumen_anagoria.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1911_Schiele_Stilleben_mit_Blumen_anagoria.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142223519",
+  "genre": "Still life",
+  "license_basis": "PD-old-100",
+  "qid": "Q142223519",
+  "collection": "National Gallery Prague"
+ },
+ {
   "title": "Sunflowers I",
   "artist": "Egon Schiele",
   "year": "1911",

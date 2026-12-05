@@ -330,6 +330,24 @@
   "collection": "Kröller-Müller Museum"
  },
  {
+  "title": "Still Life with Straw Hat",
+  "artist": "Vincent van Gogh",
+  "year": "1881",
+  "medium": "Painting",
+  "gallery": "Kröller-Müller Museum",
+  "country": "Netherlands",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Still_Life_with_Yellow_Straw_Hat_-_Vincent_Van_Gogh.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Yellow_Straw_Hat_-_Vincent_Van_Gogh.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q7617094",
+  "genre": "Still life",
+  "license_basis": "PD",
+  "qid": "Q7617094",
+  "collection": "Kröller-Müller Museum"
+ },
+ {
   "title": "The State Lottery Office",
   "artist": "Vincent van Gogh",
   "year": "1881",
@@ -1987,6 +2005,23 @@
   "collection": ""
  },
  {
+  "title": "Vrouw met donkere kap - Siens moeder?",
+  "artist": "Vincent van Gogh",
+  "year": "1883",
+  "medium": "Watercolor",
+  "gallery": "Groninger Museum",
+  "country": "Netherlands",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrouw_met_donkere_kap_-_Siens_moeder%3F_-_Vincent_van_Gogh_-_Groninger_Museum_1962.0201.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vrouw_met_donkere_kap_-_Siens_moeder%3F_-_Vincent_van_Gogh_-_Groninger_Museum_1962.0201.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142186996",
+  "license_basis": "PD-old-100",
+  "qid": "Q142186996",
+  "collection": "Groninger Museum"
+ },
+ {
   "title": "Weaver",
   "artist": "Vincent van Gogh",
   "year": "1883",
@@ -2554,23 +2589,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q26220161",
   "collection": "Von der Heydt Museum"
- },
- {
-  "title": "Skull of a Skeleton with Burning Cigarette",
-  "artist": "Vincent van Gogh",
-  "year": "1884",
-  "medium": "Painting",
-  "gallery": "Van Gogh Museum",
-  "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q7536969",
-  "license_basis": "PD-old-100",
-  "qid": "Q7536969",
-  "collection": "Van Gogh Museum"
  },
  {
   "title": "Still Life (F.1972.44.P)",
@@ -5249,24 +5267,6 @@
   "collection": ""
  },
  {
-  "title": "Still Life with Straw Hat",
-  "artist": "Vincent van Gogh",
-  "year": "1885",
-  "medium": "Painting",
-  "gallery": "Kröller-Müller Museum",
-  "country": "Netherlands",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Still_Life_with_Yellow_Straw_Hat_-_Vincent_Van_Gogh.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Yellow_Straw_Hat_-_Vincent_Van_Gogh.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q7617094",
-  "genre": "Still life",
-  "license_basis": "PD",
-  "qid": "Q7617094",
-  "collection": "Kröller-Müller Museum"
- },
- {
   "title": "Still Life with Three Birds' Nests",
   "artist": "Vincent van Gogh",
   "year": "1885",
@@ -6614,6 +6614,23 @@
   "license_basis": "PD-old-100",
   "qid": "Q19868602",
   "collection": "Fine Arts Museums of San Francisco"
+ },
+ {
+  "title": "Skull of a Skeleton with Burning Cigarette",
+  "artist": "Vincent van Gogh",
+  "year": "1886",
+  "medium": "Painting",
+  "gallery": "Van Gogh Museum",
+  "country": "Netherlands",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q7536969",
+  "license_basis": "PD-old-100",
+  "qid": "Q7536969",
+  "collection": "Van Gogh Museum"
  },
  {
   "title": "Small Bottle with Peonies and Blue Delphiniums",
@@ -9946,7 +9963,7 @@
   "artist": "Vincent van Gogh",
   "year": "1887",
   "medium": "Painting",
-  "gallery": "Museum of Art and History Geneva",
+  "gallery": "Musée d’Art et d’Histoire Genève",
   "country": "Netherlands",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Vase_mit_Flieder%2C_Margeriten_und_Anemonen.jpeg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Vase_mit_Flieder,_Margeriten_und_Anemonen.jpeg",
@@ -9956,7 +9973,7 @@
   "source_key": "wikidata:Q26220229",
   "license_basis": "PD",
   "qid": "Q26220229",
-  "collection": "Museum of Art and History Geneva"
+  "collection": "Musée d’Art et d’Histoire Genève"
  },
  {
   "title": "View from Theo’s apartment",
@@ -10326,7 +10343,7 @@
   "collection": ""
  },
  {
-  "title": "Breton Women and Chlidren",
+  "title": "Breton Women and Children",
   "artist": "Vincent van Gogh",
   "year": "1888",
   "medium": "Watercolor",
@@ -14851,7 +14868,7 @@
   "artist": "Vincent van Gogh",
   "year": "1889",
   "medium": "Painting",
-  "gallery": "Kunstmuseum Solothurn",
+  "gallery": "Art Museum (building)",
   "country": "Netherlands",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_Willem_van_Gogh_093.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_093.jpg",
@@ -14862,7 +14879,7 @@
   "genre": "Portrait",
   "license_basis": "PD-old",
   "qid": "Q26221173",
-  "collection": "Kunstmuseum Solothurn"
+  "collection": "Art Museum (building)"
  },
  {
   "title": "Rain",
@@ -18411,6 +18428,24 @@
   "license_basis": "PD-old-100",
   "qid": "Q117377748",
   "collection": ""
+ },
+ {
+  "title": "The Blue Room",
+  "artist": "Vincent van Gogh",
+  "year": "",
+  "medium": "Painting",
+  "gallery": "Musée National d'Art Moderne",
+  "country": "Netherlands",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzanne_Valadon_-_La_chambre_bleue_%281923%2C_Centre_Pompidou%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Suzanne_Valadon_-_La_chambre_bleue_(1923,_Centre_Pompidou).jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q16938777",
+  "genre": "Figure",
+  "license_basis": "PD-US-expired",
+  "qid": "Q16938777",
+  "collection": "Musée National d'Art Moderne"
  },
  {
   "title": "The Enclosed Wheatfield After a Storm",

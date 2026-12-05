@@ -1290,7 +1290,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Lucretia_-_J._Paul_Getty_Museum.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q71254844",
   "genre": "History",
   "license_basis": "PD-old-100",
@@ -1458,24 +1458,6 @@
   "license_basis": "PD-old",
   "qid": "Q133801954",
   "collection": "Museum of Fine Arts Boston"
- },
- {
-  "title": "Self-Portrait as the Allegory of Painting",
-  "artist": "Artemisia Gentileschi",
-  "year": "1630–1638",
-  "medium": "Painting",
-  "gallery": "Royal Collection",
-  "country": "Italy",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q3630745",
-  "genre": "Self-portrait",
-  "license_basis": "PD-old-100",
-  "qid": "Q3630745",
-  "collection": "Royal Collection"
  },
  {
   "title": "Mary Magdalene holding a Skull",
@@ -1851,6 +1833,24 @@
   "license_basis": "PD-old-100",
   "qid": "Q29021527",
   "collection": "Gallerie d'Italia"
+ },
+ {
+  "title": "Self-Portrait as the Allegory of Painting",
+  "artist": "Artemisia Gentileschi",
+  "year": "1638",
+  "medium": "Painting",
+  "gallery": "Royal Collection",
+  "country": "Italy",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Self-Portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Self-Portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q3630745",
+  "genre": "Self-portrait",
+  "license_basis": "PD-old-100",
+  "qid": "Q3630745",
+  "collection": "Royal Collection"
  },
  {
   "title": "Susanna and the Elders",

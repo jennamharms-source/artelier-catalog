@@ -87,6 +87,23 @@
   "collection": ""
  },
  {
+  "title": "Anemones and anthemics in a vase",
+  "artist": "Paul Gauguin",
+  "year": "1874",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%C3%A9mones_et_anth%C3%A9mis_dans_un_vase_%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:An%C3%A9mones_et_anth%C3%A9mis_dans_un_vase_).jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q105426908",
+  "license_basis": "PD-old-100",
+  "qid": "Q105426908",
+  "collection": ""
+ },
+ {
   "title": "Clearing II",
   "artist": "Paul Gauguin",
   "year": "1874",
@@ -4469,8 +4486,8 @@
   "medium": "Painting",
   "gallery": "Van Gogh Museum",
   "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_-_Among_the_mangoes_at_Martinique_-_Google_Art_Project.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Among_the_mangoes_at_Martinique_-_Google_Art_Project.jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_087.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_087.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
@@ -4721,6 +4738,24 @@
   "license_basis": "PD-old-100",
   "qid": "Q61955682",
   "collection": "Musée des Beaux-Arts d'Orléans"
+ },
+ {
+  "title": "La Bretonne",
+  "artist": "Paul Gauguin",
+  "year": "1888",
+  "medium": "Painting",
+  "gallery": "Albertina",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gaugin_Bretonne_1888_albertina.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gaugin_Bretonne_1888_albertina.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "CC0",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q115902261",
+  "genre": "Portrait",
+  "license_basis": "CC0",
+  "qid": "Q115902261",
+  "collection": "Albertina"
  },
  {
   "title": "La Fenaison en Bretagne (recto) ; Bouquet de fleurs devant une fenêtre ouverte sur la mer (verso)",
@@ -5825,6 +5860,23 @@
   "license_basis": "PD-old-100",
   "qid": "Q124254579",
   "collection": "Artizon Museum"
+ },
+ {
+  "title": "Hello, Mr. Gauguin",
+  "artist": "Paul Gauguin",
+  "year": "1889",
+  "medium": "Painting",
+  "gallery": "National Gallery Prague",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1889_Gauguin_Bonjour_Mr._Gauguin_Nationalgalerie_Prag_anagoria.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1889_Gauguin_Bonjour_Mr._Gauguin_Nationalgalerie_Prag_anagoria.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142101821",
+  "license_basis": "PD-old-100",
+  "qid": "Q142101821",
+  "collection": "National Gallery Prague"
  },
  {
   "title": "Human Sorrow (Miseres humaines)",
@@ -7204,7 +7256,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_Ia_Orana_Maria_(Hail_Mary)_The_Metropolitan_Museum_of_Art1.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q1118465",
   "genre": "Religious",
   "license_basis": "PD-old-100",
@@ -7317,6 +7369,24 @@
   "license_basis": "PD-old",
   "qid": "Q23948484",
   "collection": "Matsukata Collection"
+ },
+ {
+  "title": "Self Portrait with Palette",
+  "artist": "Paul Gauguin",
+  "year": "1891",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PaulGauguin410.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PaulGauguin410.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q111283607",
+  "genre": "Self-portrait",
+  "license_basis": "PD-old",
+  "qid": "Q111283607",
+  "collection": ""
  },
  {
   "title": "Street in Tahiti",
@@ -8416,7 +8486,7 @@
   "artist": "Paul Gauguin",
   "year": "1892",
   "medium": "Painting",
-  "gallery": "NEPIP",
+  "gallery": "Philadelphia Museum of Art",
   "country": "France",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_049.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_049.jpg",
@@ -8427,7 +8497,7 @@
   "genre": "Landscape",
   "license_basis": "PD-old-100",
   "qid": "Q20809015",
-  "collection": "NEPIP"
+  "collection": "Philadelphia Museum of Art"
  },
  {
   "title": "The Seed of the Areoi",
@@ -9047,7 +9117,7 @@
   "artist": "Paul Gauguin",
   "year": "1894",
   "medium": "Etching",
-  "gallery": "collection du musée des Beaux-Arts de Brest",
+  "gallery": "Sammlung des Musée des Beaux-Arts de Brest",
   "country": "France",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_1894_La_femme_aux_figues.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_1894_La_femme_aux_figues.jpg",
@@ -9057,7 +9127,7 @@
   "source_key": "wikidata:Q64825174",
   "license_basis": "PD-old-70",
   "qid": "Q64825174",
-  "collection": "collection du musée des Beaux-Arts de Brest"
+  "collection": "Sammlung des Musée des Beaux-Arts de Brest"
  },
  {
   "title": "Landscape in Brittany. The David Mill",
@@ -9361,7 +9431,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin,_1894,_Oviri_(Sauvage),_partially_glazed_stoneware,_75_x_19_x_27_cm,_Mus%C3%A9e_d%27Orsay,_Paris.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": true,
+  "is_age_restricted": false,
   "source_key": "wikidata:Q3358957",
   "license_basis": "PD",
   "qid": "Q3358957",
@@ -10474,24 +10544,6 @@
   "collection": "Hermitage Museum"
  },
  {
-  "title": "Painting",
-  "artist": "Paul Gauguin",
-  "year": "1899",
-  "medium": "Painting",
-  "gallery": "National Museum of Art, Architecture and Design",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_-_Painting_-_NG.M.01167_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Painting_-_NG.M.01167_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q55432322",
-  "genre": "Still life",
-  "license_basis": "PD-old-100",
-  "qid": "Q55432322",
-  "collection": "National Museum of Art, Architecture and Design"
- },
- {
   "title": "Still Life",
   "artist": "Paul Gauguin",
   "year": "1899",
@@ -10508,6 +10560,24 @@
   "license_basis": "PD-old-100",
   "qid": "Q76627696",
   "collection": "Israel Museum"
+ },
+ {
+  "title": "Still life",
+  "artist": "Paul Gauguin",
+  "year": "1899",
+  "medium": "Painting",
+  "gallery": "National Museum of Art, Architecture and Design",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin_-_Painting_-_NG.M.01167_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_Painting_-_NG.M.01167_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q55432322",
+  "genre": "Still life",
+  "license_basis": "PD-old-100",
+  "qid": "Q55432322",
+  "collection": "National Museum of Art, Architecture and Design"
  },
  {
   "title": "Tahitian Faces (Frontal View and Profiles)",
@@ -11412,23 +11482,6 @@
   "collection": "Museum of Fine Arts Boston"
  },
  {
-  "title": "Anemones and anthemics in a vase",
-  "artist": "Paul Gauguin",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/An%C3%A9mones_et_anth%C3%A9mis_dans_un_vase_%29.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:An%C3%A9mones_et_anth%C3%A9mis_dans_un_vase_).jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q105426908",
-  "license_basis": "PD-old-100",
-  "qid": "Q105426908",
-  "collection": ""
- },
- {
   "title": "Ansiktsstudier. Blad 19 verso i skissbok om 36 blad",
   "artist": "Paul Gauguin",
   "year": "",
@@ -12039,24 +12092,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q110797178",
   "collection": "Nationalmuseum"
- },
- {
-  "title": "Self Portrait with Palette",
-  "artist": "Paul Gauguin",
-  "year": "",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PaulGauguin410.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:PaulGauguin410.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q111283607",
-  "genre": "Self-portrait",
-  "license_basis": "PD-old",
-  "qid": "Q111283607",
-  "collection": ""
  },
  {
   "title": "Sittande kvinna. Blad 30 verso i skissbok om 36 blad",

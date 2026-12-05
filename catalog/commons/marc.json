@@ -1030,7 +1030,7 @@
   "artist": "Franz Marc",
   "year": "1910",
   "medium": "Painting",
-  "gallery": "",
+  "gallery": "University of Iowa Stanley Museum of Art",
   "country": "Germany",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Marc_Akte_auf_Zinnober_1910.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Marc_Akte_auf_Zinnober_1910.jpg",
@@ -1041,7 +1041,7 @@
   "genre": "Nude",
   "license_basis": "PD-old-100",
   "qid": "Q52086843",
-  "collection": ""
+  "collection": "University of Iowa Stanley Museum of Art"
  },
  {
   "title": "Pferd in Landschaft (wd)",
@@ -2822,13 +2822,13 @@
   "medium": "Painting",
   "gallery": "Kunsthalle Bremen",
   "country": "Germany",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc_-_Reh_im_Blumengarten_-_1913.jpeg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Marc_-_Reh_im_Blumengarten_-_1913.jpeg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Reh_im_Blumengarten_%281913%2C_Franz_Marc%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Reh_im_Blumengarten_(1913,_Franz_Marc).jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q52086875",
-  "license_basis": "PD-old",
+  "license_basis": "PD-old-100",
   "qid": "Q52086875",
   "collection": "Kunsthalle Bremen"
  },
@@ -3480,6 +3480,23 @@
   "source_key": "wikidata:Q52086974",
   "license_basis": "PD-old",
   "qid": "Q52086974",
+  "collection": ""
+ },
+ {
+  "title": "Reh im Blumengarten (wd)",
+  "artist": "Franz Marc",
+  "year": "1913",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "Germany",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marc_-_Reh_im_Blumengarten_-_1913.jpeg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Marc_-_Reh_im_Blumengarten_-_1913.jpeg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "commons:Marc - Reh im Blumengarten - 1913.jpeg",
+  "license_basis": "PD-old",
+  "qid": "",
   "collection": ""
  },
  {

@@ -5718,7 +5718,7 @@
   "is_age_restricted": false,
   "source_key": "wikidata:Q78319643",
   "genre": "Landscape",
-  "license_basis": "PD-old",
+  "license_basis": "PD",
   "qid": "Q78319643",
   "collection": "National Library of Wales"
  },
@@ -10401,7 +10401,7 @@
   "is_age_restricted": false,
   "source_key": "wikidata:Q78320024",
   "genre": "Marine",
-  "license_basis": "PD-old",
+  "license_basis": "PD",
   "qid": "Q78320024",
   "collection": "National Library of Wales"
  },
@@ -25895,7 +25895,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q78315116",
-  "license_basis": "PD-old",
+  "license_basis": "PD",
   "qid": "Q78315116",
   "collection": "National Library of Wales"
  },

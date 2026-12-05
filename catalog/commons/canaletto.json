@@ -1274,23 +1274,6 @@
   "collection": ""
  },
  {
-  "title": "Grand Canal in Venice",
-  "artist": "Canaletto",
-  "year": "1730",
-  "medium": "Drawing",
-  "gallery": "Rijksmuseum",
-  "country": "Italy",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal%2C_Giovanni_Antonio_-_Canal_Grande_in_Venedig_-_Rijksmuseum_RP-T-1953-213.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Canal,_Giovanni_Antonio_-_Canal_Grande_in_Venedig_-_Rijksmuseum_RP-T-1953-213.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q75853195",
-  "license_basis": "PD-old-100",
-  "qid": "Q75853195",
-  "collection": "Rijksmuseum"
- },
- {
   "title": "Grand Canal looking East from Palazzo Bembo to Palazzo Vendramin-Calergi",
   "artist": "Canaletto",
   "year": "1730",
@@ -1349,7 +1332,7 @@
   "artist": "Canaletto",
   "year": "1730",
   "medium": "Painting",
-  "gallery": "",
+  "gallery": "Kunsthaus Zürich",
   "country": "Italy",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Antonio_Canal%2C_il_Canaletto_-_Reception_of_the_Ambassador_in_the_Doge%27s_Palace_-_WGA03886.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal,_il_Canaletto_-_Reception_of_the_Ambassador_in_the_Doge%27s_Palace_-_WGA03886.jpg",
@@ -1360,7 +1343,7 @@
   "genre": "Cityscape",
   "license_basis": "PD-old-100",
   "qid": "Q19660523",
-  "collection": ""
+  "collection": "Kunsthaus Zürich"
  },
  {
   "title": "Ricevimento dell’ ambasciatore imperiale a Palazzo Ducale",
@@ -1540,6 +1523,23 @@
   "license_basis": "PD-old-100",
   "qid": "Q19660498",
   "collection": "Pinacoteca Giovanni e Marella Agnelli"
+ },
+ {
+  "title": "The Grand Canal in Venice",
+  "artist": "Canaletto",
+  "year": "1730",
+  "medium": "Drawing",
+  "gallery": "Rijksmuseum",
+  "country": "Italy",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal%2C_Giovanni_Antonio_-_Canal_Grande_in_Venedig_-_Rijksmuseum_RP-T-1953-213.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Canal,_Giovanni_Antonio_-_Canal_Grande_in_Venedig_-_Rijksmuseum_RP-T-1953-213.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q75853195",
+  "license_basis": "PD-old-100",
+  "qid": "Q75853195",
+  "collection": "Rijksmuseum"
  },
  {
   "title": "The Grand Canal with the Rialto Bridge and the Fondaco dei Tedeschi",
@@ -3578,7 +3578,7 @@
   "artist": "Canaletto",
   "year": "1740",
   "medium": "Painting",
-  "gallery": "collection du musée des Beaux-Arts de Brest",
+  "gallery": "Sammlung des Musée des Beaux-Arts de Brest",
   "country": "Italy",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Venise_la_place_Saint-Marc-Le_Canaletto_mg_8212.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Venise_la_place_Saint-Marc-Le_Canaletto_mg_8212.jpg",
@@ -3589,7 +3589,7 @@
   "genre": "Cityscape",
   "license_basis": "PD-old-70",
   "qid": "Q19660396",
-  "collection": "collection du musée des Beaux-Arts de Brest"
+  "collection": "Sammlung des Musée des Beaux-Arts de Brest"
  },
  {
   "title": "Venice: Santa Maria della Salute",
@@ -6215,8 +6215,8 @@
   "medium": "Painting",
   "gallery": "Gemäldegalerie Berlin",
   "country": "Italy",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Antonio_Canal_-_The_Campo_di_Rialto_-_Streit.5_-_Gem%C3%A4ldegalerie.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal_-_The_Campo_di_Rialto_-_Streit.5_-_Gem%C3%A4ldegalerie.jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Campo_di_Rialto_by_Canaletto_%28Gem%C3%A4ldegalerie%2C_Berlin%29_9431.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Campo_di_Rialto_by_Canaletto_(Gem%C3%A4ldegalerie,_Berlin)_9431.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,

@@ -211,7 +211,7 @@
  {
   "title": "The Entombment",
   "artist": "Michelangelo",
-  "year": "1500–1510",
+  "year": "1500",
   "medium": "Painting",
   "gallery": "National Gallery",
   "country": "Italy",
@@ -219,7 +219,7 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Entombment_Michelangelo.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
-  "is_age_restricted": false,
+  "is_age_restricted": true,
   "source_key": "wikidata:Q1213160",
   "genre": "Religious",
   "license_basis": "PD-old-100",
@@ -1271,24 +1271,6 @@
   "collection": "Vatican Museums"
  },
  {
-  "title": "Dying Slave",
-  "artist": "Michelangelo",
-  "year": "1514",
-  "medium": "Painting",
-  "gallery": "Department of Sculptures of the Louvre",
-  "country": "Italy",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dying_slave_Louvre_MR_1590%2C_Louvre.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Dying_slave_Louvre_MR_1590,_Louvre.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "CC0",
-  "is_age_restricted": true,
-  "source_key": "wikidata:Q83862",
-  "genre": "Nude",
-  "license_basis": "CC0",
-  "qid": "Q83862",
-  "collection": "Department of Sculptures of the Louvre"
- },
- {
   "title": "Slaves",
   "artist": "Michelangelo",
   "year": "1514",
@@ -1793,6 +1775,24 @@
   "license_basis": "PD-old-70",
   "qid": "Q139807742",
   "collection": "Department of Prints and Drawings of the Louvre"
+ },
+ {
+  "title": "Dying Slave",
+  "artist": "Michelangelo",
+  "year": "",
+  "medium": "Painting",
+  "gallery": "Department of Sculptures of the Louvre",
+  "country": "Italy",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dying_slave_Louvre_MR_1590%2C_Louvre.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dying_slave_Louvre_MR_1590,_Louvre.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "CC0",
+  "is_age_restricted": true,
+  "source_key": "wikidata:Q83862",
+  "genre": "Nude",
+  "license_basis": "CC0",
+  "qid": "Q83862",
+  "collection": "Department of Sculptures of the Louvre"
  },
  {
   "title": "Etude de la partie inférieure d'un homme nu",

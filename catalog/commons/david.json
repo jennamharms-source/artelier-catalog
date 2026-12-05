@@ -1636,24 +1636,6 @@
   "collection": "Musée Carnavalet"
  },
  {
-  "title": "Portrait of Madame Marie-Louise Trudaine",
-  "artist": "Jacques-Louis David",
-  "year": "1794",
-  "medium": "Painting",
-  "gallery": "Department of Paintings of the Louvre",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie-Louise_Trudaine%2C_by_Jacques_Louis_David.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Marie-Louise_Trudaine,_by_Jacques_Louis_David.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q3399448",
-  "genre": "Portrait",
-  "license_basis": "PD-old-100",
-  "qid": "Q3399448",
-  "collection": "Department of Paintings of the Louvre"
- },
- {
   "title": "Self-portrait",
   "artist": "Jacques-Louis David",
   "year": "1794",
@@ -1937,6 +1919,24 @@
   "collection": "Musée national de Malmaison et Bois-Préau"
  },
  {
+  "title": "Napoleon Crossing the Alps",
+  "artist": "Jacques-Louis David",
+  "year": "1800",
+  "medium": "Painting",
+  "gallery": "Belvedere",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q19801102",
+  "genre": "Portrait",
+  "license_basis": "PD-old-100",
+  "qid": "Q19801102",
+  "collection": "Belvedere"
+ },
+ {
   "title": "Portrait d'un homme et de ses enfants",
   "artist": "Jacques-Louis David",
   "year": "1800",
@@ -1988,24 +1988,6 @@
   "license_basis": "PD-old-100",
   "qid": "Q70781074",
   "collection": "Fogg Museum"
- },
- {
-  "title": "Napoleon Crossing the Alps",
-  "artist": "Jacques-Louis David",
-  "year": "1801",
-  "medium": "Painting",
-  "gallery": "Belvedere",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q19801102",
-  "genre": "Portrait",
-  "license_basis": "PD-old-100",
-  "qid": "Q19801102",
-  "collection": "Belvedere"
  },
  {
   "title": "Napoleon Crossing the Alps",

@@ -472,7 +472,7 @@
   "collection": "Kunsthaus Zürich"
  },
  {
-  "title": "Portrait de Bazille",
+  "title": "Portrait of Frédéric Bazille",
   "artist": "Claude Monet",
   "year": "1864",
   "medium": "Painting",
@@ -771,6 +771,24 @@
   "collection": "Metropolitan Museum of Art"
  },
  {
+  "title": "Luncheon on the Grass",
+  "artist": "Claude Monet",
+  "year": "1865",
+  "medium": "Painting",
+  "gallery": "Musée d'Orsay",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet_dejeunersurlherbe.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Monet_dejeunersurlherbe.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q1167912",
+  "genre": "Portrait",
+  "license_basis": "PD-old",
+  "qid": "Q1167912",
+  "collection": "Musée d'Orsay"
+ },
+ {
   "title": "Mouth of the Seine at Honfleur",
   "artist": "Claude Monet",
   "year": "1865",
@@ -806,22 +824,22 @@
   "collection": "Collection Rau for UNICEF"
  },
  {
-  "title": "Pavé de Chailly in the Fontainebleau forest",
+  "title": "Portrait of Victor Jacquemont Holding a Parasol",
   "artist": "Claude Monet",
   "year": "1865",
   "medium": "Painting",
-  "gallery": "Museum Ordrupgaard",
+  "gallery": "Kunsthaus Zürich",
   "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_(Monet).jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle.jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
-  "source_key": "wikidata:Q50434661",
-  "genre": "Landscape",
+  "source_key": "wikidata:Q50807967",
+  "genre": "Portrait",
   "license_basis": "PD-old",
-  "qid": "Q50434661",
-  "collection": "Museum Ordrupgaard"
+  "qid": "Q50807967",
+  "collection": "Kunsthaus Zürich"
  },
  {
   "title": "The Bodmer Oak, Fontainebleau Forest",
@@ -856,6 +874,24 @@
   "license_basis": "CC0",
   "qid": "Q64540142",
   "collection": "National Gallery of Art"
+ },
+ {
+  "title": "The Pavé de Chailly in the Forest of Fontainebleau",
+  "artist": "Claude Monet",
+  "year": "1865",
+  "medium": "Painting",
+  "gallery": "Museum Ordrupgaard",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_(Monet).jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q50434661",
+  "genre": "Landscape",
+  "license_basis": "PD-old",
+  "qid": "Q50434661",
+  "collection": "Museum Ordrupgaard"
  },
  {
   "title": "A Cart on the Snowy Road at Honfleur",
@@ -980,24 +1016,6 @@
   "license_basis": "PD-old",
   "qid": "Q18683988",
   "collection": "Staatliche Kunstsammlungen Dresden"
- },
- {
-  "title": "Luncheon on the Grass",
-  "artist": "Claude Monet",
-  "year": "1866",
-  "medium": "Painting",
-  "gallery": "Musée d'Orsay",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet_dejeunersurlherbe.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Monet_dejeunersurlherbe.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q1167912",
-  "genre": "Portrait",
-  "license_basis": "PD-old",
-  "qid": "Q1167912",
-  "collection": "Musée d'Orsay"
  },
  {
   "title": "Luncheon on the Grass",
@@ -1561,24 +1579,6 @@
   "collection": "Musée d'Orsay"
  },
  {
-  "title": "Man with a Parasol",
-  "artist": "Claude Monet",
-  "year": "1868",
-  "medium": "Painting",
-  "gallery": "Kunsthaus Zürich",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle_-_2334_-_Kunsthaus_Z%C3%BCrich.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle_-_2334_-_Kunsthaus_Z%C3%BCrich.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q50807967",
-  "genre": "Portrait",
-  "license_basis": "PD-old",
-  "qid": "Q50807967",
-  "collection": "Kunsthaus Zürich"
- },
- {
   "title": "On the Banks of the Seine, Bennecourt",
   "artist": "Claude Monet",
   "year": "1868",
@@ -1804,6 +1804,23 @@
   "license_basis": "PD-old",
   "qid": "Q67895969",
   "collection": "Cantonal Museum of Fine Arts"
+ },
+ {
+  "title": "Man with black umbrella",
+  "artist": "Claude Monet",
+  "year": "1868–1869",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet_Jacquemont_Victor.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Jacquemont_Victor.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "commons:Monet Jacquemont Victor.jpg",
+  "license_basis": "PD-old",
+  "qid": "",
+  "collection": ""
  },
  {
   "title": "Barques",
@@ -3629,40 +3646,6 @@
   "collection": "Philadelphia Museum of Art"
  },
  {
-  "title": "Red Poppy-field",
-  "artist": "Claude Monet",
-  "year": "1873",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_037.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_037.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "commons:Claude Monet 037.jpg",
-  "license_basis": "PD-old",
-  "qid": "",
-  "collection": ""
- },
- {
-  "title": "Red Poppy-field at Argenteuil",
-  "artist": "Claude Monet",
-  "year": "1873",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet_-_Mohnfeld_bei_Argenteuil.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Mohnfeld_bei_Argenteuil.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "commons:Monet - Mohnfeld bei Argenteuil.jpg",
-  "license_basis": "PD-old",
-  "qid": "",
-  "collection": ""
- },
- {
   "title": "Spring (Fruit Trees in Bloom)",
   "artist": "Claude Monet",
   "year": "1873",
@@ -5270,14 +5253,31 @@
   "collection": "Musée d'Art et d'Histoire"
  },
  {
+  "title": "Madame Monet in a Japanese costume",
+  "artist": "Claude Monet",
+  "year": "1876",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet-Madame_Monet_en_costume_japonais.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet-Madame_Monet_en_costume_japonais.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "commons:Claude Monet-Madame Monet en costume japonais.jpg",
+  "license_basis": "PD-old",
+  "qid": "",
+  "collection": ""
+ },
+ {
   "title": "Madame Monet wearing a kimono",
   "artist": "Claude Monet",
   "year": "1876",
   "medium": "Painting",
   "gallery": "Museum of Fine Arts Boston",
   "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet-Madame_Monet_en_costume_japonais.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet-Madame_Monet_en_costume_japonais.jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Japonaise_(Museum_of_Fine_Arts,_Boston).jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
@@ -6396,7 +6396,7 @@
   "artist": "Claude Monet",
   "year": "1879",
   "medium": "Painting",
-  "gallery": "Museum of Art and History Geneva",
+  "gallery": "Musée d’Art et d’Histoire Genève",
   "country": "France",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Seine_en_aval_de_V%C3%A9tehuil_%E2%80%93_Claude_Monet%2C_1879.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:La_Seine_en_aval_de_V%C3%A9tehuil_%E2%80%93_Claude_Monet,_1879.jpg",
@@ -6406,7 +6406,7 @@
   "source_key": "wikidata:Q124336210",
   "license_basis": "PD-old",
   "qid": "Q124336210",
-  "collection": "Museum of Art and History Geneva"
+  "collection": "Musée d’Art et d’Histoire Genève"
  },
  {
   "title": "Seine at Vetheuil",
@@ -7662,23 +7662,6 @@
   "collection": "Aberdeen Archives, Gallery and Museums collections"
  },
  {
-  "title": "La rivière",
-  "artist": "Claude Monet",
-  "year": "1881",
-  "medium": "Painting",
-  "gallery": "Impressionism: The Hasso Plattner Collection",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MB-Mon-11_Monet_Der-Fluss_1.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-11_Monet_Der-Fluss_1.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q108479168",
-  "license_basis": "PD-old-70",
-  "qid": "Q108479168",
-  "collection": "Impressionism: The Hasso Plattner Collection"
- },
- {
   "title": "Landscape in Ile Saint-Martin",
   "artist": "Claude Monet",
   "year": "1881",
@@ -7833,6 +7816,24 @@
   "collection": "Thyssen-Bornemisza Museum"
  },
  {
+  "title": "The River",
+  "artist": "Claude Monet",
+  "year": "1881",
+  "medium": "Painting",
+  "gallery": "Impressionism: The Hasso Plattner Collection",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MB-Mon-11_Monet_Der-Fluss_1.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-11_Monet_Der-Fluss_1.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q108479168",
+  "genre": "Landscape",
+  "license_basis": "PD-old",
+  "qid": "Q108479168",
+  "collection": "Impressionism: The Hasso Plattner Collection"
+ },
+ {
   "title": "The Seine, from Chantemesle's Heights",
   "artist": "Claude Monet",
   "year": "1881",
@@ -7897,6 +7898,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q50818701",
+  "genre": "Landscape",
   "license_basis": "PD-old",
   "qid": "Q50818701",
   "collection": "Albertina"
@@ -9095,6 +9097,24 @@
   "license_basis": "PD-old",
   "qid": "Q105099573",
   "collection": "Musée Marmottan Monet"
+ },
+ {
+  "title": "Paysage à Villez",
+  "artist": "Claude Monet",
+  "year": "1883",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paysage_%C3%A0_Villez_%281883%29_Claude_Monet.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paysage_%C3%A0_Villez_(1883)_Claude_Monet.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142163796",
+  "genre": "Landscape",
+  "license_basis": "PD-old",
+  "qid": "Q142163796",
+  "collection": ""
  },
  {
   "title": "Rough weather at Étretat",
@@ -12205,24 +12225,6 @@
   "collection": "Harn Museum of Art"
  },
  {
-  "title": "Champ d'avoine aux coquelicots",
-  "artist": "Claude Monet",
-  "year": "1890",
-  "medium": "Painting",
-  "gallery": "Strasbourg Museum of Modern and Contemporary Art",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Champ_d%27avoine_aux_coquelicots_(_Mus%C3%A9e_d%27art_moderne_et_contemporain,_Strasbourg_).JPG",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q47510174",
-  "genre": "Landscape",
-  "license_basis": "PD-old",
-  "qid": "Q47510174",
-  "collection": "Strasbourg Museum of Modern and Contemporary Art"
- },
- {
   "title": "Field of Poppies near Giverny",
   "artist": "Claude Monet",
   "year": "1890",
@@ -12340,6 +12342,24 @@
   "license_basis": "PD-old",
   "qid": "Q48610629",
   "collection": "National Gallery of Australia"
+ },
+ {
+  "title": "Papaver field",
+  "artist": "Claude Monet",
+  "year": "1890",
+  "medium": "Painting",
+  "gallery": "Strasbourg Museum of Modern and Contemporary Art",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Champ_d%27avoine_aux_coquelicots_(_Mus%C3%A9e_d%27art_moderne_et_contemporain,_Strasbourg_).JPG",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q47510174",
+  "genre": "Landscape",
+  "license_basis": "PD-old",
+  "qid": "Q47510174",
+  "collection": "Strasbourg Museum of Modern and Contemporary Art"
  },
  {
   "title": "Poppy Field",
@@ -17464,7 +17484,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q141170929",
-  "license_basis": "PD-old",
+  "license_basis": "PD",
   "qid": "Q141170929",
   "collection": ""
  },
@@ -18663,7 +18683,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q141170941",
-  "license_basis": "PD-old",
+  "license_basis": "PD",
   "qid": "Q141170941",
   "collection": ""
  },

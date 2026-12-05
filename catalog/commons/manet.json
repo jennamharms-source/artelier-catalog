@@ -21,7 +21,7 @@
   "artist": "Édouard Manet",
   "year": "1850",
   "medium": "Painting",
-  "gallery": "collection du musée des Beaux-Arts de Brest",
+  "gallery": "Sammlung des Musée des Beaux-Arts de Brest",
   "country": "France",
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_Deux_perroquets.jpg?width=1200",
   "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_Deux_perroquets.jpg",
@@ -31,7 +31,7 @@
   "source_key": "wikidata:Q64579921",
   "license_basis": "PD-old-70",
   "qid": "Q64579921",
-  "collection": "collection du musée des Beaux-Arts de Brest"
+  "collection": "Sammlung des Musée des Beaux-Arts de Brest"
  },
  {
   "title": "Les voiliers",
@@ -4012,7 +4012,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q74885158",
-  "license_basis": "PD-old",
+  "license_basis": "PD",
   "qid": "Q74885158",
   "collection": "National Gallery of Art"
  },
@@ -5238,10 +5238,10 @@
   "artist": "Édouard Manet",
   "year": "1879",
   "medium": "Painting",
-  "gallery": "National Gallery of Norway",
+  "gallery": "National Museum of Art, Architecture and Design",
   "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard_Manet_-_Madame_Manet_in_the_Conservatory_-_NG.M.01286_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Madame_Manet_in_the_Conservatory_-_NG.M.01286_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manet%2C_Madame_Manet_in_the_Conservatory%2C_1879%2C_National_Gallery%2C_Oslo_%281%29_%2836069263010%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Manet,_Madame_Manet_in_the_Conservatory,_1879,_National_Gallery,_Oslo_(1)_(36069263010).jpg",
   "attribution": "Wikimedia Commons",
   "license": "Public domain",
   "is_age_restricted": false,
@@ -5249,7 +5249,7 @@
   "genre": "Portrait",
   "license_basis": "PD-old-100",
   "qid": "Q51882612",
-  "collection": "National Gallery of Norway"
+  "collection": "National Museum of Art, Architecture and Design"
  },
  {
   "title": "Mademoiselle Isabelle Lemonnier",
@@ -5553,6 +5553,23 @@
   "license_basis": "PD-old-100",
   "qid": "Q135153272",
   "collection": "Murauchi Art Museum"
+ },
+ {
+  "title": "Spanish Woman",
+  "artist": "Édouard Manet",
+  "year": "1879",
+  "medium": "Painting",
+  "gallery": "Kunsthaus Zürich",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard_Manet_-_L%27Espagnole.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_L%27Espagnole.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142345555",
+  "license_basis": "PD-old-100",
+  "qid": "Q142345555",
+  "collection": "Kunsthaus Zürich"
  },
  {
   "title": "Tama, the Japanese Dog",
@@ -5922,24 +5939,6 @@
   "collection": ""
  },
  {
-  "title": "Pastel portraits by Édouard Manet",
-  "artist": "Édouard Manet",
-  "year": "1880",
-  "medium": "Painting",
-  "gallery": "",
-  "country": "France",
-  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_Suzette_Lemaire_de_Profil.jpg?width=1200",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Suzette_Lemaire_de_Profil.jpg",
-  "attribution": "Wikimedia Commons",
-  "license": "Public domain",
-  "is_age_restricted": false,
-  "source_key": "wikidata:Q6083241",
-  "genre": "Portrait",
-  "license_basis": "PD-old-100",
-  "qid": "Q6083241",
-  "collection": ""
- },
- {
   "title": "Pear",
   "artist": "Édouard Manet",
   "year": "1880",
@@ -6043,6 +6042,24 @@
   "license_basis": "PD-old-100",
   "qid": "Q19882750",
   "collection": "Solomon R. Guggenheim Museum"
+ },
+ {
+  "title": "Portrait of Mademoiselle Suzette Lemaire, in Profile",
+  "artist": "Édouard Manet",
+  "year": "1880",
+  "medium": "Painting",
+  "gallery": "",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard_Manet_-_Suzette_Lemaire_de_Profil.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Suzette_Lemaire_de_Profil.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q6083241",
+  "genre": "Portrait",
+  "license_basis": "PD-old-100",
+  "qid": "Q6083241",
+  "collection": ""
  },
  {
   "title": "Portrait of Mme Guillemet",

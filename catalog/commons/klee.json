@@ -929,6 +929,23 @@
   "collection": "Detroit Institute of Arts"
  },
  {
+  "title": "Tropical Forrest",
+  "artist": "Paul Klee",
+  "year": "1915",
+  "medium": "Painting",
+  "gallery": "National Gallery Prague",
+  "country": "Germany",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1915_Klee_Tropischer_Wald_Nationalgalerie_Prag_anagoria.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1915_Klee_Tropischer_Wald_Nationalgalerie_Prag_anagoria.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q117216843",
+  "license_basis": "PD-old-80",
+  "qid": "Q117216843",
+  "collection": "National Gallery Prague"
+ },
+ {
   "title": "Woman Knitting",
   "artist": "Paul Klee",
   "year": "1915",

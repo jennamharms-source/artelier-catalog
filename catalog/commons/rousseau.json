@@ -550,6 +550,23 @@
   "collection": "Ackland Art Museum"
  },
  {
+  "title": "Vue du Bois de Boulogne",
+  "artist": "Henri Rousseau",
+  "year": "1895",
+  "medium": "Painting",
+  "gallery": "Zander Collection",
+  "country": "France",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_Rousseau_-_Bois_de_Bologne.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Bois_de_Bologne.jpg",
+  "attribution": "Wikimedia Commons",
+  "license": "Public domain",
+  "is_age_restricted": false,
+  "source_key": "wikidata:Q142344262",
+  "license_basis": "PD-old-100",
+  "qid": "Q142344262",
+  "collection": "Zander Collection"
+ },
+ {
   "title": "Portrait of Léon-Paul Fargue",
   "artist": "Henri Rousseau",
   "year": "1896",
@@ -723,7 +740,7 @@
   "is_age_restricted": false,
   "source_key": "wikidata:Q97931034",
   "genre": "Landscape",
-  "license_basis": "PD-old",
+  "license_basis": "PD-Art",
   "qid": "Q97931034",
   "collection": ""
  },
@@ -969,7 +986,7 @@
   "license": "Public domain",
   "is_age_restricted": false,
   "source_key": "wikidata:Q20031614",
-  "genre": "Portrait",
+  "genre": "Self-portrait",
   "license_basis": "PD-old-70",
   "qid": "Q20031614",
   "collection": "Musée Picasso"

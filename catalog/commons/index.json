@@ -1,6 +1,83 @@
 {
- "generated": "2026-11-05T07:09Z",
+ "generated": "2026-12-05T06:38Z",
  "artists": [
+  {
+   "file": "aivazovsky.json",
+   "artist": "Ivan Aivazovsky",
+   "works": 320,
+   "sensitive": 0,
+   "with_genre": 172
+  },
+  {
+   "file": "alken.json",
+   "artist": "Henry Thomas Alken",
+   "works": 381,
+   "sensitive": 0,
+   "with_genre": 24
+  },
+  {
+   "file": "ancher.json",
+   "artist": "Anna Ancher",
+   "works": 240,
+   "sensitive": 1,
+   "with_genre": 83
+  },
+  {
+   "file": "atkins.json",
+   "artist": "Anna Atkins",
+   "works": 1,
+   "sensitive": 0,
+   "with_genre": 0
+  },
+  {
+   "file": "audubon.json",
+   "artist": "John James Audubon",
+   "works": 436,
+   "sensitive": 0,
+   "with_genre": 3
+  },
+  {
+   "file": "backer.json",
+   "artist": "Harriet Backer",
+   "works": 69,
+   "sensitive": 0,
+   "with_genre": 56
+  },
+  {
+   "file": "bangda.json",
+   "artist": "Dong Bangda",
+   "works": 146,
+   "sensitive": 0,
+   "with_genre": 1
+  },
+  {
+   "file": "barney.json",
+   "artist": "Alice Pike Barney",
+   "works": 76,
+   "sensitive": 5,
+   "with_genre": 16
+  },
+  {
+   "file": "bartolozzi.json",
+   "artist": "Francesco Bartolozzi",
+   "works": 623,
+   "sensitive": 37,
+   "with_genre": 13
+  },
+  {
+   "file": "beale.json",
+   "artist": "Mary Beale",
+   "works": 96,
+   "sensitive": 0,
+   "with_genre": 65
+  },
+  {
+   "file": "beaux.json",
+   "artist": "Cecilia Beaux",
+   "works": 50,
+   "sensitive": 0,
+   "with_genre": 38
+  },
   {
    "file": "becker.json",
    "artist": "Paula Modersohn-Becker",
@@ -9,11 +86,25 @@
    "with_genre": 51
   },
   {
+   "file": "bella.json",
+   "artist": "Stefano della Bella",
+   "works": 338,
+   "sensitive": 4,
+   "with_genre": 1
+  },
+  {
    "file": "bellotto.json",
    "artist": "Bernardo Bellotto",
    "works": 212,
    "sensitive": 0,
    "with_genre": 84
+  },
+  {
+   "file": "benoist.json",
+   "artist": "Marie-Guillemine Benoist",
+   "works": 41,
+   "sensitive": 0,
+   "with_genre": 34
   },
   {
    "file": "blanchard.json",
@@ -30,11 +121,60 @@
    "with_genre": 0
   },
   {
+   "file": "boberg.json",
+   "artist": "Anna Boberg",
+   "works": 55,
+   "sensitive": 0,
+   "with_genre": 53
+  },
+  {
+   "file": "bonheur.json",
+   "artist": "Rosa Bonheur",
+   "works": 297,
+   "sensitive": 0,
+   "with_genre": 35
+  },
+  {
+   "file": "bowes.json",
+   "artist": "Joséphine Bowes",
+   "works": 78,
+   "sensitive": 0,
+   "with_genre": 5
+  },
+  {
    "file": "boznanska.json",
    "artist": "Olga Boznańska",
-   "works": 153,
+   "works": 154,
    "sensitive": 0,
    "with_genre": 106
+  },
+  {
+   "file": "brickdale.json",
+   "artist": "Eleanor Fortescue-Brickdale",
+   "works": 40,
+   "sensitive": 2,
+   "with_genre": 20
+  },
+  {
+   "file": "brofeldt.json",
+   "artist": "Venny Soldan-Brofeldt",
+   "works": 41,
+   "sensitive": 8,
+   "with_genre": 12
+  },
+  {
+   "file": "brun.json",
+   "artist": "Élisabeth Louise Vigée Le Brun",
+   "works": 237,
+   "sensitive": 4,
+   "with_genre": 199
+  },
+  {
+   "file": "callot.json",
+   "artist": "Jacques Callot",
+   "works": 1389,
+   "sensitive": 1,
+   "with_genre": 2
   },
   {
    "file": "canaletto.json",
@@ -46,44 +186,72 @@
   {
    "file": "caravaggio.json",
    "artist": "Caravaggio",
-   "works": 97,
-   "sensitive": 3,
+   "works": 98,
+   "sensitive": 8,
    "with_genre": 90
+  },
+  {
+   "file": "carpenter.json",
+   "artist": "Margaret Sarah Carpenter",
+   "works": 67,
+   "sensitive": 0,
+   "with_genre": 53
   },
   {
    "file": "cassatt.json",
    "artist": "Mary Cassatt",
-   "works": 251,
+   "works": 253,
    "sensitive": 6,
-   "with_genre": 67
+   "with_genre": 69
+  },
+  {
+   "file": "catlin.json",
+   "artist": "George Catlin",
+   "works": 868,
+   "sensitive": 1,
+   "with_genre": 153
   },
   {
    "file": "cezanne.json",
    "artist": "Paul Cézanne",
-   "works": 780,
+   "works": 781,
    "sensitive": 88,
    "with_genre": 587
   },
   {
+   "file": "ciaglinski.json",
+   "artist": "Jan Ciągliński",
+   "works": 611,
+   "sensitive": 12,
+   "with_genre": 50
+  },
+  {
    "file": "david.json",
    "artist": "Jacques-Louis David",
-   "works": 289,
+   "works": 288,
    "sensitive": 17,
-   "with_genre": 111
+   "with_genre": 110
+  },
+  {
+   "file": "debret.json",
+   "artist": "Jean-Baptiste Debret",
+   "works": 513,
+   "sensitive": 1,
+   "with_genre": 307
   },
   {
    "file": "dossi.json",
    "artist": "Dosso Dossi",
    "works": 78,
    "sensitive": 7,
-   "with_genre": 64
+   "with_genre": 65
   },
   {
    "file": "elgreco.json",
    "artist": "El Greco",
-   "works": 488,
-   "sensitive": 2,
-   "with_genre": 476
+   "works": 489,
+   "sensitive": 3,
+   "with_genre": 477
   },
   {
    "file": "ensor.json",
@@ -93,18 +261,74 @@
    "with_genre": 119
   },
   {
+   "file": "florian.json",
+   "artist": "Olga Wisinger-Florian",
+   "works": 49,
+   "sensitive": 0,
+   "with_genre": 2
+  },
+  {
+   "file": "fontana.json",
+   "artist": "Lavinia Fontana",
+   "works": 50,
+   "sensitive": 4,
+   "with_genre": 40
+  },
+  {
+   "file": "freire.json",
+   "artist": "José Joaquim Freire",
+   "works": 410,
+   "sensitive": 0,
+   "with_genre": 21
+  },
+  {
+   "file": "galle.json",
+   "artist": "Philip Galle",
+   "works": 544,
+   "sensitive": 3,
+   "with_genre": 10
+  },
+  {
+   "file": "gambogi.json",
+   "artist": "Elin Danielson-Gambogi",
+   "works": 78,
+   "sensitive": 0,
+   "with_genre": 20
+  },
+  {
    "file": "gauguin.json",
    "artist": "Paul Gauguin",
-   "works": 723,
+   "works": 725,
    "sensitive": 56,
-   "with_genre": 227
+   "with_genre": 228
   },
   {
    "file": "gentileschi.json",
    "artist": "Artemisia Gentileschi",
    "works": 145,
-   "sensitive": 18,
+   "sensitive": 19,
    "with_genre": 116
+  },
+  {
+   "file": "gerard.json",
+   "artist": "Marguerite Gérard",
+   "works": 73,
+   "sensitive": 1,
+   "with_genre": 35
+  },
+  {
+   "file": "gillray.json",
+   "artist": "James Gillray",
+   "works": 446,
+   "sensitive": 5,
+   "with_genre": 3
+  },
+  {
+   "file": "gould.json",
+   "artist": "Elizabeth Gould",
+   "works": 48,
+   "sensitive": 0,
+   "with_genre": 0
   },
   {
    "file": "grantwood.json",
@@ -121,11 +345,74 @@
    "with_genre": 0
   },
   {
+   "file": "greenaway.json",
+   "artist": "Kate Greenaway",
+   "works": 48,
+   "sensitive": 0,
+   "with_genre": 0
+  },
+  {
+   "file": "guiard.json",
+   "artist": "Adélaïde Labille-Guiard",
+   "works": 50,
+   "sensitive": 1,
+   "with_genre": 40
+  },
+  {
+   "file": "hastings.json",
+   "artist": "Thomas Hastings",
+   "works": 517,
+   "sensitive": 0,
+   "with_genre": 1
+  },
+  {
+   "file": "haughton.json",
+   "artist": "Benjamin Haughton",
+   "works": 366,
+   "sensitive": 0,
+   "with_genre": 2
+  },
+  {
+   "file": "havell.json",
+   "artist": "Robert Havell",
+   "works": 815,
+   "sensitive": 0,
+   "with_genre": 5
+  },
+  {
+   "file": "hill.json",
+   "artist": "Caroline Emily Gray Hill",
+   "works": 48,
+   "sensitive": 0,
+   "with_genre": 0
+  },
+  {
+   "file": "hirschvogel.json",
+   "artist": "Augustin Hirschvogel",
+   "works": 165,
+   "sensitive": 1,
+   "with_genre": 1
+  },
+  {
+   "file": "hollar.json",
+   "artist": "Wenceslaus Hollar",
+   "works": 400,
+   "sensitive": 2,
+   "with_genre": 13
+  },
+  {
    "file": "hopper.json",
    "artist": "Edward Hopper",
    "works": 36,
    "sensitive": 0,
    "with_genre": 14
+  },
+  {
+   "file": "johngould.json",
+   "artist": "John Gould",
+   "works": 560,
+   "sensitive": 0,
+   "with_genre": 0
   },
   {
    "file": "juandezurbaran.json",
@@ -137,14 +424,28 @@
   {
    "file": "kandinsky.json",
    "artist": "Wassily Kandinsky",
-   "works": 439,
+   "works": 440,
    "sensitive": 0,
    "with_genre": 229
   },
   {
+   "file": "kauffmann.json",
+   "artist": "Angelica Kauffmann",
+   "works": 342,
+   "sensitive": 15,
+   "with_genre": 163
+  },
+  {
+   "file": "keyser.json",
+   "artist": "Ragnhild Keyser",
+   "works": 50,
+   "sensitive": 2,
+   "with_genre": 4
+  },
+  {
    "file": "klee.json",
    "artist": "Paul Klee",
-   "works": 512,
+   "works": 513,
    "sensitive": 1,
    "with_genre": 266
   },
@@ -152,7 +453,7 @@
    "file": "klimt.json",
    "artist": "Gustav Klimt",
    "works": 238,
-   "sensitive": 21,
+   "sensitive": 23,
    "with_genre": 80
   },
   {
@@ -163,11 +464,25 @@
    "with_genre": 2
   },
   {
+   "file": "knip.json",
+   "artist": "Henriëtte Ronner-Knip",
+   "works": 67,
+   "sensitive": 0,
+   "with_genre": 11
+  },
+  {
+   "file": "lage.json",
+   "artist": "Maria Pardos Ferreira Lage",
+   "works": 52,
+   "sensitive": 2,
+   "with_genre": 0
+  },
+  {
    "file": "lautrec.json",
    "artist": "Henri de Toulouse-Lautrec",
-   "works": 533,
+   "works": 535,
    "sensitive": 13,
-   "with_genre": 84
+   "with_genre": 86
   },
   {
    "file": "leger.json",
@@ -175,6 +490,27 @@
    "works": 346,
    "sensitive": 6,
    "with_genre": 247
+  },
+  {
+   "file": "lescot.json",
+   "artist": "Hortense Haudebourt-Lescot",
+   "works": 60,
+   "sensitive": 1,
+   "with_genre": 51
+  },
+  {
+   "file": "leyster.json",
+   "artist": "Judith Leyster",
+   "works": 54,
+   "sensitive": 0,
+   "with_genre": 43
+  },
+  {
+   "file": "malczewski.json",
+   "artist": "Jacek Malczewski",
+   "works": 382,
+   "sensitive": 12,
+   "with_genre": 222
   },
   {
    "file": "malevich.json",
@@ -186,23 +522,37 @@
   {
    "file": "manet.json",
    "artist": "Édouard Manet",
-   "works": 429,
+   "works": 430,
    "sensitive": 10,
    "with_genre": 223
   },
   {
    "file": "marc.json",
    "artist": "Franz Marc",
-   "works": 267,
+   "works": 268,
    "sensitive": 7,
    "with_genre": 40
+  },
+  {
+   "file": "mednyanszky.json",
+   "artist": "László Mednyánszky",
+   "works": 398,
+   "sensitive": 3,
+   "with_genre": 195
   },
   {
    "file": "michelangelo.json",
    "artist": "Michelangelo",
    "works": 113,
-   "sensitive": 30,
+   "sensitive": 31,
    "with_genre": 64
+  },
+  {
+   "file": "minne.json",
+   "artist": "George Minne",
+   "works": 479,
+   "sensitive": 9,
+   "with_genre": 0
   },
   {
    "file": "mondrian.json",
@@ -214,9 +564,9 @@
   {
    "file": "monet.json",
    "artist": "Claude Monet",
-   "works": 1267,
+   "works": 1268,
    "sensitive": 1,
-   "with_genre": 325
+   "with_genre": 328
   },
   {
    "file": "north.json",
@@ -226,30 +576,79 @@
    "with_genre": 116
   },
   {
+   "file": "offor.json",
+   "artist": "Beatrice Offor",
+   "works": 41,
+   "sensitive": 2,
+   "with_genre": 6
+  },
+  {
+   "file": "orpen.json",
+   "artist": "Rebecca Dulcibella Orpen",
+   "works": 77,
+   "sensitive": 1,
+   "with_genre": 60
+  },
+  {
+   "file": "pasch.json",
+   "artist": "Ulrika Pasch",
+   "works": 53,
+   "sensitive": 0,
+   "with_genre": 49
+  },
+  {
+   "file": "peeters.json",
+   "artist": "Clara Peeters",
+   "works": 43,
+   "sensitive": 0,
+   "with_genre": 37
+  },
+  {
+   "file": "pellegrini.json",
+   "artist": "Carlo Pellegrini",
+   "works": 601,
+   "sensitive": 0,
+   "with_genre": 358
+  },
+  {
+   "file": "pennell.json",
+   "artist": "Joseph Pennell",
+   "works": 368,
+   "sensitive": 0,
+   "with_genre": 0
+  },
+  {
    "file": "raphael.json",
    "artist": "Raphael",
-   "works": 254,
-   "sensitive": 13,
-   "with_genre": 193
+   "works": 255,
+   "sensitive": 22,
+   "with_genre": 194
   },
   {
    "file": "rembrandt.json",
    "artist": "Rembrandt",
-   "works": 1173,
-   "sensitive": 20,
-   "with_genre": 688
+   "works": 1171,
+   "sensitive": 22,
+   "with_genre": 686
   },
   {
    "file": "renoir.json",
    "artist": "Pierre-Auguste Renoir",
-   "works": 1950,
-   "sensitive": 226,
-   "with_genre": 548
+   "works": 2100,
+   "sensitive": 260,
+   "with_genre": 558
+  },
+  {
+   "file": "romany.json",
+   "artist": "Adèle Romany",
+   "works": 52,
+   "sensitive": 1,
+   "with_genre": 49
   },
   {
    "file": "rousseau.json",
    "artist": "Henri Rousseau",
-   "works": 132,
+   "works": 133,
    "sensitive": 5,
    "with_genre": 95
   },
@@ -261,11 +660,18 @@
    "with_genre": 69
   },
   {
+   "file": "sarahgracecarr.json",
+   "artist": "Sarah Grace Carr",
+   "works": 52,
+   "sensitive": 0,
+   "with_genre": 0
+  },
+  {
    "file": "schiele.json",
    "artist": "Egon Schiele",
-   "works": 160,
+   "works": 161,
    "sensitive": 41,
-   "with_genre": 85
+   "with_genre": 86
   },
   {
    "file": "schjerfbeck.json",
@@ -275,6 +681,41 @@
    "with_genre": 32
   },
   {
+   "file": "schwartze.json",
+   "artist": "Thérèse Schwartze",
+   "works": 83,
+   "sensitive": 0,
+   "with_genre": 70
+  },
+  {
+   "file": "schwarz.json",
+   "artist": "Julie Wilhelmine Hagen-Schwarz",
+   "works": 56,
+   "sensitive": 0,
+   "with_genre": 15
+  },
+  {
+   "file": "sergel.json",
+   "artist": "Johan Tobias Sergel",
+   "works": 586,
+   "sensitive": 26,
+   "with_genre": 1
+  },
+  {
+   "file": "shitao.json",
+   "artist": "Shitao",
+   "works": 203,
+   "sensitive": 0,
+   "with_genre": 16
+  },
+  {
+   "file": "sirani.json",
+   "artist": "Elisabetta Sirani",
+   "works": 34,
+   "sensitive": 3,
+   "with_genre": 21
+  },
+  {
    "file": "stieglitz_category.json",
    "artist": "Alfred Stieglitz",
    "works": 77,
@@ -282,25 +723,39 @@
    "with_genre": 0
   },
   {
+   "file": "stradanus.json",
+   "artist": "Jan van der Straet",
+   "works": 128,
+   "sensitive": 3,
+   "with_genre": 7
+  },
+  {
    "file": "thaulow.json",
    "artist": "Frits Thaulow",
-   "works": 107,
+   "works": 113,
    "sensitive": 0,
-   "with_genre": 48
+   "with_genre": 54
   },
   {
    "file": "turner.json",
    "artist": "J.M.W. Turner",
-   "works": 1011,
-   "sensitive": 7,
-   "with_genre": 172
+   "works": 1014,
+   "sensitive": 8,
+   "with_genre": 175
+  },
+  {
+   "file": "valadon.json",
+   "artist": "Suzanne Valadon",
+   "works": 110,
+   "sensitive": 29,
+   "with_genre": 51
   },
   {
    "file": "vangogh.json",
    "artist": "Vincent van Gogh",
-   "works": 1055,
+   "works": 1057,
    "sensitive": 13,
-   "with_genre": 631
+   "with_genre": 632
   },
   {
    "file": "walcott.json",
@@ -308,7 +763,56 @@
    "works": 783,
    "sensitive": 1,
    "with_genre": 0
+  },
+  {
+   "file": "ward.json",
+   "artist": "Leslie Ward",
+   "works": 2128,
+   "sensitive": 1,
+   "with_genre": 1330
+  },
+  {
+   "file": "werefkin.json",
+   "artist": "Marianne von Werefkin",
+   "works": 63,
+   "sensitive": 0,
+   "with_genre": 10
+  },
+  {
+   "file": "witkiewicz.json",
+   "artist": "Stanisław Ignacy Witkiewicz",
+   "works": 2216,
+   "sensitive": 13,
+   "with_genre": 469
+  },
+  {
+   "file": "witte.json",
+   "artist": "Carla Witte",
+   "works": 73,
+   "sensitive": 0,
+   "with_genre": 0
+  },
+  {
+   "file": "wynne.json",
+   "artist": "Frances Elizabeth Wynne",
+   "works": 63,
+   "sensitive": 0,
+   "with_genre": 62
+  },
+  {
+   "file": "wyspianski.json",
+   "artist": "Stanisław Wyspiański",
+   "works": 2229,
+   "sensitive": 73,
+   "with_genre": 78
+  },
+  {
+   "file": "yoshitoshi.json",
+   "artist": "Tsukioka Yoshitoshi",
+   "works": 305,
+   "sensitive": 1,
+   "with_genre": 7
   }
  ],
- "total": 19873
+ "total": 43177
 }
