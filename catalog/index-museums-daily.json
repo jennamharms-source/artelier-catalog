@@ -1786,5 +1786,17 @@
   "museum": "Bowes Museum",
   "gallery": "Bowes Museum",
   "added": "2026-12-04"
+ },
+ {
+  "shard": "toledo-0000",
+  "museum": "Toledo Museum of Art",
+  "gallery": "Toledo Museum of Art",
+  "added": "2026-12-06"
+ },
+ {
+  "shard": "mfah-0000",
+  "museum": "Museum of Fine Arts, Houston",
+  "gallery": "Museum of Fine Arts, Houston",
+  "added": "2026-12-06"
  }
 ]
