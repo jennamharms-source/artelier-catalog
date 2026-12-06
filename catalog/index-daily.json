@@ -1159,5 +1159,41 @@
   "nationality": "Habsburg Netherlands",
   "art_movement": "Mannerism",
   "description": "Flemish painter, draughtsman and tapestry designer (1523–1605)"
+ },
+ {
+  "shard": "montigny-0000",
+  "artist": "Jenny Montigny",
+  "qid": "Q2120094",
+  "added": "2026-12-06",
+  "birth_year": 1875,
+  "death_year": 1937,
+  "nationality": "Belgium",
+  "description": "Belgian painter (1875-1937)"
+ },
+ {
+  "shard": "rehn-0000",
+  "artist": "Jean Eric Rehn",
+  "qid": "Q1685510",
+  "added": "2026-12-06",
+  "birth_year": 1717,
+  "death_year": 1793,
+  "nationality": "Sweden",
+  "description": "Swedish architect and designer (1717-1793)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Eric_Rehn.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Jean_Eric_Rehn.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Alexander Roslin"
+  }
+ },
+ {
+  "shard": "catto-0000",
+  "artist": "William Catto",
+  "qid": "Q110701399",
+  "added": "2026-12-06",
+  "birth_year": 1843,
+  "death_year": 1927,
+  "nationality": "United Kingdom",
+  "description": "artist, Aberdeen (1843 - 1927)"
  }
 ]
