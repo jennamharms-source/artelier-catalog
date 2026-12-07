@@ -1834,5 +1834,17 @@
   "museum": "Guildhall Art Gallery",
   "gallery": "Guildhall Art Gallery",
   "added": "2026-12-07"
+ },
+ {
+  "shard": "cincinnati-0000",
+  "museum": "Cincinnati Art Museum",
+  "gallery": "Cincinnati Art Museum",
+  "added": "2026-12-07"
+ },
+ {
+  "shard": "slam-0000",
+  "museum": "Saint Louis Art Museum",
+  "gallery": "Saint Louis Art Museum",
+  "added": "2026-12-07"
  }
 ]
