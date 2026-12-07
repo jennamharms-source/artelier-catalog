@@ -116,6 +116,7 @@ CITY_TYPES = {'Q515', 'Q1549591', 'Q5119', 'Q1637706', 'Q200250', 'Q1093829', 'Q
 HOLDER_ALIASES = {
     'pinacoteca de sao paulo': 'Pinacoteca de São Paulo - Pina Luz',   # Artelier splits the Pinacoteca by building; the collection's main building is Pina Luz
     'prints in the national gallery of art': 'National Gallery of Art',   # NGA print-department sub-collection (Wikidata P195)
+    'vejlemuseerne': 'Vejle Museum of Art',   # Vejle municipal museums umbrella; its paintings hang at Vejle Kunstmuseum
     'aberdeen archives gallery and museums collections': 'Aberdeen Art Gallery',   # Aberdeen City Council umbrella (Q113672012)
     'musee du petit palais': 'Musée du Petit Palais - Avignon', 'musee des beaux arts de la ville de paris': 'Petit Palais',   # Wikidata's "Musée du Petit Palais" is Avignon (Q1664416)
     'musee national d art moderne': 'Maison Pompidou', 'musee d art moderne de paris': "Musée d'Art Moderne de Paris",

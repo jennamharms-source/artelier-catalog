@@ -1195,5 +1195,41 @@
   "death_year": 1927,
   "nationality": "United Kingdom",
   "description": "artist, Aberdeen (1843 - 1927)"
+ },
+ {
+  "shard": "miller-0000",
+  "artist": "William Miller",
+  "qid": "Q2580014",
+  "added": "2026-12-07",
+  "birth_year": 1796,
+  "death_year": 1882,
+  "nationality": "Kingdom of Great Britain",
+  "description": "Scottish engraver and watercolorist (1796–1882)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Miller_carte_de_visite_by_J_G_Tunny%2C_approx._1860.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:William_Miller_carte_de_visite_by_J_G_Tunny%2C_approx._1860.jpg",
+   "image_license": "public_domain",
+   "image_credit": "J G Tunny"
+  }
+ },
+ {
+  "shard": "gaultier-0000",
+  "artist": "Léonard Gaultier",
+  "qid": "Q3271500",
+  "added": "2026-12-07",
+  "birth_year": 1561,
+  "death_year": 1641,
+  "nationality": "France",
+  "description": "French engraver"
+ },
+ {
+  "shard": "agersnap-0000",
+  "artist": "Hans Agersnap",
+  "qid": "Q12315223",
+  "added": "2026-12-07",
+  "birth_year": 1857,
+  "death_year": 1925,
+  "nationality": "Kingdom of Denmark",
+  "description": "Danish painter (1857-1925)"
  }
 ]
