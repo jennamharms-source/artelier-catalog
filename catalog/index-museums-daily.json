@@ -1798,5 +1798,41 @@
   "museum": "Museum of Fine Arts, Houston",
   "gallery": "Museum of Fine Arts, Houston",
   "added": "2026-12-06"
+ },
+ {
+  "shard": "manchesterart-0000",
+  "museum": "Manchester Art Gallery",
+  "gallery": "Manchester Art Gallery",
+  "added": "2026-12-07"
+ },
+ {
+  "shard": "nlwales-0000",
+  "museum": "National Library of Wales",
+  "gallery": "National Library of Wales",
+  "added": "2026-12-07"
+ },
+ {
+  "shard": "brightonmuseum-0000",
+  "museum": "Brighton Museum & Art Gallery",
+  "gallery": "Brighton Museum & Art Gallery",
+  "added": "2026-12-07"
+ },
+ {
+  "shard": "bristolmuseum-0000",
+  "museum": "Bristol City Museum & Art Gallery",
+  "gallery": "Bristol City Museum & Art Gallery",
+  "added": "2026-12-07"
+ },
+ {
+  "shard": "cardiffnm-0000",
+  "museum": "National Museum Cardiff",
+  "gallery": "National Museum Cardiff",
+  "added": "2026-12-07"
+ },
+ {
+  "shard": "guildhallart-0000",
+  "museum": "Guildhall Art Gallery",
+  "gallery": "Guildhall Art Gallery",
+  "added": "2026-12-07"
  }
 ]
