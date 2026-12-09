@@ -1231,5 +1231,42 @@
   "death_year": 1925,
   "nationality": "Kingdom of Denmark",
   "description": "Danish painter (1857-1925)"
+ },
+ {
+  "shard": "cameron-0000",
+  "artist": "David Young Cameron",
+  "qid": "Q3703382",
+  "added": "2026-12-09",
+  "birth_year": 1865,
+  "death_year": 1945,
+  "nationality": "United Kingdom",
+  "description": "British artist (1865-1945)"
+ },
+ {
+  "shard": "visconti-0000",
+  "artist": "Eliseu Visconti",
+  "qid": "Q2340277",
+  "added": "2026-12-09",
+  "birth_year": 1866,
+  "death_year": 1944,
+  "nationality": "Brazil",
+  "art_movement": "Impressionism",
+  "description": "Brazilian painter (1866–1944)"
+ },
+ {
+  "shard": "yuanqi-0000",
+  "artist": "Wang Yuanqi",
+  "qid": "Q716338",
+  "added": "2026-12-09",
+  "birth_year": 1642,
+  "death_year": 1715,
+  "nationality": "Qing dynasty",
+  "description": "Chinese painter (1642-1715)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%8E%8B%E5%8E%9F%E7%A5%81.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%8E%9F%E7%A5%81.jpg",
+   "image_license": "public_domain",
+   "image_credit": "清叶衍兰辑摹，黄小泉绘。"
+  }
  }
 ]

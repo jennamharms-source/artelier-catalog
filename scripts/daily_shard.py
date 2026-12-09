@@ -118,6 +118,9 @@ HOLDER_ALIASES = {
     'prints in the national gallery of art': 'National Gallery of Art',   # NGA print-department sub-collection (Wikidata P195)
     'vejlemuseerne': 'Vejle Museum of Art',   # Vejle municipal museums umbrella; its paintings hang at Vejle Kunstmuseum
     'aberdeen archives gallery and museums collections': 'Aberdeen Art Gallery',   # Aberdeen City Council umbrella (Q113672012)
+    'sao paulo museum of art': 'Museu de Arte de São Paulo (MASP)',   # Wikidata English label for MASP (Q82941)
+    'birmingham museums trust': 'Birmingham Museum and Art Gallery',   # Birmingham council museums umbrella; its fine art is at BMAG
+    'musea brugge': 'Groeningemuseum',   # Bruges city museums umbrella; paintings and prints are at the Groeningemuseum
     'musee du petit palais': 'Musée du Petit Palais - Avignon', 'musee des beaux arts de la ville de paris': 'Petit Palais',   # Wikidata's "Musée du Petit Palais" is Avignon (Q1664416)
     'musee national d art moderne': 'Maison Pompidou', 'musee d art moderne de paris': "Musée d'Art Moderne de Paris",
     'louvre': 'Louvre Museum', 'musee du louvre': 'Louvre Museum', 'louvre museum': 'Louvre Museum',
