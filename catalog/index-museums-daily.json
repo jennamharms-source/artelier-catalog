@@ -2206,5 +2206,17 @@
   "museum": "Hospitalfield House",
   "gallery": "Hospitalfield",
   "added": "2026-12-07"
+ },
+ {
+  "shard": "mmfa-0000",
+  "museum": "Montreal Museum of Fine Arts",
+  "gallery": "Montreal Museum of Fine Arts",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "mnbaargentina-0000",
+  "museum": "National Museum of Fine Arts, Argentina",
+  "gallery": "National Museum of Fine Arts, Argentina",
+  "added": "2026-12-09"
  }
 ]
