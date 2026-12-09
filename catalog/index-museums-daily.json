@@ -2218,5 +2218,419 @@
   "museum": "National Museum of Fine Arts, Argentina",
   "gallery": "National Museum of Fine Arts, Argentina",
   "added": "2026-12-09"
+ },
+ {
+  "shard": "mcmanus-0000",
+  "museum": "Dundee Art Galleries and Museums",
+  "gallery": "The McManus",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "parliamentart-0000",
+  "museum": "Parliamentary Art Collection",
+  "gallery": "Palace of Westminster",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "manxmuseum-0000",
+  "museum": "Manx Museum",
+  "gallery": "Manx Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "abbothall-0000",
+  "museum": "Abbot Hall Art Gallery",
+  "gallery": "Abbot Hall Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "sudley-0000",
+  "museum": "Sudley House",
+  "gallery": "Sudley House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "barberinstitute-0000",
+  "museum": "Barber Institute of Fine Arts",
+  "gallery": "Barber Institute of Fine Arts",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "kirkcaldy-0000",
+  "museum": "Kirkcaldy Galleries",
+  "gallery": "Kirkcaldy Galleries",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "potteries-0000",
+  "museum": "Potteries Museum & Art Gallery",
+  "gallery": "Potteries Museum & Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "boltonmuseum-0000",
+  "museum": "Bolton Museum",
+  "gallery": "Bolton Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "coopergallery-0000",
+  "museum": "Cooper Gallery",
+  "gallery": "Cooper Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "victoriagallery-0000",
+  "museum": "Victoria Gallery & Museum",
+  "gallery": "Victoria Gallery & Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "rcphysicians-0000",
+  "museum": "Royal College of Physicians",
+  "gallery": "Royal College of Physicians",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "herbertcoventry-0000",
+  "museum": "Herbert Art Gallery and Museum",
+  "gallery": "Herbert Art Gallery and Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "sciencemuseum-0000",
+  "museum": "Science Museum",
+  "gallery": "Science Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "knole-0000",
+  "museum": "Knole House",
+  "gallery": "Knole House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "ceredigion-0000",
+  "museum": "Ceredigion Museum",
+  "gallery": "Ceredigion Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "glynnvivian-0000",
+  "museum": "Glynn Vivian Art Gallery",
+  "gallery": "Glynn Vivian Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "lancastermaritime-0000",
+  "museum": "Lancaster Maritime Museum",
+  "gallery": "Lancaster Maritime Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "cartwrighthall-0000",
+  "museum": "Cartwright Hall Art Gallery",
+  "gallery": "Cartwright Hall Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hunterianlondon-0000",
+  "museum": "Hunterian Museum",
+  "gallery": "Hunterian Museum - London",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "beecroft-0000",
+  "museum": "Beecroft Art Gallery",
+  "gallery": "Beecroft Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "petworth-0000",
+  "museum": "Petworth House",
+  "gallery": "Petworth House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "rozelle-0000",
+  "museum": "Rozelle House Galleries",
+  "gallery": "Rozelle House Galleries",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "dickinstitute-0000",
+  "museum": "The Dick Institute",
+  "gallery": "The Dick Institute",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "tabley-0000",
+  "museum": "Tabley House",
+  "gallery": "Tabley House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "burtonconstable-0000",
+  "museum": "Burton Constable Hall",
+  "gallery": "Burton Constable Hall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "lamport-0000",
+  "museum": "Lamport Hall",
+  "gallery": "Lamport Hall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "southshields-0000",
+  "museum": "South Shields Museum & Art Gallery",
+  "gallery": "South Shields Museum & Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "britishmuseum-0000",
+  "museum": "British Museum",
+  "gallery": "The British Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "pumprooms-0000",
+  "museum": "Royal Pump Rooms",
+  "gallery": "Royal Pump Rooms",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "comptonverney-0000",
+  "museum": "Compton Verney Art Gallery",
+  "gallery": "Compton Verney Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "leightonhouse-0000",
+  "museum": "Leighton House",
+  "gallery": "Leighton House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "pollokhouse-0000",
+  "museum": "Pollok House",
+  "gallery": "Pollok House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hatchlands-0000",
+  "museum": "Hatchlands Park",
+  "gallery": "Hatchlands Park",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "cyfarthfa-0000",
+  "museum": "Cyfarthfa Castle Museum & Art Gallery",
+  "gallery": "Cyfarthfa Castle Museum & Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hepworth-0000",
+  "museum": "Hepworth Wakefield",
+  "gallery": "Hepworth Wakefield",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "cannonhall-0000",
+  "museum": "Cannon Hall",
+  "gallery": "Cannon Hall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hardwickhall-0000",
+  "museum": "Hardwick Hall",
+  "gallery": "Hardwick Hall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "kingstonlacy-0000",
+  "museum": "Kingston Lacy",
+  "gallery": "Kingston Lacy",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "walsall-0000",
+  "museum": "The New Art Gallery Walsall",
+  "gallery": "The New Art Gallery Walsall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "iwmlondon-0000",
+  "museum": "Imperial War Museum London",
+  "gallery": "Imperial War Museum London",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "surgeonshall-0000",
+  "museum": "Royal College of Surgeons of Edinburgh",
+  "gallery": "Surgeons' Hall Museums",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "audleyend-0000",
+  "museum": "Audley End House",
+  "gallery": "Audley End House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "merseysidemaritime-0000",
+  "museum": "Merseyside Maritime Museum",
+  "gallery": "Merseyside Maritime Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hatton-0000",
+  "museum": "Hatton Gallery",
+  "gallery": "Hatton Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "lotherton-0000",
+  "museum": "Lotherton Hall",
+  "gallery": "Lotherton Hall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "dovermuseum-0000",
+  "museum": "Dover Collections",
+  "gallery": "Dover Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "thepoly-0000",
+  "museum": "Royal Cornwall Polytechnic Society",
+  "gallery": "Royal Cornwall Polytechnic Society",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "worcesterart-0000",
+  "museum": "Worcester City Art Gallery and Museum",
+  "gallery": "Worcester City Art Gallery and Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "grimsbyheritage-0000",
+  "museum": "Grimsby Fishing Heritage Centre",
+  "gallery": "Grimsby Fishing Heritage Centre",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hastingsmuseum-0000",
+  "museum": "Hastings Museum and Art Gallery",
+  "gallery": "Hastings Museum and Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "orleanshouse-0000",
+  "museum": "Orleans House Gallery",
+  "gallery": "Orleans House Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "mercer-0000",
+  "museum": "Mercer Art Gallery",
+  "gallery": "Mercer Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "soane-0000",
+  "museum": "Sir John Soane's Museum",
+  "gallery": "Sir John Soane's Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "hamhouse-0000",
+  "museum": "Ham House",
+  "gallery": "Ham House",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "grosvenor-0000",
+  "museum": "Grosvenor Museum",
+  "gallery": "Grosvenor Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "brodsworth-0000",
+  "museum": "Brodsworth Hall",
+  "gallery": "Brodsworth Hall",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "newportmuseum-0000",
+  "museum": "Newport Museum and Art Gallery",
+  "gallery": "Newport Museum and Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "penlee-0000",
+  "museum": "Penlee House Museum and Gallery",
+  "gallery": "Penlee House Museum and Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "wardlaw-0000",
+  "museum": "Wardlaw Museum",
+  "gallery": "Wardlaw Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "freemasonry-0000",
+  "museum": "Museum of Freemasonry",
+  "gallery": "Museum of Freemasonry",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "culzean-0000",
+  "museum": "Culzean Castle",
+  "gallery": "Culzean Castle",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "grundy-0000",
+  "museum": "Grundy Art Gallery",
+  "gallery": "Grundy Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "watfordmuseum-0000",
+  "museum": "Museum of Watford",
+  "gallery": "Museum of Watford",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "thirlestane-0000",
+  "museum": "Thirlestane Castle",
+  "gallery": "Thirlestane Castle",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "dorsetmuseum-0000",
+  "museum": "Dorset Museum & Art Gallery",
+  "gallery": "Dorset Museum & Art Gallery",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "rcmusic-0000",
+  "museum": "Royal College of Music",
+  "gallery": "Royal College of Music Museum",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "stjohnmuseum-0000",
+  "museum": "Museum of the Order of St John",
+  "gallery": "Museum of the Order of St John",
+  "added": "2026-12-09"
+ },
+ {
+  "shard": "towner-0000",
+  "museum": "Towner Eastbourne",
+  "gallery": "Towner Eastbourne",
+  "added": "2026-12-09"
  }
 ]
