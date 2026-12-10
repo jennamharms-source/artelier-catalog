@@ -2728,5 +2728,17 @@
   "museum": "Hill of Tarvit",
   "gallery": "Hill of Tarvit",
   "added": "2026-12-09"
+ },
+ {
+  "shard": "ago-0000",
+  "museum": "Art Gallery of Ontario",
+  "gallery": "Art Gallery of Ontario",
+  "added": "2026-12-10"
+ },
+ {
+  "shard": "nmwa-0000",
+  "museum": "National Museum of Western Art",
+  "gallery": "National Museum of Western Art",
+  "added": "2026-12-10"
  }
 ]
