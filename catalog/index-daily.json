@@ -1268,5 +1268,35 @@
    "image_license": "public_domain",
    "image_credit": "清叶衍兰辑摹，黄小泉绘。"
   }
+ },
+ {
+  "shard": "cochran-0000",
+  "artist": "John Cochran",
+  "qid": "Q6226471",
+  "added": "2026-12-10",
+  "birth_year": 1803,
+  "death_year": 1865,
+  "nationality": "United Kingdom",
+  "description": "Scottish engraver and portrait miniaturist (1803–1865)"
+ },
+ {
+  "shard": "arnesen-0000",
+  "artist": "Vilhelm Arnesen",
+  "qid": "Q25476567",
+  "added": "2026-12-10",
+  "birth_year": 1865,
+  "death_year": 1948,
+  "nationality": "Kingdom of Denmark",
+  "description": "Danish painter (1865–1948)"
+ },
+ {
+  "shard": "codina-0000",
+  "artist": "Joaquim José Codina",
+  "qid": "Q53499400",
+  "added": "2026-12-10",
+  "birth_year": 1720,
+  "death_year": 1790,
+  "nationality": "Portugal",
+  "description": "Portuguese painter (18th century)"
  }
 ]

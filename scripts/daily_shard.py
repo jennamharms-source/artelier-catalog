@@ -104,8 +104,8 @@ def normalize(s):
 # owner's rule: one location "Name"; several cities "Name - City"; several in one city "Name - Street, City".
 # galleries.json = [{"name", "city"}] from query_entities on Gallery (a temp file; never commit it).
 PRIVATE = {'Q768717', 'Q475667'}                        # "private collection"; the never-built Führermuseum
-NOT_HOLDER_TYPES = {'Q5', 'Q768717', 'Q811683', 'Q33837', 'Q23442', 'Q6256', 'Q3624078'}   # person (a private collector),
-#   private collection, proposed / never-built building, archipelago, island, country, sovereign state
+NOT_HOLDER_TYPES = {'Q5', 'Q768717', 'Q811683', 'Q33837', 'Q23442', 'Q6256', 'Q3624078', 'Q186165'}   # person (a private collector),
+#   private collection, proposed / never-built building, archipelago, island, country, sovereign state, web portal (Brasiliana Iconográfica)
 NOT_A_HOLDER = re.compile(r'private collection|privately held|private ownership|unknown|art market|auction|art dealer|'
                           r'collecting point|f\u00fchrermuseum|sonderauftrag|nepip|kress collection', re.I)   # wartime / looted-art depots are history, not holders
 UMBRELLA = re.compile(r'^(vlaamse kunstcollectie|flemish art collection)$', re.I)   # umbrella collections (MSK Ghent, KMSKA, Groeninge)
@@ -134,6 +134,7 @@ HOLDER_ALIASES = {
     'national gallery of art washington': 'National Gallery of Art', 'national gallery of art': 'National Gallery of Art',
     'metropolitan museum of art': 'The Metropolitan Museum of Art', 'met': 'The Metropolitan Museum of Art',
     'department of sculptures of the louvre': 'Louvre Museum', 'rosenwald collection': 'National Gallery of Art',
+    'national library collection': 'National Library of Brazil',   # Q59247521 "Coleção Biblioteca Nacional" (Rio de Janeiro)
 }
 
 
