@@ -1188,8 +1188,8 @@
    },
    "commons_clean": 360,
    "commons_checked": "2026-11-29",
-   "artelier_works": 0,
-   "artelier_checked": "2026-11-29"
+   "artelier_works": 50,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q252357",
@@ -3876,7 +3876,11 @@
     "print": 199,
     "drawing": 0,
     "total": 199
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-12-11",
+   "commons_clean": 199,
+   "commons_checked": "2026-12-11"
   },
   {
    "qid": "Q189117",
@@ -3991,7 +3995,11 @@
     "print": 192,
     "drawing": 0,
     "total": 192
-   }
+   },
+   "artelier_works": 1,
+   "artelier_checked": "2026-12-11",
+   "commons_clean": 192,
+   "commons_checked": "2026-12-11"
   },
   {
    "qid": "Q369776",
@@ -4756,7 +4764,11 @@
     "print": 0,
     "drawing": 174,
     "total": 174
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-12-11",
+   "commons_clean": 174,
+   "commons_checked": "2026-12-11"
   },
   {
    "qid": "Q366212",
@@ -4774,7 +4786,9 @@
     "print": 0,
     "drawing": 21,
     "total": 173
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q12315223",
@@ -6756,7 +6770,9 @@
     "print": 86,
     "drawing": 0,
     "total": 140
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q3161307",
@@ -6864,7 +6880,9 @@
     "print": 0,
     "drawing": 0,
     "total": 139
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q1707243",
@@ -7424,7 +7442,9 @@
     "print": 0,
     "drawing": 0,
     "total": 130
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q380717",
@@ -7477,7 +7497,9 @@
     "print": 0,
     "drawing": 7,
     "total": 130
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q12072573",
@@ -13455,7 +13477,9 @@
     "print": 0,
     "drawing": 4,
     "total": 85
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q5581",
@@ -13745,7 +13769,9 @@
     "print": 0,
     "drawing": 0,
     "total": 84
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q655535",
@@ -21423,7 +21449,9 @@
     "print": 0,
     "drawing": 15,
     "total": 60
-   }
+   },
+   "artelier_works": 12,
+   "artelier_checked": "2026-12-11"
   },
   {
    "qid": "Q78088180",

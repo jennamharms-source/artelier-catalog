@@ -326,6 +326,11 @@ def artist_facts(qid):
         f['description'] = b['d']['value']
     for b in sparql('SELECT ?img WHERE { wd:%s wdt:P18 ?img }' % qid):
         f['portrait_files'].append(urllib.parse.unquote(b['img']['value'].split('/')[-1]).replace('_', ' '))
+    # a P18 that is also the image of one of the artist's own works is a work, not a portrait (Wallis's
+    # "Lake of Como" engraving, 2026-12-11); the shard check alone misses works deduped out of the shard
+    for b in sparql('SELECT DISTINCT ?img WHERE { wd:%s wdt:P18 ?img . ?w wdt:P170 wd:%s ; wdt:P18 ?img }' % (qid, qid)):
+        n = urllib.parse.unquote(b['img']['value'].split('/')[-1]).replace('_', ' ')
+        if n in f['portrait_files']: f['portrait_files'].remove(n)
     return f
 
 

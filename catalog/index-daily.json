@@ -1298,5 +1298,47 @@
   "death_year": 1790,
   "nationality": "Portugal",
   "description": "Portuguese painter (18th century)"
+ },
+ {
+  "shard": "nanteuil-0000",
+  "artist": "Robert Nanteuil",
+  "qid": "Q1356084",
+  "added": "2026-12-11",
+  "birth_year": 1623,
+  "death_year": 1678,
+  "nationality": "France",
+  "description": "French engraver (1623-1678)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RobertNanteuilSelfPortrait.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:RobertNanteuilSelfPortrait.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Gérard Edelinck / After Robert Nanteuil"
+  }
+ },
+ {
+  "shard": "scholander-0000",
+  "artist": "Fredrik Wilhelm Scholander",
+  "qid": "Q330061",
+  "added": "2026-12-11",
+  "birth_year": 1816,
+  "death_year": 1881,
+  "nationality": "Sweden",
+  "description": "Swedish architect and painter (1816-1881)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scholander_gravyr.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Scholander_gravyr.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Lithography signed: Lemercier, Paris"
+  }
+ },
+ {
+  "shard": "wallis-0000",
+  "artist": "Robert William Wallis",
+  "qid": "Q7350820",
+  "added": "2026-12-11",
+  "birth_year": 1794,
+  "death_year": 1878,
+  "nationality": "Kingdom of Great Britain",
+  "description": "(1794 - 1878) English engraver (1794–1878)"
  }
 ]
