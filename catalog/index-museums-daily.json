@@ -2740,5 +2740,17 @@
   "museum": "National Museum of Western Art",
   "gallery": "National Museum of Western Art",
   "added": "2026-12-10"
+ },
+ {
+  "shard": "mnbario-0000",
+  "museum": "Museu Nacional de Belas Artes",
+  "gallery": "Museu Nacional de Belas Artes",
+  "added": "2026-12-11"
+ },
+ {
+  "shard": "mnbachile-0000",
+  "museum": "Chilean National Museum of Fine Arts",
+  "gallery": "Chilean National Museum of Fine Arts",
+  "added": "2026-12-11"
  }
 ]
