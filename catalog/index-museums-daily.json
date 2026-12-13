@@ -2752,5 +2752,17 @@
   "museum": "Chilean National Museum of Fine Arts",
   "gallery": "Chilean National Museum of Fine Arts",
   "added": "2026-12-11"
+ },
+ {
+  "shard": "aucklandart-0000",
+  "museum": "Auckland Art Gallery",
+  "gallery": "Auckland Art Gallery",
+  "added": "2026-12-13"
+ },
+ {
+  "shard": "agsa-0000",
+  "museum": "Art Gallery of South Australia",
+  "gallery": "Art Gallery of South Australia",
+  "added": "2026-12-13"
  }
 ]
