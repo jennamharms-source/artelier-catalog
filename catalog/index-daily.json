@@ -1340,5 +1340,40 @@
   "death_year": 1878,
   "nationality": "Kingdom of Great Britain",
   "description": "(1794 - 1878) English engraver (1794–1878)"
+ },
+ {
+  "shard": "curia-0000",
+  "artist": "Francesco Curia",
+  "qid": "Q3080948",
+  "added": "2026-12-13",
+  "birth_year": 1538,
+  "death_year": 1610,
+  "description": "Italian painter (1538-1610)"
+ },
+ {
+  "shard": "richter-0000",
+  "artist": "Henry Constantine Richter",
+  "qid": "Q1567083",
+  "added": "2026-12-13",
+  "birth_year": 1821,
+  "death_year": 1902,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "description": "English zoological illustrator (1821-1902)"
+ },
+ {
+  "shard": "brendekilde-0000",
+  "artist": "H.A. Brendekilde",
+  "qid": "Q3362163",
+  "added": "2026-12-13",
+  "birth_year": 1857,
+  "death_year": 1942,
+  "nationality": "Kingdom of Denmark",
+  "description": "Danish painter (1857-1942)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/H._A._Brendekilde%2C_photo%2C_19th-century.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:H._A._Brendekilde%2C_photo%2C_19th-century.jpg",
+   "image_license": "public_domain",
+   "image_credit": "anonymous"
+  }
  }
 ]
