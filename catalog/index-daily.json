@@ -1375,5 +1375,46 @@
    "image_license": "public_domain",
    "image_credit": "anonymous"
   }
+ },
+ {
+  "shard": "houbraken-0000",
+  "artist": "Jacobus Houbraken",
+  "qid": "Q1375551",
+  "added": "2026-12-14",
+  "birth_year": 1698,
+  "death_year": 1780,
+  "nationality": "Dutch Republic",
+  "description": "Dutch engraver (1698-1780)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacobus_Houbraken.JPG?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Jacobus_Houbraken.JPG",
+   "image_license": "public_domain",
+   "image_credit": "Jacobus Houbraken / Hendrik Pothoven"
+  }
+ },
+ {
+  "shard": "heaphy-0000",
+  "artist": "Charles Heaphy",
+  "qid": "Q1064767",
+  "added": "2026-12-14",
+  "birth_year": 1820,
+  "death_year": 1881,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "description": "English-born New Zealand explorer, recipient of the Victoria Cross and artist (1820–1881)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HeaphyCharles.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:HeaphyCharles.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "sercelli-0000",
+  "artist": "Oreste Sercelli",
+  "qid": "Q43403272",
+  "added": "2026-12-14",
+  "birth_year": 1867,
+  "death_year": 1927,
+  "nationality": "Kingdom of Italy"
  }
 ]
