@@ -2764,5 +2764,17 @@
   "museum": "Art Gallery of South Australia",
   "gallery": "Art Gallery of South Australia",
   "added": "2026-12-13"
+ },
+ {
+  "shard": "tepapa-0000",
+  "museum": "Museum of New Zealand Te Papa Tongarewa",
+  "gallery": "Museum of New Zealand Te Papa Tongarewa",
+  "added": "2026-12-14"
+ },
+ {
+  "shard": "pinacotecasp-0000",
+  "museum": "Pinacoteca de São Paulo",
+  "gallery": "Pinacoteca de São Paulo - Pina Luz",
+  "added": "2026-12-14"
  }
 ]
