@@ -1416,5 +1416,47 @@
   "birth_year": 1867,
   "death_year": 1927,
   "nationality": "Kingdom of Italy"
+ },
+ {
+  "shard": "mengfu-0000",
+  "artist": "Zhao Mengfu",
+  "qid": "Q197461",
+  "added": "2026-12-15",
+  "birth_year": 1254,
+  "death_year": 1322,
+  "nationality": "Southern Song dynasty",
+  "description": "Chinese painter (1254-1322)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B6%99%E9%AD%8F%E5%85%AC%E5%B0%8F%E5%83%8F.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:%E8%B6%99%E9%AD%8F%E5%85%AC%E5%B0%8F%E5%83%8F.jpg",
+   "image_license": "public_domain",
+   "image_credit": "楊叔謙繪 (Yang Shuqian)"
+  }
+ },
+ {
+  "shard": "schmidt-0000",
+  "artist": "Karel Albert Schmidt",
+  "qid": "Q41005766",
+  "added": "2026-12-15",
+  "birth_year": 1880,
+  "death_year": 1920,
+  "nationality": "Kingdom of the Netherlands",
+  "description": "Dutch painter (1880-1920)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portretfoto_van_Karel_Albert_Schmidt%2C_c._1915.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portretfoto_van_Karel_Albert_Schmidt%2C_c._1915.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown photographer"
+  }
+ },
+ {
+  "shard": "smith-0000",
+  "artist": "John Raphael Smith",
+  "qid": "Q2470482",
+  "added": "2026-12-15",
+  "birth_year": 1752,
+  "death_year": 1812,
+  "nationality": "Kingdom of Great Britain",
+  "description": "English painter and mezzotint engraver; (1752-1812)"
  }
 ]

@@ -133,6 +133,8 @@ HOLDER_ALIASES = {
     'huntington library': 'The Huntington Library, Art Museum, and Botanical Gardens',
     'national gallery of art washington': 'National Gallery of Art', 'national gallery of art': 'National Gallery of Art',
     'metropolitan museum of art': 'The Metropolitan Museum of Art', 'met': 'The Metropolitan Museum of Art',
+    'rhode island school of design museum': 'RISD Museum',   # Wikidata label for the RISD Museum (Q2148004)
+    'freer gallery of art': 'National Museum of Asian Art',   # the Freer is part of the Smithsonian's National Museum of Asian Art
     'department of sculptures of the louvre': 'Louvre Museum', 'rosenwald collection': 'National Gallery of Art',
     'national library collection': 'National Library of Brazil',   # Q59247521 "Coleção Biblioteca Nacional" (Rio de Janeiro)
 }
