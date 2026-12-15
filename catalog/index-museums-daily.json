@@ -2776,5 +2776,17 @@
   "museum": "Pinacoteca de São Paulo",
   "gallery": "Pinacoteca de São Paulo - Pina Luz",
   "added": "2026-12-14"
+ },
+ {
+  "shard": "masp-0000",
+  "museum": "São Paulo Museum of Art",
+  "gallery": "Museu de Arte de São Paulo (MASP)",
+  "added": "2026-12-15"
+ },
+ {
+  "shard": "munal-0000",
+  "museum": "Museo Nacional de Arte",
+  "gallery": "Museo Nacional de Arte",
+  "added": "2026-12-15"
  }
 ]
