@@ -1458,5 +1458,42 @@
   "death_year": 1812,
   "nationality": "Kingdom of Great Britain",
   "description": "English painter and mezzotint engraver; (1752-1812)"
+ },
+ {
+  "shard": "cariot-0000",
+  "artist": "Gustave Cariot",
+  "qid": "Q43128307",
+  "added": "2026-12-17",
+  "birth_year": 1872,
+  "death_year": 1950,
+  "nationality": "France",
+  "description": "French artist"
+ },
+ {
+  "shard": "berruguete-0000",
+  "artist": "Pedro Berruguete",
+  "qid": "Q561783",
+  "added": "2026-12-17",
+  "birth_year": 1450,
+  "death_year": 1504,
+  "nationality": "Spain",
+  "art_movement": "Renaissance",
+  "description": "Spanish painter (1450-1504)"
+ },
+ {
+  "shard": "bruycker-0000",
+  "artist": "Jules De Bruycker",
+  "qid": "Q2972187",
+  "added": "2026-12-17",
+  "birth_year": 1870,
+  "death_year": 1945,
+  "nationality": "Belgium",
+  "description": "Belgian artist, graphic designer and painter (1870–1945)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules_de_Bruycker_-_Self-portrait.Jpeg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Jules_de_Bruycker_-_Self-portrait.Jpeg",
+   "image_license": "public_domain",
+   "image_credit": "Jules De Bruycker"
+  }
  }
 ]
