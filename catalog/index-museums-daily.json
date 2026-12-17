@@ -2788,5 +2788,17 @@
   "museum": "Museo Nacional de Arte",
   "gallery": "Museo Nacional de Arte",
   "added": "2026-12-15"
+ },
+ {
+  "shard": "dunedinpag-0000",
+  "museum": "Dunedin Public Art Gallery",
+  "gallery": "Dunedin Public Art Gallery",
+  "added": "2026-12-17"
+ },
+ {
+  "shard": "sancarlos-0000",
+  "museum": "Museo Nacional de San Carlos",
+  "gallery": "Museo Nacional de San Carlos",
+  "added": "2026-12-17"
  }
 ]
