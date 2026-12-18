@@ -136,7 +136,8 @@ HOLDER_ALIASES = {
     'rhode island school of design museum': 'RISD Museum',   # Wikidata label for the RISD Museum (Q2148004)
     'freer gallery of art': 'National Museum of Asian Art',   # the Freer is part of the Smithsonian's National Museum of Asian Art
     'department of sculptures of the louvre': 'Louvre Museum', 'rosenwald collection': 'National Gallery of Art',
-    'national library collection': 'National Library of Brazil',   # Q59247521 "Coleção Biblioteca Nacional" (Rio de Janeiro)
+    'national library collection': 'National Library of Brazil',
+    'museum of fine arts boston': 'Museum of Fine Arts, Boston', 'guimet museum': 'Musée national des arts asiatiques – Guimet',   # Wikidata labels without Artelier's comma / French name   # Q59247521 "Coleção Biblioteca Nacional" (Rio de Janeiro)
 }
 
 
@@ -168,7 +169,7 @@ def gallery_index(path):
 CITY_SAME = {'city of westminster': 'london', 'city of london': 'london', 'westminster': 'london', 'kensington': 'london',
              'manhattan': 'new york', 'new york city': 'new york', 'washington': 'washington d c', 'washington dc': 'washington d c',
              'district of columbia': 'washington d c', 'paris 1er arrondissement': 'paris', '1st arrondissement of paris': 'paris',
-             '7th arrondissement of paris': 'paris'}
+             '7th arrondissement of paris': 'paris', 'brooklyn': 'new york'}
 
 
 def city_key(c):
@@ -325,7 +326,8 @@ def artist_facts(qid):
     for b in sparql('SELECT ?l WHERE { wd:%s wdt:P135 ?k . ?k rdfs:label ?l FILTER(LANG(?l)="en") } LIMIT 1' % qid):
         f['art_movement'] = b['l']['value']
     for b in sparql('SELECT ?d WHERE { wd:%s schema:description ?d FILTER(LANG(?d)="en") } LIMIT 1' % qid):
-        f['description'] = b['d']['value']
+        if not re.search(r'\b[A-Z]{2,}\s*=\s*\d', b['d']['value']):   # skip database stubs ("Qing dynasty person CBDB=57321")
+            f['description'] = b['d']['value']
     for b in sparql('SELECT ?img WHERE { wd:%s wdt:P18 ?img }' % qid):
         f['portrait_files'].append(urllib.parse.unquote(b['img']['value'].split('/')[-1]).replace('_', ' '))
     # a P18 that is also the image of one of the artist's own works is a work, not a portrait (Wallis's

@@ -1495,5 +1495,41 @@
    "image_license": "public_domain",
    "image_credit": "Jules De Bruycker"
   }
+ },
+ {
+  "shard": "harunobu-0000",
+  "artist": "Suzuki Harunobu 鈴木春信",
+  "qid": "Q360978",
+  "added": "2026-12-18",
+  "birth_year": 1724,
+  "death_year": 1770,
+  "nationality": "Japan",
+  "art_movement": "nishiki-e",
+  "description": "Japanese printmaker"
+ },
+ {
+  "shard": "collaert-0000",
+  "artist": "Jan Collaert I",
+  "qid": "Q571313",
+  "added": "2026-12-18",
+  "birth_year": 1525,
+  "death_year": 1581,
+  "nationality": "Southern Netherlands",
+  "description": "Flemish printmaker, publisher, draftsman, glass painter and tapestry designer"
+ },
+ {
+  "shard": "gao-0000",
+  "artist": "Dong Gao",
+  "qid": "Q15725501",
+  "added": "2026-12-18",
+  "birth_year": 1740,
+  "death_year": 1818,
+  "nationality": "Qing dynasty",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%88%B6%E9%83%A8%E5%B0%9A%E6%9B%B8%E8%91%A3%E8%AA%A5.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%B6%E9%83%A8%E5%B0%9A%E6%9B%B8%E8%91%A3%E8%AA%A5.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
  }
 ]
