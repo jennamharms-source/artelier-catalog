@@ -2800,5 +2800,17 @@
   "museum": "Museo Nacional de San Carlos",
   "gallery": "Museo Nacional de San Carlos",
   "added": "2026-12-17"
+ },
+ {
+  "shard": "indianapolis-0000",
+  "museum": "Indianapolis Museum of Art",
+  "gallery": "Indianapolis Museum of Art",
+  "added": "2026-12-18"
+ },
+ {
+  "shard": "wadsworth-0000",
+  "museum": "Wadsworth Atheneum Museum of Art",
+  "gallery": "Wadsworth Atheneum Museum of Art",
+  "added": "2026-12-18"
  }
 ]
