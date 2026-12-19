@@ -1,0 +1,295 @@
+[
+ {
+  "title": "The Marriage of the Virgin",
+  "artist": "Miguel Cabrera",
+  "year": "1737",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27The_Marriage_of_the_Virgin%27_by_Miguel_Cabrera%2C_1737.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Marriage_of_the_Virgin%27_by_Miguel_Cabrera,_1737.jpg",
+  "source_key": "wikidata:Q118043079",
+  "same_as": [
+   "commons:'The Marriage of the Virgin' by Miguel Cabrera, 1737.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "genre": "Religious"
+ },
+ {
+  "title": "Portrait of Sor Juana Inés de la Cruz",
+  "artist": "Miguel Cabrera",
+  "year": "1750",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Sor_Juana_In%C3%A9s_de_la_Cruz_-_c.1750_-_Miguel_Cabrera_-_Museo_Nacional_de_Historia_-_Castillo_Chapultepec.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Sor_Juana_In%C3%A9s_de_la_Cruz_-_c.1750_-_Miguel_Cabrera_-_Museo_Nacional_de_Historia_-_Castillo_Chapultepec.jpg",
+  "source_key": "wikidata:Q137668886",
+  "same_as": [
+   "commons:Retrato de Sor Juana Inés de la Cruz - c.1750 - Miguel Cabrera - Museo Nacional de Historia - Castillo Chapultepec.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Chapultepec Castle",
+  "city": "Mexico City"
+ },
+ {
+  "title": "La Sagrada Familia y el Hermano Pedro Basto",
+  "artist": "Miguel Cabrera",
+  "year": "1752",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Sagrada_Familia_y_el_Hermano_Pedro_Basto_%28Miguel_Cabrera%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_Sagrada_Familia_y_el_Hermano_Pedro_Basto_(Miguel_Cabrera).jpg",
+  "source_key": "wikidata:Q134939411",
+  "same_as": [
+   "commons:La Sagrada Familia y el Hermano Pedro Basto (Miguel Cabrera).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Instituto Nacional de Antropología e Historia",
+  "city": "Mexico City"
+ },
+ {
+  "title": "Envía San Ignacio a la India Oriental a San Francisco Javier",
+  "artist": "Miguel Cabrera",
+  "year": "1756",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Env%C3%ADa_San_Ignacio_a_la_india_oriental_a_San_Francisco_Javier_%28Miguel_Cabrera%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Env%C3%ADa_San_Ignacio_a_la_india_oriental_a_San_Francisco_Javier_(Miguel_Cabrera).jpg",
+  "source_key": "wikidata:Q134953967",
+  "same_as": [
+   "commons:Envía San Ignacio a la india oriental a San Francisco Javier (Miguel Cabrera).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Instituto Nacional de Antropología e Historia",
+  "city": "Mexico City"
+ },
+ {
+  "title": "10. De chino cambujo e india, loba",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_chino_cambujo_e_india%2C_loba.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:De_chino_cambujo_e_india,_loba.jpg",
+  "source_key": "wikidata:Q117378285",
+  "same_as": [
+   "commons:De chino cambujo e india, loba.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "gallery": "Museo de América",
+  "city": "Madrid"
+ },
+ {
+  "title": "2. De español y mestiza, castiza",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_espa%C3%B1ol_y_mestiza%2C_castiza.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:De_espa%C3%B1ol_y_mestiza,_castiza.jpg",
+  "source_key": "wikidata:Q110055515",
+  "same_as": [
+   "commons:De español y mestiza, castiza.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "gallery": "Museo de América",
+  "city": "Madrid"
+ },
+ {
+  "title": "5. from Spaniard and Mulatto, Morisca",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cabrera_Pintura_de_Castas.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cabrera_Pintura_de_Castas.jpg",
+  "source_key": "wikidata:Q135856914",
+  "same_as": [
+   "commons:Cabrera Pintura de Castas.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "gallery": "Mexican History Museum, Monterrey"
+ },
+ {
+  "title": "Casta Painting, 1. From male Spaniard and female Amerindian, Mestiza",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Castas_01mestiza_max.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Castas_01mestiza_max.jpg",
+  "source_key": "wikidata:Q111605580",
+  "same_as": [
+   "commons:Castas 01mestiza max.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "gallery": "Mexican History Museum, Monterrey"
+ },
+ {
+  "title": "Casta Painting, 4. From male Spaniard and Black female, Mulata",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_espa%C3%B1ol_y_negra%2C_mulata.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:De_espa%C3%B1ol_y_negra,_mulata.jpg",
+  "source_key": "wikidata:Q117273520",
+  "same_as": [
+   "commons:De español y negra, mulata.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "gallery": "Mexican History Museum, Monterrey"
+ },
+ {
+  "title": "Casta Painting, 9. From male Black and female Amerindian, china cambuja (Zamba)",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_negro_e_india%2C_china_cambuja.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:De_negro_e_india,_china_cambuja.jpg",
+  "source_key": "wikidata:Q117087009",
+  "same_as": [
+   "commons:De negro e india, china cambuja.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "gallery": "Museo de América",
+  "city": "Madrid"
+ },
+ {
+  "title": "De Español y Torna atrás; tente en el ayre",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colonial_Family%2C_New_Spain_%28Mexico%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Colonial_Family,_New_Spain_(Mexico).jpg",
+  "source_key": "wikidata:Q110143974",
+  "same_as": [
+   "commons:Colonial Family, New Spain (Mexico).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museo de América",
+  "city": "Madrid"
+ },
+ {
+  "title": "Saint Gertrude",
+  "artist": "Miguel Cabrera",
+  "year": "1763",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel_Cabrera_-_Saint_Gertrude_%28Santa_Gertrudis%29_-_2006.37_-_Dallas_Museum_of_Art.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Miguel_Cabrera_-_Saint_Gertrude_(Santa_Gertrudis)_-_2006.37_-_Dallas_Museum_of_Art.jpg",
+  "source_key": "wikidata:Q18663587",
+  "same_as": [
+   "commons:Miguel Cabrera - Saint Gertrude (Santa Gertrudis) - 2006.37 - Dallas Museum of Art.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Dallas Museum of Art",
+  "city": "Dallas"
+ },
+ {
+  "title": "Santa Rita de Casia",
+  "artist": "Miguel Cabrera",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Rita_de_Casia%2C_Miguel_Cabrera.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Rita_de_Casia,_Miguel_Cabrera.jpg",
+  "source_key": "wikidata:Q111338388",
+  "same_as": [
+   "commons:Santa Rita de Casia, Miguel Cabrera.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Museo Nacional de Arte",
+  "city": "Mexico City"
+ },
+ {
+  "title": "The Holy Trinity",
+  "artist": "Miguel Cabrera",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Holy_Trinity_by_Miguel_Cabrera.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Holy_Trinity_by_Miguel_Cabrera.jpg",
+  "source_key": "wikidata:Q26262426",
+  "same_as": [
+   "commons:The Holy Trinity by Miguel Cabrera.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1768,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Tucson Museum of Art",
+  "city": "Tucson"
+ }
+]

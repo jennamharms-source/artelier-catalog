@@ -1,0 +1,55 @@
+[
+ {
+  "title": "Flores y frutas",
+  "artist": "Aurora Mira",
+  "year": "1928",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flores-y-Frutas_Aurora-Mira_Pintura.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Flores-y-Frutas_Aurora-Mira_Pintura.jpg",
+  "source_key": "commons:Flores-y-Frutas Aurora-Mira Pintura.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1939
+ },
+ {
+  "title": "Agripina Metella encadenada",
+  "artist": "Aurora Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agripina_Metella_encadenada.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agripina_Metella_encadenada.jpg",
+  "source_key": "commons:Agripina Metella encadenada.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1939
+ },
+ {
+  "title": "Autorretrato",
+  "artist": "Aurora Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato_de_Aurora_Mira.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Autorretrato_de_Aurora_Mira.jpg",
+  "source_key": "commons:Autorretrato de Aurora Mira.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1939
+ },
+ {
+  "title": "Rosas y campánulas",
+  "artist": "Aurora Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aurora_Mira_Mena_Rosas_y_camp%C3%A1nulas.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_Mira_Mena_Rosas_y_camp%C3%A1nulas.jpg",
+  "source_key": "commons:Aurora Mira Mena Rosas y campánulas.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1939
+ }
+]

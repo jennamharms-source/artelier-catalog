@@ -1,0 +1,65 @@
+[
+ {
+  "title": "Popocatépetl and Iztaccihuatl",
+  "artist": "José María Velasco Gómez Obregón",
+  "year": "1850",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Popocat%C3%A9petl_e_Iztaccihuatl.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Popocat%C3%A9petl_e_Iztaccihuatl.jpg",
+  "source_key": "wikidata:Q110157317",
+  "same_as": [
+   "commons:Popocatépetl e Iztaccihuatl.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1912,
+  "title_language": "en",
+  "genre": "Landscape"
+ },
+ {
+  "title": "Ahuehuete",
+  "artist": "José María Velasco Gómez Obregón",
+  "year": "1870",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_Velasco_-_Ahuehuete.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_Ahuehuete.jpg",
+  "source_key": "wikidata:Q52158848",
+  "same_as": [
+   "commons:José María Velasco - Ahuehuete.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1912,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Colección Patricia Phelps de Cisneros"
+ },
+ {
+  "title": "Gran Cometa de 1882",
+  "artist": "José María Velasco Gómez Obregón",
+  "year": "1910",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Cometa_-_1882_-_Jos%C3%A9_Mar%C3%ADa_Velasco.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:El_Cometa_-_1882_-_Jos%C3%A9_Mar%C3%ADa_Velasco.jpg",
+  "source_key": "wikidata:Q136780144",
+  "same_as": [
+   "commons:El Cometa - 1882 - José María Velasco.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1912,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Instituto Nacional de Bellas Artes y Literatura",
+  "city": "Mexico City"
+ }
+]

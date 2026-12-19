@@ -1,0 +1,55 @@
+[
+ {
+  "title": "Cambios de fortuna",
+  "artist": "Albina Elguín",
+  "year": "1888",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elgu%C3%ADn%2C_Albina_-_Cambios_de_fortuna%2C_MNBA.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elgu%C3%ADn%2C_Albina_-_Cambios_de_fortuna%2C_MNBA.jpg",
+  "source_key": "commons:Elguín, Albina - Cambios de fortuna, MNBA.jpg",
+  "is_age_restricted": false,
+  "license": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1897
+ },
+ {
+  "title": "Cerros de Valparaíso",
+  "artist": "Albina Elguín",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CERROS_DE_VALPARA%C3%8DSO.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CERROS_DE_VALPARA%C3%8DSO.jpg",
+  "source_key": "commons:CERROS DE VALPARAÍSO.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1897
+ },
+ {
+  "title": "Retrato",
+  "artist": "Albina Elguín",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elgu%C3%ADn%2C_Albina_-_Retrato%2C_sin_informaci%C3%B3n.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Elgu%C3%ADn%2C_Albina_-_Retrato%2C_sin_informaci%C3%B3n.jpg",
+  "source_key": "commons:Elguín, Albina - Retrato, sin información.jpg",
+  "is_age_restricted": false,
+  "license": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1897
+ },
+ {
+  "title": "Sendero de flores",
+  "artist": "Albina Elguín",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/SENDERO_DE_FLORES.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:SENDERO_DE_FLORES.jpg",
+  "source_key": "commons:SENDERO DE FLORES.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1897
+ }
+]

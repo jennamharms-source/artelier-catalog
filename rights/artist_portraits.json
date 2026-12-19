@@ -18,6 +18,12 @@
   "image_credit": "Francesco Bini",
   "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "Q101238180": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmen_Saco_en_el_taller_de_escultura_de_la_Escuela_de_Bellas_Artes_%28cropped%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Carmen_Saco_en_el_taller_de_escultura_de_la_Escuela_de_Bellas_Artes_%28cropped%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q101407": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portr%C3%A4t_Friedrich_Eduard_Eichens%2C_gezeichnet_von_August_Ferdinand_Hopfgarten%2C_Rom_um_1830.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_Friedrich_Eduard_Eichens%2C_gezeichnet_von_August_Ferdinand_Hopfgarten%2C_Rom_um_1830.jpg",
@@ -2055,11 +2061,23 @@
   "image_license": "public_domain",
   "image_credit": "Franz Neumayer"
  },
+ "Q138762474": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adriana_Billini.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Adriana_Billini.png",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q1388937": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1948%E5%B9%B4%E7%9A%84%E9%BB%84%E6%B0%B8%E7%8E%89.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:1948%E5%B9%B4%E7%9A%84%E9%BB%84%E6%B0%B8%E7%8E%89.jpg",
   "image_license": "public_domain",
   "image_credit": "Unknown authorUnknown author"
+ },
+ "Q1388990": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Figari.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Figari.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Dámaso Imitela"
  },
  "Q1389068": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Pennell.jpg?width=500",
@@ -3128,6 +3146,12 @@
   "image_license": "cc_by",
   "image_credit": "Joaquín Sorolla",
   "image_license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "Q16585671": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia_Wernicke_Medalle_de_bronze_1904_Caras_y_caretas.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Julia_Wernicke_Medalle_de_bronze_1904_Caras_y_caretas.png",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q16611568": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manaku_of_guler.jpg?width=500",
@@ -6380,6 +6404,12 @@
   "image_license": "public_domain",
   "image_credit": "onbekend, published in 1938 without name of the maker."
  },
+ "Q24197185": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agustina_Guti%C3%A9rrez_Salazar_%281851-1886%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Agustina_Guti%C3%A9rrez_Salazar_%281851-1886%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Agustina Gutiérrez Salazar"
+ },
  "Q2420244": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait_d%27Ignace_Brice.png?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Autoportrait_d%27Ignace_Brice.png",
@@ -9334,6 +9364,12 @@
   "image_license": "public_domain",
   "image_credit": "Gerard David"
  },
+ "Q3338913": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebeca_Matte_de_I%C3%B1iguez_%28cropped%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Rebeca_Matte_de_I%C3%B1iguez_%28cropped%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Diario La Nación (Chile)"
+ },
  "Q3339969": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas-Henri_Tardieu_%28cropped%29.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Nicolas-Henri_Tardieu_%28cropped%29.jpg",
@@ -10623,6 +10659,12 @@
   "image_license": "public_domain",
   "image_credit": "Alfonso Ciarán"
  },
+ "Q3817171": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juana_Borrero.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Juana_Borrero.jpg",
+  "image_license": "public_domain",
+  "image_credit": "inconnu. Photo antérieure à 1897"
+ },
  "Q381728": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Stubbs_-_self_portrait.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:George_Stubbs_-_self_portrait.jpg",
@@ -11054,6 +11096,12 @@
   "image_license": "public_domain",
   "image_credit": "Pieter Brueghel the Elder"
  },
+ "Q432826": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato_con_calavera_%28c._1918%29.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Autorretrato_con_calavera_%28c._1918%29.png",
+  "image_license": "public_domain",
+  "image_credit": "Saturnino Herrán"
+ },
  "Q433434": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autoportrait_-_Anne-Louis_Girodet_-_MM_1938F431.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Autoportrait_-_Anne-Louis_Girodet_-_MM_1938F431.jpg",
@@ -11425,6 +11473,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Piero-Fornasetti.jpg",
   "image_license": "public_domain",
   "image_credit": "Barnaba Fornasetti"
+ },
+ "Q452079": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lola_Mora_1905.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Lola_Mora_1905.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q452254": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel_Duchamp%2C_Jacques_Villon%2C_Raymond_Duchamp-Villon_in_the_garden_of_Villon%27s_studio%2C_Puteaux%2C_France%2C_c.1913.jpg?width=500",
@@ -12145,6 +12199,12 @@
   "image_license": "public_domain",
   "image_credit": "不詳 unknown"
  },
+ "Q4852622": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltasar_de_echave.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Baltasar_de_echave.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Baltasar de Echave"
+ },
  "Q485334": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tominz_G_B_Bison.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Tominz_G_B_Bison.jpg",
@@ -12493,6 +12553,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Carriera%2C_Rosalba_-_Sebastiano_Ricci_-_Staatliche_Kunsthalle%2C_Karlsruhe.jpg",
   "image_license": "public_domain",
   "image_credit": "Rosalba Carriera"
+ },
+ "Q50747747": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugenia_belin_sarmiento_1939.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Eugenia_belin_sarmiento_1939.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q5076133": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Cary_Rumsey%2C_1879-1922_LCCN2005688969_%28cropped%29.jpg?width=500",
@@ -13315,6 +13381,12 @@
   "image_license": "public_domain",
   "image_credit": "Wormser"
  },
+ "Q55172645": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilustra%C3%A7%C3%A3o_Portuguesa_2_Junho_1913_-_Viscomtessa_de_Sistelo.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Ilustra%C3%A7%C3%A3o_Portuguesa_2_Junho_1913_-_Viscomtessa_de_Sistelo.png",
+  "image_license": "cc0",
+  "image_credit": "Wikimedia Commons"
+ },
  "Q5517292": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gainsborough_Dupont_by_Gainsborough.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Gainsborough_Dupont_by_Gainsborough.jpg",
@@ -13775,6 +13847,12 @@
   "image_license": "public_domain",
   "image_credit": "N.E. Sinding"
  },
+ "Q5660541": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agust%C3%ADn_Arrieta.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Arrieta.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Gusvel"
+ },
  "Q5664": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fra_Angelico_portrait.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_portrait.jpg",
@@ -14144,6 +14222,12 @@
   "image_license": "public_domain",
   "image_credit": "Unknown authorUnknown author"
  },
+ "Q58437603": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_Luisa_Isella%2C_Zig_Zag_03_junio%2C_1906.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_Luisa_Isella%2C_Zig_Zag_03_junio%2C_1906.png",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q5848805": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estanislao_Su%C3%A1rez_Incl%C3%A1n%2C_en_La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Estanislao_Su%C3%A1rez_Incl%C3%A1n%2C_en_La_Ilustraci%C3%B3n_Espa%C3%B1ola_y_Americana.jpg",
@@ -14504,6 +14588,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Godtfred_Rump_by_Kittendorff%2C_Aagaard_%26_B._Olsen.jpg",
   "image_license": "public_domain",
   "image_credit": "Kittendorff, Aagaard & B. Olsen"
+ },
+ "Q6087116": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesa_sarmiento.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Procesa_sarmiento.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q60911": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Byodoin_Amitaabha_Buddha.JPG?width=500",
@@ -14890,6 +14980,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bracquemond_by_Nadar.jpg",
   "image_license": "public_domain",
   "image_credit": "Nadar"
+ },
+ "Q63485945": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ana_Weiss_de_Rossi.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Ana_Weiss_de_Rossi.png",
+  "image_license": "public_domain",
+  "image_credit": "Revista Plus Ultra. Agosto de 1918."
  },
  "Q636113": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelius_Johnson.jpg?width=500",
@@ -16906,6 +17002,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Portrait_of_Lucas_Vorsterman_the_Elder.jpg",
   "image_license": "public_domain",
   "image_credit": "Anthony van Dyck"
+ },
+ "Q9003179": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herminia_Arrate_1942.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Herminia_Arrate_1942.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Museo de Arte Contemporáneo de Chile"
  },
  "Q9014309": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mart%C3%AD_y_Mons%C3%B3.jpg?width=500",

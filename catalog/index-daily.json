@@ -1531,5 +1531,479 @@
    "image_license": "public_domain",
    "image_credit": "Unknown author"
   }
+ },
+ {
+  "shard": "lolamora-0000",
+  "artist": "Lola Mora",
+  "qid": "Q452079",
+  "added": "2026-12-19",
+  "birth_year": 1867,
+  "death_year": 1936,
+  "nationality": "Argentina",
+  "art_movement": "Classicism",
+  "description": "Argentine sculptor (1866–1936)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lola_Mora_1905.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Lola_Mora_1905.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "bello-0000",
+  "artist": "Rebeca Matte Bello",
+  "qid": "Q3338913",
+  "added": "2026-12-19",
+  "birth_year": 1875,
+  "death_year": 1929,
+  "nationality": "Chile",
+  "description": "Chilean sculptor (1875-1929)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebeca_Matte_de_I%C3%B1iguez_%28cropped%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Rebeca_Matte_de_I%C3%B1iguez_%28cropped%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Diario La Nación (Chile)"
+  }
+ },
+ {
+  "shard": "sarmiento-0000",
+  "artist": "Procesa del Carmen Sarmiento",
+  "qid": "Q6087116",
+  "added": "2026-12-19",
+  "birth_year": 1818,
+  "death_year": 1899,
+  "nationality": "Argentina",
+  "description": "Argentine painter (1818-1899)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesa_sarmiento.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Procesa_sarmiento.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "arraga-0000",
+  "artist": "María del Carmen Árraga",
+  "qid": "Q42381294",
+  "added": "2026-12-19",
+  "birth_year": 1840,
+  "death_year": 1900,
+  "nationality": "Uruguay",
+  "description": "Uruguayan painter"
+ },
+ {
+  "shard": "wernicke-0000",
+  "artist": "Julia Wernicke",
+  "qid": "Q16585671",
+  "added": "2026-12-19",
+  "birth_year": 1860,
+  "death_year": 1932,
+  "nationality": "Argentina",
+  "description": "Argentinian painter (1860-1932)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia_Wernicke_Medalle_de_bronze_1904_Caras_y_caretas.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Julia_Wernicke_Medalle_de_bronze_1904_Caras_y_caretas.png",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "eugeniabelinsarmiento-0000",
+  "artist": "Eugenia Belín Sarmiento",
+  "qid": "Q50747747",
+  "added": "2026-12-19",
+  "birth_year": 1860,
+  "death_year": 1952,
+  "nationality": "Argentina",
+  "description": "Argentine painter",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugenia_belin_sarmiento_1939.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Eugenia_belin_sarmiento_1939.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "celiacastro-0000",
+  "artist": "Celia Castro",
+  "qid": "Q5760179",
+  "added": "2026-12-19",
+  "birth_year": 1860,
+  "death_year": 1930,
+  "nationality": "Chile",
+  "description": "Chilean painter (1860-1930)"
+ },
+ {
+  "shard": "gautreau-0000",
+  "artist": "Adriana Billini Gautreau",
+  "qid": "Q138762474",
+  "added": "2026-12-19",
+  "birth_year": 1865,
+  "death_year": 1946,
+  "nationality": "Cuba",
+  "description": "Cuban artist",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adriana_Billini.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Adriana_Billini.png",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "isella-0000",
+  "artist": "María Luisa Isella",
+  "qid": "Q58437603",
+  "added": "2026-12-19",
+  "birth_year": 1886,
+  "death_year": 1942,
+  "nationality": "Kingdom of Italy",
+  "description": "Italian-Argentine painter and sculptor (1886-1942)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_Luisa_Isella%2C_Zig_Zag_03_junio%2C_1906.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_Luisa_Isella%2C_Zig_Zag_03_junio%2C_1906.png",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "iriacorrea-0000",
+  "artist": "Iria Corrêa",
+  "qid": "Q130486316",
+  "added": "2026-12-19",
+  "birth_year": 1839,
+  "death_year": 1887,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1839-1887)"
+ },
+ {
+  "shard": "rivadeneira-0000",
+  "artist": "Emilia Rivadeneira",
+  "qid": "Q55188220",
+  "added": "2026-12-19",
+  "birth_year": 1839,
+  "death_year": 1916,
+  "nationality": "Ecuador",
+  "description": "Ecuadorian engraver"
+ },
+ {
+  "shard": "salazar-0000",
+  "artist": "Agustina Gutiérrez Salazar",
+  "qid": "Q24197185",
+  "added": "2026-12-19",
+  "birth_year": 1851,
+  "death_year": 1886,
+  "nationality": "Chile",
+  "description": "Chilean artist (1851–1886)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agustina_Guti%C3%A9rrez_Salazar_%281851-1886%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Agustina_Guti%C3%A9rrez_Salazar_%281851-1886%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Agustina Gutiérrez Salazar"
+  }
+ },
+ {
+  "shard": "calvo-0000",
+  "artist": "María Obligado de Soto y Calvo",
+  "qid": "Q6004371",
+  "added": "2026-12-19",
+  "birth_year": 1857,
+  "death_year": 1938,
+  "nationality": "Argentina",
+  "description": "Argentinian painter (1857-1938)"
+ },
+ {
+  "shard": "mira-0000",
+  "artist": "Magdalena Mira",
+  "qid": "Q10868255",
+  "added": "2026-12-19",
+  "birth_year": 1859,
+  "death_year": 1930,
+  "nationality": "Chile",
+  "description": "Chilean painter and sculptor (1859-1930)"
+ },
+ {
+  "shard": "auroramira-0000",
+  "artist": "Aurora Mira",
+  "qid": "Q5712128",
+  "added": "2026-12-19",
+  "birth_year": 1863,
+  "death_year": 1939,
+  "nationality": "Chile",
+  "description": "Chilean painter (1863-1939)"
+ },
+ {
+  "shard": "elguin-0000",
+  "artist": "Albina Elguín",
+  "qid": "Q42908682",
+  "added": "2026-12-19",
+  "birth_year": 1871,
+  "death_year": 1897,
+  "nationality": "Chile"
+ },
+ {
+  "shard": "borrero-0000",
+  "artist": "Juana Borrero",
+  "qid": "Q3817171",
+  "added": "2026-12-19",
+  "birth_year": 1877,
+  "death_year": 1896,
+  "nationality": "Cuba",
+  "description": "Cuban artist and poet (1877-1896)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juana_Borrero.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Juana_Borrero.jpg",
+   "image_license": "public_domain",
+   "image_credit": "inconnu. Photo antérieure à 1897"
+  }
+ },
+ {
+  "shard": "saco-0000",
+  "artist": "Carmen Saco",
+  "qid": "Q101238180",
+  "added": "2026-12-19",
+  "birth_year": 1882,
+  "death_year": 1948,
+  "nationality": "Peru",
+  "description": "Peruvian sculptor",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carmen_Saco_en_el_taller_de_escultura_de_la_Escuela_de_Bellas_Artes_%28cropped%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Carmen_Saco_en_el_taller_de_escultura_de_la_Escuela_de_Bellas_Artes_%28cropped%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "arrate-0000",
+  "artist": "Herminia Arrate",
+  "qid": "Q9003179",
+  "added": "2026-12-19",
+  "birth_year": 1895,
+  "death_year": 1941,
+  "nationality": "Chile",
+  "description": "First Lady of Chile (1895-1941)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Herminia_Arrate_1942.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Herminia_Arrate_1942.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Museo de Arte Contemporáneo de Chile"
+  }
+ },
+ {
+  "shard": "moisan-0000",
+  "artist": "Elmina Moisan",
+  "qid": "Q1333019",
+  "added": "2026-12-19",
+  "birth_year": 1897,
+  "death_year": 1938,
+  "nationality": "Chile",
+  "description": "Chilean painter (1897-1938)"
+ },
+ {
+  "shard": "rossi-0000",
+  "artist": "Ana Weiss de Rossi",
+  "qid": "Q63485945",
+  "added": "2026-12-19",
+  "birth_year": 1892,
+  "death_year": 1953,
+  "nationality": "Argentina",
+  "description": "Argentine painter (1892–1953)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ana_Weiss_de_Rossi.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ana_Weiss_de_Rossi.png",
+   "image_license": "public_domain",
+   "image_credit": "Revista Plus Ultra. Agosto de 1918."
+  }
+ },
+ {
+  "shard": "cistello-0000",
+  "artist": "Júlia de Cistello",
+  "qid": "Q55172645",
+  "added": "2026-12-19",
+  "birth_year": 1853,
+  "death_year": 1932,
+  "nationality": "France",
+  "description": "French-Brazilian painter (1853–1932)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilustra%C3%A7%C3%A3o_Portuguesa_2_Junho_1913_-_Viscomtessa_de_Sistelo.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ilustra%C3%A7%C3%A3o_Portuguesa_2_Junho_1913_-_Viscomtessa_de_Sistelo.png",
+   "image_license": "cc0",
+   "image_credit": "Wikimedia Commons"
+  }
+ },
+ {
+  "shard": "manilla-0000",
+  "artist": "Manuel Manilla",
+  "qid": "Q1556749",
+  "added": "2026-12-19",
+  "birth_year": 1830,
+  "death_year": 1895,
+  "nationality": "Mexico",
+  "description": "Mexican caricaturist (1830–1895)"
+ },
+ {
+  "shard": "souza-0000",
+  "artist": "Aurélia de Souza",
+  "qid": "Q3324919",
+  "added": "2026-12-19",
+  "birth_year": 1866,
+  "death_year": 1922,
+  "nationality": "Chile",
+  "description": "Portuguese painter (1866–1922)"
+ },
+ {
+  "shard": "clucellas-0000",
+  "artist": "Josefa Díaz y Clucellas",
+  "qid": "Q6132507",
+  "added": "2026-12-19",
+  "birth_year": 1852,
+  "death_year": 1917,
+  "nationality": "Argentina",
+  "description": "Argentine painter (1852-1917)"
+ },
+ {
+  "shard": "worms-0000",
+  "artist": "Bertha Worms",
+  "qid": "Q16498026",
+  "added": "2026-12-19",
+  "birth_year": 1868,
+  "death_year": 1937,
+  "nationality": "France",
+  "description": "Brazilian painter (1868–1937)"
+ },
+ {
+  "shard": "obregon-0000",
+  "artist": "José María Velasco Gómez Obregón",
+  "qid": "Q610971",
+  "added": "2026-12-19",
+  "birth_year": 1840,
+  "death_year": 1912,
+  "nationality": "Mexico",
+  "description": "Mexican artist (1840-1912)"
+ },
+ {
+  "shard": "guinchard-0000",
+  "artist": "Saturnino Herrán Guinchard",
+  "qid": "Q432826",
+  "added": "2026-12-19",
+  "birth_year": 1887,
+  "death_year": 1918,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1887–1918)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato_con_calavera_%28c._1918%29.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Autorretrato_con_calavera_%28c._1918%29.png",
+   "image_license": "public_domain",
+   "image_credit": "Saturnino Herrán"
+  }
+ },
+ {
+  "shard": "cabrera-0000",
+  "artist": "Miguel Cabrera",
+  "qid": "Q527206",
+  "added": "2026-12-19",
+  "birth_year": 1695,
+  "death_year": 1768,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1695-1768)"
+ },
+ {
+  "shard": "villalpando-0000",
+  "artist": "Cristóbal de Villalpando",
+  "qid": "Q674866",
+  "added": "2026-12-19",
+  "birth_year": 1649,
+  "death_year": 1714,
+  "nationality": "New Spain",
+  "description": "New Spain baroque painter (1649-1714)"
+ },
+ {
+  "shard": "orozco-0000",
+  "artist": "José Clemente Orozco",
+  "qid": "Q332041",
+  "added": "2026-12-19",
+  "birth_year": 1883,
+  "death_year": 1949,
+  "nationality": "Mexico",
+  "description": "Mexican artist (1883–1949)"
+ },
+ {
+  "shard": "ruiz-0000",
+  "artist": "Juan Patricio Morlete Ruiz",
+  "qid": "Q16227736",
+  "added": "2026-12-19",
+  "birth_year": 1713,
+  "death_year": 1772,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1713–1772)"
+ },
+ {
+  "shard": "echave-0000",
+  "artist": "Baltasar de Echave",
+  "qid": "Q4852622",
+  "added": "2026-12-19",
+  "birth_year": 1558,
+  "death_year": 1623,
+  "nationality": "New Spain",
+  "description": "Spanish painter (1558-1623)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltasar_de_echave.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Baltasar_de_echave.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Baltasar de Echave"
+  }
+ },
+ {
+  "shard": "juarez-0000",
+  "artist": "Juan Rodríguez Juárez",
+  "qid": "Q5363977",
+  "added": "2026-12-19",
+  "birth_year": 1675,
+  "death_year": 1728,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1675-1728)"
+ },
+ {
+  "shard": "enriquez-0000",
+  "artist": "Nicolás Enríquez",
+  "qid": "Q18203214",
+  "added": "2026-12-19",
+  "birth_year": 1704,
+  "death_year": 1790,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1704–1790)"
+ },
+ {
+  "shard": "arrieta-0000",
+  "artist": "Agustín Arrieta",
+  "qid": "Q5660541",
+  "added": "2026-12-19",
+  "birth_year": 1803,
+  "death_year": 1874,
+  "nationality": "New Spain",
+  "art_movement": "realism",
+  "description": "Mexican painter (1803-1875",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agust%C3%ADn_Arrieta.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Arrieta.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Gusvel"
+  }
+ },
+ {
+  "shard": "figari-0000",
+  "artist": "Pedro Figari",
+  "qid": "Q1388990",
+  "added": "2026-12-19",
+  "birth_year": 1861,
+  "death_year": 1938,
+  "nationality": "Uruguay",
+  "art_movement": "American Impressionism",
+  "description": "Uruguayan painter and politician (1861-1938)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Figari.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Figari.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Dámaso Imitela"
+  }
  }
 ]

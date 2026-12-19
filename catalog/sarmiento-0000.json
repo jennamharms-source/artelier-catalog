@@ -1,0 +1,41 @@
+[
+ {
+  "title": "Collage con elementos naturales",
+  "artist": "Procesa del Carmen Sarmiento",
+  "medium": "Collage",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collage_con_elementos_naturales.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Collage_con_elementos_naturales.jpg",
+  "source_key": "commons:Collage con elementos naturales.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1899
+ },
+ {
+  "title": "Retrato de María Luisa Klappenbach",
+  "artist": "Procesa del Carmen Sarmiento",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oleo_de_Procesa_Sarmiento2.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Oleo_de_Procesa_Sarmiento2.jpg",
+  "source_key": "commons:Oleo de Procesa Sarmiento2.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1899
+ },
+ {
+  "title": "San Francisco de Asís rezando",
+  "artist": "Procesa del Carmen Sarmiento",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oleo_de_Procesa_Sarmiento_1.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Oleo_de_Procesa_Sarmiento_1.jpg",
+  "source_key": "commons:Oleo de Procesa Sarmiento 1.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1899
+ }
+]

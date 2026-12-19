@@ -1,0 +1,30 @@
+[
+ {
+  "title": "Juan Montalvo",
+  "artist": "Emilia Rivadeneira",
+  "year": "1889",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Montalvo_-_1889.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Juan_Montalvo_-_1889.jpg",
+  "source_key": "commons:Juan Montalvo - 1889.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Ecuador",
+  "artist_death_year": 1916
+ },
+ {
+  "title": "Papa León XIII",
+  "artist": "Emilia Rivadeneira",
+  "year": "1897",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Papa_Le%C3%B3n_XIII.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Papa_Le%C3%B3n_XIII.png",
+  "source_key": "commons:Papa León XIII.png",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Ecuador",
+  "artist_death_year": 1916
+ }
+]

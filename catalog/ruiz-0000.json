@@ -1,0 +1,24 @@
+[
+ {
+  "title": "Portrait of Viceroy Agustín de Ahumada (1715-1760)",
+  "artist": "Juan Patricio Morlete Ruiz",
+  "year": "1756",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AgustinAhumada.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AgustinAhumada.jpg",
+  "source_key": "wikidata:Q122199477",
+  "same_as": [
+   "commons:AgustinAhumada.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1772,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museo Nacional de Historia",
+  "city": "Mexico City"
+ }
+]

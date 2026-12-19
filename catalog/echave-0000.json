@@ -1,0 +1,64 @@
+[
+ {
+  "title": "Vírgen Leyendo",
+  "artist": "Baltasar de Echave",
+  "year": "1621",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%ADrgenLeyendo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:V%C3%ADrgenLeyendo.jpg",
+  "source_key": "wikidata:Q107583798",
+  "same_as": [
+   "commons:VírgenLeyendo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1623,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Colección Andrés Blaisten",
+  "city": "Mexico City"
+ },
+ {
+  "title": "Don Diego Caballero",
+  "artist": "Baltasar de Echave",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltasar_de_Echave_Orio_-_Don_Diego_Caballero_-_P33w10_-_Isabella_Stewart_Gardner_Museum.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Baltasar_de_Echave_Orio_-_Don_Diego_Caballero_-_P33w10_-_Isabella_Stewart_Gardner_Museum.jpg",
+  "source_key": "wikidata:Q103837377",
+  "same_as": [
+   "commons:Baltasar de Echave Orio - Don Diego Caballero - P33w10 - Isabella Stewart Gardner Museum.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1623,
+  "title_language": "en",
+  "gallery": "Isabella Stewart Gardner Museum",
+  "city": "Boston"
+ },
+ {
+  "title": "Doña Inés de Velasco",
+  "artist": "Baltasar de Echave",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baltasar_de_Echave_Orio_-_Do%C3%B1a_In%C3%A9s_de_Velasco_-_P33e13_-_Isabella_Stewart_Gardner_Museum.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Baltasar_de_Echave_Orio_-_Do%C3%B1a_In%C3%A9s_de_Velasco_-_P33e13_-_Isabella_Stewart_Gardner_Museum.jpg",
+  "source_key": "wikidata:Q103833351",
+  "same_as": [
+   "commons:Baltasar de Echave Orio - Doña Inés de Velasco - P33e13 - Isabella Stewart Gardner Museum.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1623,
+  "title_language": "en",
+  "gallery": "Isabella Stewart Gardner Museum",
+  "city": "Boston"
+ }
+]

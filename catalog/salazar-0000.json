@@ -1,0 +1,42 @@
+[
+ {
+  "title": "Escena doméstica",
+  "artist": "Agustina Gutiérrez Salazar",
+  "year": "1884",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escena_dom%C3%A9stica_%28Agustina_Guit%C3%A9rrez%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Escena_dom%C3%A9stica_%28Agustina_Guit%C3%A9rrez%29.jpg",
+  "source_key": "commons:Escena doméstica (Agustina Guitérrez).jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1886
+ },
+ {
+  "title": "Dibujo de perros",
+  "artist": "Agustina Gutiérrez Salazar",
+  "medium": "Drawing",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dibujo_de_Perros_%28Agustina_Guti%C3%A9rrez_Salazar%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dibujo_de_Perros_%28Agustina_Guti%C3%A9rrez_Salazar%29.jpg",
+  "source_key": "commons:Dibujo de Perros (Agustina Gutiérrez Salazar).jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1886
+ },
+ {
+  "title": "José Antonio Gutiérrez Gutiérrez",
+  "artist": "Agustina Gutiérrez Salazar",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose_Antonio_Guti%C3%A9rrez_Guti%C3%A9rrez.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jose_Antonio_Guti%C3%A9rrez_Guti%C3%A9rrez.jpg",
+  "source_key": "commons:Jose Antonio Gutiérrez Gutiérrez.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1886
+ }
+]

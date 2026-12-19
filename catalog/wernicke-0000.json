@@ -1,0 +1,56 @@
+[
+ {
+  "title": "Toros",
+  "artist": "Julia Wernicke",
+  "year": "1897",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia_Wernicke_Toros_%28Cows%29%2C_1897.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Julia_Wernicke_Toros_%28Cows%29%2C_1897.jpg",
+  "source_key": "commons:Julia Wernicke Toros (Cows), 1897.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1932
+ },
+ {
+  "title": "The Lion",
+  "artist": "Julia Wernicke",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia_Wernicke_The_Lion%2C_1901.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Julia_Wernicke_The_Lion%2C_1901.jpg",
+  "source_key": "commons:Julia Wernicke The Lion, 1901.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1932
+ },
+ {
+  "title": "Goat",
+  "artist": "Julia Wernicke",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wernicke-Goat.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wernicke-Goat.jpg",
+  "source_key": "commons:Wernicke-Goat.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1932
+ },
+ {
+  "title": "Tigers",
+  "artist": "Julia Wernicke",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia_Wernicke_Tigers.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Julia_Wernicke_Tigers.jpg",
+  "source_key": "commons:Julia Wernicke Tigers.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1932
+ }
+]

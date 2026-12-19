@@ -1,0 +1,84 @@
+[
+ {
+  "title": "The Entombment of Christ",
+  "artist": "Juan Rodríguez Juárez",
+  "year": "1702",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Entombment_of_Christ_MET_DP330059.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Entombment_of_Christ_MET_DP330059.jpg",
+  "source_key": "wikidata:Q20169416",
+  "same_as": [
+   "commons:The Entombment of Christ MET DP330059.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1728,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "The Metropolitan Museum of Art",
+  "city": "New York"
+ },
+ {
+  "title": "De Mestizo, y de India Produce Coyote (Castas)",
+  "artist": "Juan Rodríguez Juárez",
+  "year": "1715",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Rodr%C3%ADguez_Ju%C3%A1rez_-_De_Mestizo%2C_y_de_India_Produce_Coyote_%28Castas%29_-_LA2122_-_Hispanic_Society_of_America.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Juan_Rodr%C3%ADguez_Ju%C3%A1rez_-_De_Mestizo,_y_de_India_Produce_Coyote_(Castas)_-_LA2122_-_Hispanic_Society_of_America.jpg",
+  "source_key": "wikidata:Q105611019",
+  "same_as": [
+   "commons:Juan Rodríguez Juárez - De Mestizo, y de India Produce Coyote (Castas) - LA2122 - Hispanic Society of America.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1728,
+  "title_language": "en",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ },
+ {
+  "title": "De mulato y mestiza, produce mulato, es torna atrás",
+  "artist": "Juan Rodríguez Juárez",
+  "year": "1715",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/De_Mulato_y_Mestiza.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:De_Mulato_y_Mestiza.jpg",
+  "source_key": "wikidata:Q117087040",
+  "same_as": [
+   "commons:De Mulato y Mestiza.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1728,
+  "title_language": "es"
+ },
+ {
+  "title": "Dama con rebozo",
+  "artist": "Juan Rodríguez Juárez",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dama_con_rebozo%2C_Juan_Rodr%C3%ADguez_Ju%C3%A1rez.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dama_con_rebozo,_Juan_Rodr%C3%ADguez_Ju%C3%A1rez.jpg",
+  "source_key": "wikidata:Q111311826",
+  "same_as": [
+   "commons:Dama con rebozo, Juan Rodríguez Juárez.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1728,
+  "title_language": "en",
+  "gallery": "Museo Nacional de Historia",
+  "city": "Mexico City"
+ }
+]

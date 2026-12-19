@@ -1,0 +1,29 @@
+[
+ {
+  "title": "Pilluelos",
+  "artist": "Juana Borrero",
+  "year": "1896",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juana_Borrero_-_Pilluelos%2C_1896.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Juana_Borrero_-_Pilluelos%2C_1896.jpg",
+  "source_key": "commons:Juana Borrero - Pilluelos, 1896.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Cuba",
+  "artist_death_year": 1896
+ },
+ {
+  "title": "Las niñas",
+  "artist": "Juana Borrero",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juana_Borrero_-_Las_ni%C3%B1as.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Juana_Borrero_-_Las_ni%C3%B1as.jpg",
+  "source_key": "commons:Juana Borrero - Las niñas.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Cuba",
+  "artist_death_year": 1896
+ }
+]

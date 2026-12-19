@@ -1,0 +1,41 @@
+[
+ {
+  "title": "Coronel Joaquim Cândido Corrêa",
+  "artist": "Iria Corrêa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iria_Corr%C3%AAa_-_Coronel_Joaquim_C%C3%A2ndido_Corr%C3%AAa.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Iria_Corr%C3%AAa_-_Coronel_Joaquim_C%C3%A2ndido_Corr%C3%AAa.jpg",
+  "source_key": "commons:Iria Corrêa - Coronel Joaquim Cândido Corrêa.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1887
+ },
+ {
+  "title": "Joaquina Corrêa Guimarães",
+  "artist": "Iria Corrêa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iria_Corr%C3%AAa_-_Joaquina_Corr%C3%AAa_Guimar%C3%A3es.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Iria_Corr%C3%AAa_-_Joaquina_Corr%C3%AAa_Guimar%C3%A3es.jpg",
+  "source_key": "commons:Iria Corrêa - Joaquina Corrêa Guimarães.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1887
+ },
+ {
+  "title": "Mulher desconhecida",
+  "artist": "Iria Corrêa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iria_Corr%C3%AAa_-_Mulher_desconhecida.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Iria_Corr%C3%AAa_-_Mulher_desconhecida.jpg",
+  "source_key": "commons:Iria Corrêa - Mulher desconhecida.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1887
+ }
+]

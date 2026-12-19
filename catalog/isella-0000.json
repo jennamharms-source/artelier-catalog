@@ -1,0 +1,30 @@
+[
+ {
+  "title": "Meditación",
+  "artist": "María Luisa Isella",
+  "year": "1905",
+  "medium": "Sculpture",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luisa_Isella%2C_Meditaci%C3%B3n_1905.tiff?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Luisa_Isella%2C_Meditaci%C3%B3n_1905.tiff",
+  "source_key": "commons:Luisa Isella, Meditación 1905.tiff",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1942
+ },
+ {
+  "title": "Busto femenino",
+  "artist": "María Luisa Isella",
+  "year": "1906",
+  "medium": "Sculpture",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luisa_Isella%2C_Busto_femenino_Zig_Zag_1906.tiff?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Luisa_Isella%2C_Busto_femenino_Zig_Zag_1906.tiff",
+  "source_key": "commons:Luisa Isella, Busto femenino Zig Zag 1906.tiff",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1942
+ }
+]

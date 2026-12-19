@@ -1,0 +1,82 @@
+[
+ {
+  "title": "Yport",
+  "artist": "María Obligado de Soto y Calvo",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obligado-Yport.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Obligado-Yport.jpg",
+  "source_key": "commons:Obligado-Yport.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1938
+ },
+ {
+  "title": "In Normandy",
+  "artist": "María Obligado de Soto y Calvo",
+  "year": "1902",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mar%C3%ADa_Obligado_de_Soto_y_Calvo_In_Normandy_1902.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Obligado_de_Soto_y_Calvo_In_Normandy_1902.jpg",
+  "source_key": "commons:María Obligado de Soto y Calvo In Normandy 1902.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1938
+ },
+ {
+  "title": "Autorretrato",
+  "artist": "María Obligado de Soto y Calvo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obligado-Selfportrait.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Obligado-Selfportrait.jpg",
+  "source_key": "commons:Obligado-Selfportrait.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1938
+ },
+ {
+  "title": "Tarea en el río",
+  "artist": "María Obligado de Soto y Calvo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obligado_Tarea_en_el_r%C3%ADo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Obligado_Tarea_en_el_r%C3%ADo.jpg",
+  "source_key": "commons:Obligado Tarea en el río.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1938
+ },
+ {
+  "title": "The Branding",
+  "artist": "María Obligado de Soto y Calvo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obligado-Branding.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Obligado-Branding.jpg",
+  "source_key": "commons:Obligado-Branding.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1938
+ },
+ {
+  "title": "The Death of San Martín",
+  "artist": "María Obligado de Soto y Calvo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Obligado-SanMartin.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Obligado-SanMartin.jpg",
+  "source_key": "commons:Obligado-SanMartin.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1938
+ }
+]

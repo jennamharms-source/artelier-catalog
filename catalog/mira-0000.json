@@ -1,0 +1,68 @@
+[
+ {
+  "title": "La viuda",
+  "artist": "Magdalena Mira",
+  "year": "1885",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalena_Mira_Mena_La_viuda.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Magdalena_Mira_Mena_La_viuda.jpg",
+  "source_key": "commons:Magdalena Mira Mena La viuda.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1930
+ },
+ {
+  "title": "Autorretrato",
+  "artist": "Magdalena Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalena_Mira_-_Autorretrato.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Magdalena_Mira_-_Autorretrato.JPG",
+  "source_key": "commons:Magdalena Mira - Autorretrato.JPG",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1930
+ },
+ {
+  "title": "Devant le chevalet",
+  "artist": "Magdalena Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalena_Mira_-_Devant_le_chevalet.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Magdalena_Mira_-_Devant_le_chevalet.jpg",
+  "source_key": "commons:Magdalena Mira - Devant le chevalet.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1930
+ },
+ {
+  "title": "La brodeuse",
+  "artist": "Magdalena Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalena_Mira_-_La_brodeuse.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Magdalena_Mira_-_La_brodeuse.jpg",
+  "source_key": "commons:Magdalena Mira - La brodeuse.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1930
+ },
+ {
+  "title": "Sœur de la Charité",
+  "artist": "Magdalena Mira",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magdalena_Mira_-_Soeur_de_la_Charite.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Magdalena_Mira_-_Soeur_de_la_Charite.jpg",
+  "source_key": "commons:Magdalena Mira - Soeur de la Charite.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1930
+ }
+]

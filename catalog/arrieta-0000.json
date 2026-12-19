@@ -1,0 +1,84 @@
+[
+ {
+  "title": "Family of General Don Felipe Codallos",
+  "artist": "Agustín Arrieta",
+  "year": "1838",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/6111_Retrato_de_la_familia_del_General_Don_Felipe.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:6111_Retrato_de_la_familia_del_General_Don_Felipe.jpg",
+  "source_key": "wikidata:Q25409690",
+  "same_as": [
+   "commons:6111 Retrato de la familia del General Don Felipe.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1874,
+  "title_language": "en",
+  "gallery": "Museo Soumaya",
+  "city": "Mexico City"
+ },
+ {
+  "title": "El Costeño / The Young Man from the Coast",
+  "artist": "Agustín Arrieta",
+  "year": "1845",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Agust%C3%ADn_Arrieta_-_El_Coste%C3%B1o_-_The_Young_Man_from_the_Coast_-_LA2391_-_Hispanic_Society_of_America.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Agust%C3%ADn_Arrieta_-_El_Coste%C3%B1o_-_The_Young_Man_from_the_Coast_-_LA2391_-_Hispanic_Society_of_America.jpg",
+  "source_key": "wikidata:Q105611633",
+  "same_as": [
+   "commons:José Agustín Arrieta - El Costeño - The Young Man from the Coast - LA2391 - Hispanic Society of America.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1874,
+  "title_language": "en",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ },
+ {
+  "title": "San Pascual Bailón",
+  "artist": "Agustín Arrieta",
+  "year": "1852",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agust%C3%ADn_Arrieta_-_San_Pascual_Bail%C3%B3n.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Arrieta_-_San_Pascual_Bail%C3%B3n.jpg",
+  "source_key": "wikidata:Q122441388",
+  "same_as": [
+   "commons:Agustín Arrieta - San Pascual Bailón.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1874,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Amparo Museum"
+ },
+ {
+  "title": "Still Life with Cat and Birds",
+  "artist": "Agustín Arrieta",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Still_Life_with_Cat_and_Birds_by_Jos%C3%A9_Agust%C3%ADn_Arrieta.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Cat_and_Birds_by_Jos%C3%A9_Agust%C3%ADn_Arrieta.jpg",
+  "source_key": "wikidata:Q130318223",
+  "same_as": [
+   "commons:Still Life with Cat and Birds by José Agustín Arrieta.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1874,
+  "title_language": "en",
+  "genre": "Still life"
+ }
+]
