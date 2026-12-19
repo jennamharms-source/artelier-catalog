@@ -1,0 +1,63 @@
+[
+ {
+  "title": "Pedro II (9)",
+  "artist": "Delfim da Câmara",
+  "year": "1875",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_II_%289%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_II_(9),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096943",
+  "same_as": [
+   "commons:Pedro II (9), da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1916,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Pedro II of Brazil",
+  "artist": "Delfim da Câmara",
+  "year": "1875",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delfim_da_C%C3%A2mara_-_D._Pedro_II._1875_transp-bg.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Delfim_da_C%C3%A2mara_-_D._Pedro_II._1875_transp-bg.png",
+  "source_key": "wikidata:Q123270578",
+  "same_as": [
+   "commons:Delfim da Câmara - D. Pedro II. 1875 transp-bg.png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1916,
+  "title_language": "en"
+ },
+ {
+  "title": "Pedro II (10)",
+  "artist": "Delfim da Câmara",
+  "year": "1877",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_II_%2810%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_II_(10),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096956",
+  "same_as": [
+   "commons:Pedro II (10), da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1916,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ }
+]

@@ -1,0 +1,60 @@
+[
+ {
+  "title": "Charity",
+  "artist": "João Zeferino da Costa",
+  "year": "1872",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jo%C3%A3o_Zeferino_da_Costa_-_A_Caridade.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Zeferino_da_Costa_-_A_Caridade.jpg",
+  "source_key": "wikidata:Q111821694",
+  "same_as": [
+   "commons:João Zeferino da Costa - A Caridade.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1915,
+  "title_language": "en"
+ },
+ {
+  "title": "Nu masculino de pé, com bastão",
+  "artist": "João Zeferino da Costa",
+  "year": "1890",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jo%C3%A3o_Zeferino_da_Costa_-_Nu_masculino_de_p%C3%A9%2C_com_bast%C3%A3o.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Zeferino_da_Costa_-_Nu_masculino_de_p%C3%A9,_com_bast%C3%A3o.jpg",
+  "source_key": "wikidata:Q139672565",
+  "same_as": [
+   "commons:João Zeferino da Costa - Nu masculino de pé, com bastão.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1915,
+  "title_language": "pt",
+  "gallery": "Museum Dom João VI",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Landscape",
+  "artist": "João Zeferino da Costa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jo%C3%A3o_Zeferino_da_Costa_-_Paisagem.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Zeferino_da_Costa_-_Paisagem.jpg",
+  "source_key": "wikidata:Q139681497",
+  "same_as": [
+   "commons:João Zeferino da Costa - Paisagem.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1915,
+  "title_language": "en"
+ }
+]

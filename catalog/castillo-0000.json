@@ -1,0 +1,61 @@
+[
+ {
+  "title": "Funeral of Saint Rose",
+  "artist": "Teófilo Castillo",
+  "year": "1918",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Te%C3%B3filo_Castillo_-_Funeral_of_Saint_Rose_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Te%C3%B3filo_Castillo_-_Funeral_of_Saint_Rose_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q18689527",
+  "same_as": [
+   "commons:Teófilo Castillo - Funeral of Saint Rose - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1922,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ },
+ {
+  "title": "El saqueo de Coricancha",
+  "artist": "Teófilo Castillo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Te%C3%B3filo_Castillo_-_El_saqueo_de_Coricancha.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Te%C3%B3filo_Castillo_-_El_saqueo_de_Coricancha.jpg",
+  "source_key": "wikidata:Q123179316",
+  "same_as": [
+   "commons:Teófilo Castillo - El saqueo de Coricancha.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1922,
+  "title_language": "es",
+  "gallery": "Pinacoteca Municipal Ignacio Merino",
+  "city": "Lima"
+ },
+ {
+  "title": "Procesión del Corpus Christi",
+  "artist": "Teófilo Castillo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Corpus_Christi_-_Te%C3%B3filo_Castillo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_-_Te%C3%B3filo_Castillo.jpg",
+  "source_key": "wikidata:Q136303857",
+  "same_as": [
+   "commons:Corpus Christi - Teófilo Castillo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1922,
+  "title_language": "es"
+ }
+]

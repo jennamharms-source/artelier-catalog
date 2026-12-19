@@ -1,0 +1,61 @@
+[
+ {
+  "title": "Summit of Cerro Arisco",
+  "artist": "Ernesto Laroche",
+  "year": "1912",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_cumbre_del_Cerro_Arisco_%281912%29.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_cumbre_del_Cerro_Arisco_(1912).png",
+  "source_key": "wikidata:Q111822176",
+  "same_as": [
+   "commons:La cumbre del Cerro Arisco (1912).png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1940,
+  "title_language": "en",
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "El pozo",
+  "artist": "Ernesto Laroche",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_Laroche_-_El_pozo.tif?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_Laroche_-_El_pozo.tif",
+  "source_key": "wikidata:Q138781784",
+  "same_as": [
+   "commons:Ernesto Laroche - El pozo.tif"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1940,
+  "title_language": "es",
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "Parvas",
+  "artist": "Ernesto Laroche",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_Laroche_-_Parvas.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_Laroche_-_Parvas.jpg",
+  "source_key": "wikidata:Q138781573",
+  "same_as": [
+   "commons:Ernesto Laroche - Parvas.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1940,
+  "title_language": "es",
+  "genre": "Landscape",
+  "gallery": "National Museum of Visual Arts"
+ }
+]

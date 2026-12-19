@@ -1,0 +1,42 @@
+[
+ {
+  "title": "Portrait of Edward Pellew Wilson II",
+  "artist": "Arsênio Fortunato cintra da Silva",
+  "year": "1858",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ars%C3%AAnio_da_Silva_-_Retrato_de_Edward_Pellew_Wilson%2C_o_filho.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ars%C3%AAnio_da_Silva_-_Retrato_de_Edward_Pellew_Wilson,_o_filho.jpg",
+  "source_key": "wikidata:Q130390132",
+  "same_as": [
+   "commons:Arsênio da Silva - Retrato de Edward Pellew Wilson, o filho.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "en",
+  "genre": "Portrait"
+ },
+ {
+  "title": "Portrait of Ernestina Cintra da Silva",
+  "artist": "Arsênio Fortunato cintra da Silva",
+  "year": "1858",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ars%C3%AAnio_da_Silva_-_Retrato_de_Ernestina_Cintra_da_Silva.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ars%C3%AAnio_da_Silva_-_Retrato_de_Ernestina_Cintra_da_Silva.jpg",
+  "source_key": "wikidata:Q130390136",
+  "same_as": [
+   "commons:Arsênio da Silva - Retrato de Ernestina Cintra da Silva.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "en",
+  "genre": "Portrait"
+ }
+]

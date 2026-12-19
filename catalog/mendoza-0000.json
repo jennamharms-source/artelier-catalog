@@ -1,0 +1,64 @@
+[
+ {
+  "title": "Portrait of Augustin Guillaume Chevalier de McCarthy",
+  "artist": "José Francisco Xavier de Salazar y Mendoza",
+  "year": "1780",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustin_de_McCarthy%2C_by_Jos%C3%A9_Salazar_y_Mendoza_%281780%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augustin_de_McCarthy,_by_Jos%C3%A9_Salazar_y_Mendoza_(1780).jpg",
+  "source_key": "wikidata:Q130908782",
+  "same_as": [
+   "commons:Augustin de McCarthy, by José Salazar y Mendoza (1780).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1802,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Louisiana State Museum",
+  "city": "New Orleans"
+ },
+ {
+  "title": "Marianne Celeste Dragon Dimitry",
+  "artist": "José Francisco Xavier de Salazar y Mendoza",
+  "year": "1800",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marianne_Celeste_Dragon_1795.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Marianne_Celeste_Dragon_1795.png",
+  "source_key": "wikidata:Q121438221",
+  "same_as": [
+   "commons:Marianne Celeste Dragon 1795.png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1802,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Louisiana State Museum",
+  "city": "New Orleans"
+ },
+ {
+  "title": "The Family of Dr. Joseph Montegut",
+  "artist": "José Francisco Xavier de Salazar y Mendoza",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait-of-Montegut-family-_New_Orleans_1790s.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Portrait-of-Montegut-family-_New_Orleans_1790s.jpg",
+  "source_key": "wikidata:Q117303586",
+  "same_as": [
+   "commons:Portrait-of-Montegut-family- New Orleans 1790s.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1802,
+  "title_language": "en"
+ }
+]

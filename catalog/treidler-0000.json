@@ -1,0 +1,22 @@
+[
+ {
+  "title": "Praia do Leme",
+  "artist": "Benno Treidler",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benno_Treidler_-_Leme.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Benno_Treidler_-_Leme.jpg",
+  "source_key": "wikidata:Q132473323",
+  "same_as": [
+   "commons:Benno Treidler - Leme.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1931,
+  "title_language": "en",
+  "gallery": "Mariano Procópio Museum",
+  "city": "Juiz de Fora"
+ }
+]

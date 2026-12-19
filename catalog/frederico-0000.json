@@ -1,0 +1,45 @@
+[
+ {
+  "title": "Male nude",
+  "artist": "Rafael Frederico",
+  "year": "1893",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael_Frederico_-_Nu_masculino%2C_1893.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rafael_Frederico_-_Nu_masculino,_1893.jpg",
+  "source_key": "wikidata:Q111028953",
+  "same_as": [
+   "commons:Rafael Frederico - Nu masculino, 1893.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1934,
+  "title_language": "en",
+  "genre": "Nude",
+  "gallery": "Museum Dom João VI",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Weibliche Nackte",
+  "artist": "Rafael Frederico",
+  "year": "1896",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael_Frederico_-_Nu_feminino%2C_c._1896.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rafael_Frederico_-_Nu_feminino,_c._1896.JPG",
+  "source_key": "wikidata:Q110701649",
+  "same_as": [
+   "commons:Rafael Frederico - Nu feminino, c. 1896.JPG"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1934,
+  "title_language": "de",
+  "gallery": "Museum Dom João VI",
+  "city": "Rio de Janeiro"
+ }
+]

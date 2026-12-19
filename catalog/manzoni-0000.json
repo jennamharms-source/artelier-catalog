@@ -1,0 +1,65 @@
+[
+ {
+  "title": "Batalla de Pavon",
+  "artist": "Ignacio Manzoni",
+  "year": "1861",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Batalla_de_Pavon.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Pavon.jpg",
+  "source_key": "wikidata:Q131599399",
+  "same_as": [
+   "commons:Batalla de Pavon.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1888,
+  "title_language": "es",
+  "genre": "History",
+  "gallery": "Museo Mitre",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "Portrait of Bartolomé Mitre",
+  "artist": "Ignacio Manzoni",
+  "year": "1861",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolom%C3%A9_Mitre_%28Manzoni%2C_1861%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9_Mitre_(Manzoni,_1861).jpg",
+  "source_key": "wikidata:Q131544857",
+  "same_as": [
+   "commons:Bartolomé Mitre (Manzoni, 1861).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museo Mitre",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "Die Nachricht",
+  "artist": "Ignacio Manzoni",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignacio_Manzoni_-_La_noticia.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ignacio_Manzoni_-_La_noticia.jpg",
+  "source_key": "wikidata:Q55582974",
+  "same_as": [
+   "commons:Ignacio Manzoni - La noticia.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1888,
+  "title_language": "de",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "title": "After laying",
+  "artist": "Severo Rodríguez Etchart",
+  "year": "1900",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Severo_RODRIGUEZ_Etchart_-_Apr%C3%A8s_la_pose_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Severo_RODRIGUEZ_Etchart_-_Apr%C3%A8s_la_pose_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q27954682",
+  "same_as": [
+   "commons:Severo RODRIGUEZ Etchart - Après la pose - Google Art Project.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1903,
+  "title_language": "en",
+  "gallery": "National Museum of Fine Arts, Argentina",
+  "city": "Buenos Aires"
+ }
+]

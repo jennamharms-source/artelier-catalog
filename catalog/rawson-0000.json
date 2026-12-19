@@ -1,0 +1,22 @@
+[
+ {
+  "title": "La cometa",
+  "artist": "Franklin Rawson",
+  "year": "1868",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjam%C3%ADn_Franklin_Rawson_-_La_cometa%2C_1868.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Benjam%C3%ADn_Franklin_Rawson_-_La_cometa,_1868.jpg",
+  "source_key": "wikidata:Q53435092",
+  "same_as": [
+   "commons:Benjamín Franklin Rawson - La cometa, 1868.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1871,
+  "title_language": "en",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]

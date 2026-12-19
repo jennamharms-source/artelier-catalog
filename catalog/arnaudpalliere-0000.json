@@ -1,0 +1,88 @@
+[
+ {
+  "title": "Dom Sebastião Gabriel de Bourbon e Bragança",
+  "artist": "Arnaud Pallière",
+  "year": "1810",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dom_Sebasti%C3%A3o_Gabriel_de_Bourbon_e_Bragan%C3%A7a%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dom_Sebasti%C3%A3o_Gabriel_de_Bourbon_e_Bragan%C3%A7a,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62097016",
+  "same_as": [
+   "commons:Dom Sebastião Gabriel de Bourbon e Bragança, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1862,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Panorama da Cidade de São Paulo",
+  "artist": "Arnaud Pallière",
+  "year": "1821",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_da_Cidade_de_S%C3%A3o_Paulo%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_da_Cidade_de_S%C3%A3o_Paulo,_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59857294",
+  "same_as": [
+   "commons:Panorama da Cidade de São Paulo, da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1862,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Brasiliana Itaú Collection",
+  "city": "São Paulo"
+ },
+ {
+  "title": "(O filho do artista tomando banho na varanda da residência de seu avô, Grandjean de Montigny)",
+  "artist": "Arnaud Pallière",
+  "year": "1830",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28O_filho_do_artista_tomando_banho_na_varanda_da_resid%C3%AAncia_de_seu_av%C3%B4%2C_Grandjean_de_Montigny%29%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:(O_filho_do_artista_tomando_banho_na_varanda_da_resid%C3%AAncia_de_seu_av%C3%B4,_Grandjean_de_Montigny),_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59825129",
+  "same_as": [
+   "commons:(O filho do artista tomando banho na varanda da residência de seu avô, Grandjean de Montigny), da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1862,
+  "title_language": "en",
+  "genre": "Genre scene",
+  "gallery": "Brasiliana Itaú Collection",
+  "city": "São Paulo"
+ },
+ {
+  "title": "Pedro de Alcântara, later Pedro II of Brazil, aged 4",
+  "artist": "Arnaud Pallière",
+  "year": "1830",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dompedroiibebe.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dompedroiibebe.jpg",
+  "source_key": "wikidata:Q140936727",
+  "same_as": [
+   "commons:Dompedroiibebe.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1862,
+  "title_language": "en",
+  "gallery": "Imperial Museum of Brazil",
+  "city": "Petrópolis"
+ }
+]

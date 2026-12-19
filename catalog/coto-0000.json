@@ -1,0 +1,22 @@
+[
+ {
+  "title": "Los Portales",
+  "artist": "Luis Coto",
+  "year": "1850",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_Portales_%28Luis_Coto%29_01.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Los_Portales_(Luis_Coto)_01.jpg",
+  "source_key": "wikidata:Q131843610",
+  "same_as": [
+   "commons:Los Portales (Luis Coto) 01.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1891,
+  "title_language": "en",
+  "genre": "Cityscape"
+ }
+]

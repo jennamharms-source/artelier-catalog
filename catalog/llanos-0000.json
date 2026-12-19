@@ -1,0 +1,112 @@
+[
+ {
+  "title": "Landscape",
+  "artist": "Alberto Valenzuela Llanos",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Campo_agreste%22.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Campo_agreste%22.jpg",
+  "source_key": "wikidata:Q111284262",
+  "same_as": [
+   "commons:\"Campo agreste\".jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1925,
+  "title_language": "en",
+  "genre": "Landscape"
+ },
+ {
+  "title": "Landschaft bei Lolol",
+  "artist": "Alberto Valenzuela Llanos",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Paisaje_de_Lolol%22.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Paisaje_de_Lolol%22.jpg",
+  "source_key": "wikidata:Q110086128",
+  "same_as": [
+   "commons:\"Paisaje de Lolol\".jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1925,
+  "title_language": "de"
+ },
+ {
+  "title": "Paisaje por valenzuela llanos (2)",
+  "artist": "Alberto Valenzuela Llanos",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puesta_de_sol.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Puesta_de_sol.jpg",
+  "source_key": "wikidata:Q114885820",
+  "same_as": [
+   "commons:Puesta de sol.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1925,
+  "title_language": "es",
+  "genre": "Landscape"
+ },
+ {
+  "title": "Puente de Charenton",
+  "artist": "Alberto Valenzuela Llanos",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Puente_de_Charenton.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Puente_de_Charenton.jpg",
+  "source_key": "wikidata:Q110768107",
+  "same_as": [
+   "commons:Puente de Charenton.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1925,
+  "title_language": "es"
+ },
+ {
+  "title": "Salida de la luna en la quebrada",
+  "artist": "Alberto Valenzuela Llanos",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paisaje_lo_contador.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paisaje_lo_contador.jpg",
+  "source_key": "wikidata:Q114634095",
+  "same_as": [
+   "commons:Paisaje lo contador.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1925,
+  "title_language": "es"
+ },
+ {
+  "title": "paisaje por valenzuela llanos",
+  "artist": "Alberto Valenzuela Llanos",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paisaje_1918.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Paisaje_1918.jpg",
+  "source_key": "wikidata:Q114646734",
+  "same_as": [
+   "commons:Paisaje 1918.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1925,
+  "title_language": "es"
+ }
+]

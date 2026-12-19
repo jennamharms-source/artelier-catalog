@@ -1,0 +1,58 @@
+[
+ {
+  "title": "mujer gitana",
+  "artist": "Pedro Lira Rencoret",
+  "year": "1910",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Mujer_en_el_Div%C3%A1n%22.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Mujer_en_el_Div%C3%A1n%22.jpg",
+  "source_key": "wikidata:Q109942358",
+  "same_as": [
+   "commons:\"Mujer en el Diván\".jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1912,
+  "title_language": "es"
+ },
+ {
+  "title": "Landscape",
+  "artist": "Pedro Lira Rencoret",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Animales_pastando%22.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Animales_pastando%22.jpg",
+  "source_key": "wikidata:Q110656130",
+  "same_as": [
+   "commons:\"Animales pastando\".jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1912,
+  "title_language": "en"
+ },
+ {
+  "title": "Still life with fruits",
+  "artist": "Pedro Lira Rencoret",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Bodeg%C3%B3n_con_frutas%22.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Bodeg%C3%B3n_con_frutas%22.jpg",
+  "source_key": "wikidata:Q109974155",
+  "same_as": [
+   "commons:\"Bodegón con frutas\".jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1912,
+  "title_language": "en",
+  "genre": "Still life"
+ }
+]

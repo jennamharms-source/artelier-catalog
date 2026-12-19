@@ -1,0 +1,23 @@
+[
+ {
+  "title": "Woman with Violets",
+  "artist": "Germán Gedovius",
+  "year": "1908",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Germ%C3%A1n_Gedovius_-_Woman_with_Violets_-_c._1908.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Germ%C3%A1n_Gedovius_-_Woman_with_Violets_-_c._1908.jpg",
+  "source_key": "wikidata:Q140008135",
+  "same_as": [
+   "commons:Germán Gedovius - Woman with Violets - c. 1908.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-US-expired",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1937,
+  "title_language": "en",
+  "gallery": "Colección Andrés Blaisten",
+  "city": "Mexico City"
+ }
+]

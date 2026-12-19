@@ -1,0 +1,108 @@
+[
+ {
+  "title": "Portrait of Zepherin Ferrez",
+  "artist": "Augusto Müller",
+  "year": "1830",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/August_Muller_-_Retrato_de_Zepherin_Ferrez_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:August_Muller_-_Retrato_de_Zepherin_Ferrez_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q135192082",
+  "same_as": [
+   "commons:August Muller - Retrato de Zepherin Ferrez - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Itaú Cultural",
+  "city": "São Paulo"
+ },
+ {
+  "title": "Retrato de Grandjean de Montigny",
+  "artist": "Augusto Müller",
+  "year": "1843",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_M%C3%BCller_%E2%80%93_Retrato_de_Grandjean_de_Montigny_%281843%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_M%C3%BCller_%E2%80%93_Retrato_de_Grandjean_de_Montigny_(1843).jpg",
+  "source_key": "wikidata:Q135192485",
+  "same_as": [
+   "commons:Augusto Müller – Retrato de Grandjean de Montigny (1843).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "Museum Dom João VI",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "View of Botafogo Cove",
+  "artist": "Augusto Müller",
+  "year": "1850",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_M%C3%BCller_-_Vista_da_enseada_de_Botafogo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_M%C3%BCller_-_Vista_da_enseada_de_Botafogo.jpg",
+  "source_key": "wikidata:Q142397805",
+  "same_as": [
+   "commons:Augusto Müller - Vista da enseada de Botafogo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "en",
+  "gallery": "Fundação Edson Queiroz"
+ },
+ {
+  "title": "View of the city of Rio de Janeiro taken from Villegagnon Island",
+  "artist": "Augusto Müller",
+  "year": "1850",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_M%C3%BCller_-_Vista_da_cidade_do_Rio_de_Janeiro_tomada_da_ilha_de_Villegagnon.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_M%C3%BCller_-_Vista_da_cidade_do_Rio_de_Janeiro_tomada_da_ilha_de_Villegagnon.jpg",
+  "source_key": "wikidata:Q142397746",
+  "same_as": [
+   "commons:Augusto Müller - Vista da cidade do Rio de Janeiro tomada da ilha de Villegagnon.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "en",
+  "gallery": "Fundação Edson Queiroz"
+ },
+ {
+  "title": "The Baroness of Vassouras",
+  "artist": "Augusto Müller",
+  "year": "1860",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_Muller_-_A_baronesa_de_Vassouras.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_Muller_-_A_baronesa_de_Vassouras.jpg",
+  "source_key": "wikidata:Q50842190",
+  "same_as": [
+   "commons:Augusto Muller - A baronesa de Vassouras.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1883,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Imperial Museum of Brazil",
+  "city": "Petrópolis"
+ }
+]

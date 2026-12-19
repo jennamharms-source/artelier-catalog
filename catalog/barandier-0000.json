@@ -1,0 +1,82 @@
+[
+ {
+  "title": "Dom Afonso, Príncipe Imperial do Brasil",
+  "artist": "Claude Joseph Barandier",
+  "year": "1845",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barandier_-_Dom_Afonso%2C_Pr%C3%ADncipe_Imperial_do_Brasil.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barandier_-_Dom_Afonso,_Pr%C3%ADncipe_Imperial_do_Brasil.JPG",
+  "source_key": "wikidata:Q131360598",
+  "same_as": [
+   "commons:Barandier - Dom Afonso, Príncipe Imperial do Brasil.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1867,
+  "title_language": "pt"
+ },
+ {
+  "title": "Comendador Luciano José de Almeida",
+  "artist": "Claude Joseph Barandier",
+  "year": "1849",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barandier_-_Comendador_Luciano_Jos%C3%A9_de_Almeida%2C_1849.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barandier_-_Comendador_Luciano_Jos%C3%A9_de_Almeida,_1849.jpg",
+  "source_key": "wikidata:Q131360600",
+  "same_as": [
+   "commons:Barandier - Comendador Luciano José de Almeida, 1849.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1867,
+  "title_language": "pt"
+ },
+ {
+  "title": "Portrait of the Baron of Irapuá",
+  "artist": "Claude Joseph Barandier",
+  "year": "1850",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barandier_-_Retrato_do_Bar%C3%A3o_de_Irapu%C3%A1%2C_c._1850.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barandier_-_Retrato_do_Bar%C3%A3o_de_Irapu%C3%A1,_c._1850.jpg",
+  "source_key": "wikidata:Q131360580",
+  "same_as": [
+   "commons:Barandier - Retrato do Barão de Irapuá, c. 1850.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1867,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Imperial Museum of Brazil",
+  "city": "Petrópolis"
+ },
+ {
+  "title": "Baronesa de Pirahy",
+  "artist": "Claude Joseph Barandier",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Barandier_-_Baronesa_de_Pirahy.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barandier_-_Baronesa_de_Pirahy.jpg",
+  "source_key": "wikidata:Q131360588",
+  "same_as": [
+   "commons:Barandier - Baronesa de Pirahy.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1867,
+  "title_language": "pt",
+  "gallery": "Brazilian Historic and Geographic Institute",
+  "city": "Rio de Janeiro"
+ }
+]

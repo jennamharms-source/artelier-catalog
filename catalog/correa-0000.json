@@ -1,0 +1,107 @@
+[
+ {
+  "title": "Bautismo de Cristo",
+  "artist": "Juan Correa",
+  "year": "1689",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bautismo_de_Cristo_%281689%29_de_Juan_Correa_en_el_Templo_del_Se%C3%B1or_del_Encino%2C_con_marco.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bautismo_de_Cristo_(1689)_de_Juan_Correa_en_el_Templo_del_Se%C3%B1or_del_Encino,_con_marco.jpg",
+  "source_key": "wikidata:Q139889498",
+  "same_as": [
+   "commons:Bautismo de Cristo (1689) de Juan Correa en el Templo del Señor del Encino, con marco.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1716,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Instituto Nacional de Antropología e Historia",
+  "city": "Mexico City"
+ },
+ {
+  "title": "La Pascua de María",
+  "artist": "Juan Correa",
+  "year": "1698",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Correa_La_Pascua_de_Maria.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Correa_La_Pascua_de_Maria.jpg",
+  "source_key": "wikidata:Q139570259",
+  "same_as": [
+   "commons:Correa La Pascua de Maria.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1716,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Guadalupe regional museum"
+ },
+ {
+  "title": "Die vier Teile der Welt",
+  "artist": "Juan Correa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/4263.2_Las_cuatro_partes_del_mundo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:4263.2_Las_cuatro_partes_del_mundo.jpg",
+  "source_key": "wikidata:Q18203237",
+  "same_as": [
+   "commons:4263.2 Las cuatro partes del mundo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-US",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1716,
+  "title_language": "de",
+  "gallery": "Museo Soumaya",
+  "city": "Mexico City"
+ },
+ {
+  "title": "Expulsión del paraíso",
+  "artist": "Juan Correa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Expulsi%C3%B3n_del_para%C3%ADso_de_Juan_Correa_%28sin_marco%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Expulsi%C3%B3n_del_para%C3%ADso_de_Juan_Correa_(sin_marco).jpg",
+  "source_key": "wikidata:Q134925827",
+  "same_as": [
+   "commons:Expulsión del paraíso de Juan Correa (sin marco).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1716,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Instituto Nacional de Antropología e Historia",
+  "city": "Mexico City"
+ },
+ {
+  "title": "Virgen del Apocalipsis",
+  "artist": "Juan Correa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Virgen_del_Apocalipsis_-_Juan_Correa.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_Virgen_del_Apocalipsis_-_Juan_Correa.jpg",
+  "source_key": "wikidata:Q134694714",
+  "same_as": [
+   "commons:La Virgen del Apocalipsis - Juan Correa.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1716,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Instituto Nacional de Antropología e Historia",
+  "city": "Mexico City"
+ }
+]

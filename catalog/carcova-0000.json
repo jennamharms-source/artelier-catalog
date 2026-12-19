@@ -1,0 +1,86 @@
+[
+ {
+  "title": "No bread, no work",
+  "artist": "Ernesto de la Cárcova",
+  "year": "1894",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_de_la_C%C3%A1rcova_-_Sin_pan_y_sin_trabajo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_de_la_C%C3%A1rcova_-_Sin_pan_y_sin_trabajo.jpg",
+  "source_key": "wikidata:Q27950570",
+  "same_as": [
+   "commons:Ernesto de la Cárcova - Sin pan y sin trabajo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1927,
+  "title_language": "en",
+  "gallery": "National Museum of Fine Arts, Argentina",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "Exposicion International de Arte Buenos Aires, obverse",
+  "artist": "Ernesto de la Cárcova",
+  "year": "1910",
+  "medium": "Sculpture",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exposicion_International_de_Arte_Buenos_Aires%2C_obverse_saam_1972.167.72A.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Exposicion_International_de_Arte_Buenos_Aires,_obverse_saam_1972.167.72A.jpg",
+  "source_key": "wikidata:Q116886795",
+  "same_as": [
+   "commons:Exposicion International de Arte Buenos Aires, obverse saam 1972.167.72A.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1927,
+  "title_language": "en",
+  "gallery": "Smithsonian American Art Museum",
+  "city": "Washington, D.C."
+ },
+ {
+  "title": "Exposicion International de Arte Buenos Aires, reverse",
+  "artist": "Ernesto de la Cárcova",
+  "year": "1910",
+  "medium": "Sculpture",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exposicion_International_de_Arte_Buenos_Aires%2C_reverse_saam_1972.167.72B.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Exposicion_International_de_Arte_Buenos_Aires,_reverse_saam_1972.167.72B.jpg",
+  "source_key": "wikidata:Q116886796",
+  "same_as": [
+   "commons:Exposicion International de Arte Buenos Aires, reverse saam 1972.167.72B.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1927,
+  "title_language": "en",
+  "gallery": "Smithsonian American Art Museum",
+  "city": "Washington, D.C."
+ },
+ {
+  "title": "Still-life",
+  "artist": "Ernesto de la Cárcova",
+  "year": "1927",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_de_la_C%C3%A1rcova_-_Naturaleza_muerta_%28Rosario%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_de_la_C%C3%A1rcova_-_Naturaleza_muerta_(Rosario).jpg",
+  "source_key": "wikidata:Q55585978",
+  "same_as": [
+   "commons:Ernesto de la Cárcova - Naturaleza muerta (Rosario).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1927,
+  "title_language": "en",
+  "genre": "Still life",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "title": "Maritime Pilgrimage in front of the Lazarus Hospital",
+  "artist": "Leandro Joaquim",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MHN_Leandro_Joaquim_-_Romaria_Mar%C3%ADtima_diante_do_Hospital_dos_L%C3%A1zaros.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MHN_Leandro_Joaquim_-_Romaria_Mar%C3%ADtima_diante_do_Hospital_dos_L%C3%A1zaros.jpg",
+  "source_key": "wikidata:Q49855313",
+  "same_as": [
+   "commons:MHN Leandro Joaquim - Romaria Marítima diante do Hospital dos Lázaros.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1798,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "National Historical Museum",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Marítime Scene",
+  "artist": "Leandro Joaquim",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MHN_Leandro_Joaquim_-_Cena_Mar%C3%ADtima.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MHN_Leandro_Joaquim_-_Cena_Mar%C3%ADtima.jpg",
+  "source_key": "wikidata:Q49855405",
+  "same_as": [
+   "commons:MHN Leandro Joaquim - Cena Marítima.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1798,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "National Historical Museum",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Pesca da Baleia",
+  "artist": "Leandro Joaquim",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MHN_Leandro_Joaquim_-_Pesca_da_Baleia.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:MHN_Leandro_Joaquim_-_Pesca_da_Baleia.jpg",
+  "source_key": "wikidata:Q49855358",
+  "same_as": [
+   "commons:MHN Leandro Joaquim - Pesca da Baleia.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1798,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "National Historical Museum",
+  "city": "Rio de Janeiro"
+ }
+]

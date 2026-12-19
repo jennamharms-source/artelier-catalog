@@ -1,0 +1,61 @@
+[
+ {
+  "title": "Antonio José de Mendoza Caamaño y Sotomayor",
+  "artist": "Cristóbal de Aguilar",
+  "year": "1750",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Jos%C3%A9_de_Mendoza_Caama%C3%B1o_y_Sotomayor.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Jos%C3%A9_de_Mendoza_Caama%C3%B1o_y_Sotomayor.jpg",
+  "source_key": "wikidata:Q129563325",
+  "same_as": [
+   "commons:Antonio José de Mendoza Caamaño y Sotomayor.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1769,
+  "gallery": "National Museum of Archaeology, Anthropology, and History of Peru"
+ },
+ {
+  "title": "Retrato de Nicolasa de Ontañón y Valverde, III Condesa de las Lagunas (1740-1808)",
+  "artist": "Cristóbal de Aguilar",
+  "year": "1750",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguilar%2C_Crist%C3%B3bal_de%2C_attributed_to_-_III_condesa_de_las_Lagunas.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aguilar,_Crist%C3%B3bal_de,_attributed_to_-_III_condesa_de_las_Lagunas.png",
+  "source_key": "wikidata:Q124385900",
+  "same_as": [
+   "commons:Aguilar, Cristóbal de, attributed to - III condesa de las Lagunas.png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1769,
+  "title_language": "es",
+  "genre": "Portrait"
+ },
+ {
+  "title": "Rosa Juliana Sánchez de Tagle, 1ra marquesa de Torre Tagle (1687-1761)",
+  "artist": "Cristóbal de Aguilar",
+  "year": "1750",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aguilar%2C_attributed_to_de_-_marquesa_de_Torre_Tagle.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aguilar,_attributed_to_de_-_marquesa_de_Torre_Tagle.jpg",
+  "source_key": "wikidata:Q124385894",
+  "same_as": [
+   "commons:Aguilar, attributed to de - marquesa de Torre Tagle.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1769,
+  "title_language": "es",
+  "gallery": "Ministry of Foreign Affairs of Peru"
+ }
+]

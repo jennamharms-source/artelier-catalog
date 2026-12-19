@@ -1,0 +1,102 @@
+[
+ {
+  "title": "Artigas en el Paraguay (1860)",
+  "artist": "Eduardo Dionisio Carbajal",
+  "year": "1860",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Carbajal_%28atribuible%29_-_1860_-_1865_-_Artigas_en_el_Paraguay.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Carbajal_(atribuible)_-_1860_-_1865_-_Artigas_en_el_Paraguay.jpg",
+  "source_key": "wikidata:Q56879692",
+  "same_as": [
+   "commons:Eduardo Carbajal (atribuible) - 1860 - 1865 - Artigas en el Paraguay.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1895,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "Museo Histórico Nacional"
+ },
+ {
+  "title": "Artigas en el Paraguay (1873)",
+  "artist": "Eduardo Dionisio Carbajal",
+  "year": "1873",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Carbajal_-_1873_-_Artigas_en_el_Paraguay.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Carbajal_-_1873_-_Artigas_en_el_Paraguay.jpg",
+  "source_key": "wikidata:Q56879676",
+  "same_as": [
+   "commons:Eduardo Carbajal - 1873 - Artigas en el Paraguay.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1895,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "Museo Histórico Nacional"
+ },
+ {
+  "title": "General José Artigas",
+  "artist": "Eduardo Dionisio Carbajal",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Carbajal_-_General_Jos%C3%A9_Artigas.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Carbajal_-_General_Jos%C3%A9_Artigas.png",
+  "source_key": "wikidata:Q56885051",
+  "same_as": [
+   "commons:Eduardo Carbajal - General José Artigas.png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1895,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "Museo Histórico Nacional"
+ },
+ {
+  "title": "Melchor Pacheco y Obes",
+  "artist": "Eduardo Dionisio Carbajal",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/18-_MELCHOR_PACHECO.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:18-_MELCHOR_PACHECO.jpg",
+  "source_key": "wikidata:Q59473069",
+  "same_as": [
+   "commons:18- MELCHOR PACHECO.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1895,
+  "title_language": "en",
+  "gallery": "Museo Histórico Nacional"
+ },
+ {
+  "title": "Miguel Barreiro",
+  "artist": "Eduardo Dionisio Carbajal",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/19-_MIGUEL_BARREIRO.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:19-_MIGUEL_BARREIRO.jpg",
+  "source_key": "wikidata:Q59475277",
+  "same_as": [
+   "commons:19- MIGUEL BARREIRO.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1895,
+  "title_language": "es",
+  "gallery": "Museo Histórico Nacional"
+ }
+]

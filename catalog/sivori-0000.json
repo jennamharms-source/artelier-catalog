@@ -1,0 +1,22 @@
+[
+ {
+  "title": "The Woman and the Mirror",
+  "artist": "Eduardo Sívori",
+  "year": "1889",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_S%C3%ADvori_-_La_mujer_y_el_espejo%2C_1889.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_S%C3%ADvori_-_La_mujer_y_el_espejo,_1889.jpg",
+  "source_key": "wikidata:Q141500613",
+  "same_as": [
+   "commons:Eduardo Sívori - La mujer y el espejo, 1889.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1918,
+  "title_language": "en",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]

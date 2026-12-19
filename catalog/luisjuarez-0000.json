@@ -1,0 +1,46 @@
+[
+ {
+  "title": "Santa Teresa orando por las ánimas del purgatorio",
+  "artist": "Luis Juárez",
+  "year": "1600",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Teresa_orando_por_las_%C3%A1nimas_del_purgatorio%2C_atribuido_a_Luis_Ju%C3%A1rez_01.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Teresa_orando_por_las_%C3%A1nimas_del_purgatorio,_atribuido_a_Luis_Ju%C3%A1rez_01.jpg",
+  "source_key": "wikidata:Q134957967",
+  "same_as": [
+   "commons:Santa Teresa orando por las ánimas del purgatorio, atribuido a Luis Juárez 01.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1638,
+  "title_language": "es",
+  "genre": "Religious",
+  "gallery": "Instituto Nacional de Antropología e Historia",
+  "city": "Mexico City"
+ },
+ {
+  "title": "Saint Michael the Archangel Triumphant over Satan",
+  "artist": "Luis Juárez",
+  "year": "1637",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis_Ju%C3%A1rez_-_Saint_Michael_the_Archangel_Triumphant_over_Satan.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Luis_Ju%C3%A1rez_-_Saint_Michael_the_Archangel_Triumphant_over_Satan.jpg",
+  "source_key": "wikidata:Q105611648",
+  "same_as": [
+   "commons:Luis Juárez - Saint Michael the Archangel Triumphant over Satan.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1638,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ }
+]

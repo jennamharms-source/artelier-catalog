@@ -1,0 +1,60 @@
+[
+ {
+  "title": "Los últimos momentos del general José Miguel Carrera",
+  "artist": "Juan Francisco González",
+  "year": "1873",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrera_por_J.F.Gonzalez.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carrera_por_J.F.Gonzalez.jpg",
+  "source_key": "wikidata:Q130261270",
+  "same_as": [
+   "commons:Carrera por J.F.Gonzalez.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1933,
+  "title_language": "es",
+  "genre": "History"
+ },
+ {
+  "title": "Retrato del escritor chileno Augusto d'Halmar",
+  "artist": "Juan Francisco González",
+  "year": "1902",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_d%27Halmar_por_J.F_Gonzalez.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_d%27Halmar_por_J.F_Gonzalez.jpg",
+  "source_key": "wikidata:Q130915113",
+  "same_as": [
+   "commons:Augusto d'Halmar por J.F Gonzalez.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1933,
+  "title_language": "es"
+ },
+ {
+  "title": "Still-Life",
+  "artist": "Juan Francisco González",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Sandias%22.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Sandias%22.jpg",
+  "source_key": "wikidata:Q116478107",
+  "same_as": [
+   "commons:\"Sandias\".jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1933,
+  "title_language": "en",
+  "genre": "Still life"
+ }
+]

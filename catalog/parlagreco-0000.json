@@ -1,0 +1,64 @@
+[
+ {
+  "title": "A road in Italy",
+  "artist": "Beniamino Parlagreco",
+  "year": "1890",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Parlagreco_-_Estrada_na_It%C3%A1lia.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Parlagreco_-_Estrada_na_It%C3%A1lia.jpg",
+  "source_key": "wikidata:Q53727377",
+  "same_as": [
+   "commons:Benjamin Parlagreco - Estrada na Itália.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1902,
+  "title_language": "en",
+  "gallery": "Museu Nacional de Belas Artes",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "The visit of General Roca",
+  "artist": "Beniamino Parlagreco",
+  "year": "1890",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Parlagreco_-_Vista_do_General_Roca%2C_c._1890.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Benjamin_Parlagreco_-_Vista_do_General_Roca,_c._1890.jpg",
+  "source_key": "wikidata:Q53728722",
+  "same_as": [
+   "commons:Benjamin Parlagreco - Vista do General Roca, c. 1890.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1902,
+  "title_language": "en",
+  "gallery": "Itamaraty Historical and Diplomatic Museum",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Landscape of Rio de Janeiro State",
+  "artist": "Beniamino Parlagreco",
+  "year": "1900",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamino_Parlagrecco_%281856-1902%29%2C_Paisagem_do_interior_do_Rio_de_Janeiro%2C_c_1900%2C_%C3%B3leo_sobre_madeira%2C_15%2C8_x_24_cm%2C_photo_Gedley_Belchior_Braga.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Benjamino_Parlagrecco_(1856-1902),_Paisagem_do_interior_do_Rio_de_Janeiro,_c_1900,_%C3%B3leo_sobre_madeira,_15,8_x_24_cm,_photo_Gedley_Belchior_Braga.jpg",
+  "source_key": "wikidata:Q54009264",
+  "same_as": [
+   "commons:Benjamino Parlagrecco (1856-1902), Paisagem do interior do Rio de Janeiro, c 1900, óleo sobre madeira, 15,8 x 24 cm, photo Gedley Belchior Braga.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1902,
+  "title_language": "en",
+  "genre": "Landscape"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "title": "Horses",
+  "artist": "Fernando Fader",
+  "year": "1904",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_Fader_-_Caballos_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fernando_Fader_-_Caballos_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q27950849",
+  "same_as": [
+   "commons:Fernando Fader - Caballos - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1935,
+  "title_language": "en",
+  "gallery": "National Museum of Fine Arts, Argentina",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "Amid Peachtrees in Bloom",
+  "artist": "Fernando Fader",
+  "year": "1915",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_Fader_-_Entre_duraznos_floridos_-_Google_Arts_%26_Culture.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fernando_Fader_-_Entre_duraznos_floridos_-_Google_Arts_%26_Culture.jpg",
+  "source_key": "wikidata:Q135596227",
+  "same_as": [
+   "commons:Fernando Fader - Entre duraznos floridos - Google Arts & Culture.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1935,
+  "title_language": "en",
+  "genre": "Genre scene",
+  "gallery": "AMALITA Collection",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "self-portrait",
+  "artist": "Fernando Fader",
+  "year": "1925",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_Fader_-_Autorretrato%2C_1925.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fernando_Fader_-_Autorretrato,_1925.jpg",
+  "source_key": "wikidata:Q53437239",
+  "same_as": [
+   "commons:Fernando Fader - Autorretrato, 1925.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1935,
+  "title_language": "en",
+  "genre": "Self-portrait",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]

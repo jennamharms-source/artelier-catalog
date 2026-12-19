@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Bodegón",
+  "artist": "Josefa Sanromán",
+  "year": "1858",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bodeg%C3%B3n_-_1858_-_Josefa_Sanroman.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bodeg%C3%B3n_-_1858_-_Josefa_Sanroman.jpg",
+  "source_key": "commons:Bodegón - 1858 - Josefa Sanroman.jpg",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889
+ },
+ {
+  "title": "Interior del estudio de una artista",
+  "artist": "Josefa Sanromán",
+  "year": "1849",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Interior_del_estudio_de_una_artista_-_1849_-_Josefa_Sanrom%C3%A1n_-_Museo_Casa_de_la_Bola.webp?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Interior_del_estudio_de_una_artista_-_1849_-_Josefa_Sanrom%C3%A1n_-_Museo_Casa_de_la_Bola.webp",
+  "source_key": "commons:Interior del estudio de una artista - 1849 - Josefa Sanromán - Museo Casa de la Bola.webp",
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889,
+  "gallery": "Museo Casa de la Bola",
+  "city": "Mexico City"
+ }
+]

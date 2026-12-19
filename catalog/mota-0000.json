@@ -1,0 +1,120 @@
+[
+ {
+  "title": "Landscape of Rio de Janeiro",
+  "artist": "Agostinho José da Mota",
+  "year": "1857",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agostinho_Jos%C3%A9_da_Mota_-_Paisagem_do_Rio_de_Janeiro.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agostinho_Jos%C3%A9_da_Mota_-_Paisagem_do_Rio_de_Janeiro.jpg",
+  "source_key": "wikidata:Q124351088",
+  "same_as": [
+   "commons:Agostinho José da Mota - Paisagem do Rio de Janeiro.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1878,
+  "title_language": "en"
+ },
+ {
+  "title": "Still Life (1858)",
+  "artist": "Agostinho José da Mota",
+  "year": "1858",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agostinho_Jos%C3%A9_da_Mota_-_Natureza-Morta%2C_1858.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agostinho_Jos%C3%A9_da_Mota_-_Natureza-Morta,_1858.jpg",
+  "source_key": "wikidata:Q124355308",
+  "same_as": [
+   "commons:Agostinho José da Mota - Natureza-Morta, 1858.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1878,
+  "title_language": "en",
+  "genre": "Still life",
+  "gallery": "Imperial Museum of Brazil",
+  "city": "Petrópolis"
+ },
+ {
+  "title": "Still life (1868)",
+  "artist": "Agostinho José da Mota",
+  "year": "1868",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agostinho_da_Mota_-_Natureza-morta%2C_1868.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agostinho_da_Mota_-_Natureza-morta,_1868.jpg",
+  "source_key": "wikidata:Q124355471",
+  "same_as": [
+   "commons:Agostinho da Mota - Natureza-morta, 1868.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1878,
+  "title_language": "en",
+  "genre": "Still life",
+  "gallery": "Imperial Museum of Brazil",
+  "city": "Petrópolis"
+ },
+ {
+  "title": "Beduínos",
+  "artist": "Agostinho José da Mota",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agostinho_Jos%C3%A9_da_Mota_-_Bedu%C3%ADnos%2C_Acervo_do_Museu_Paulista_da_USP.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agostinho_Jos%C3%A9_da_Mota_-_Bedu%C3%ADnos,_Acervo_do_Museu_Paulista_da_USP.jpg",
+  "source_key": "wikidata:Q59925470",
+  "same_as": [
+   "commons:Agostinho José da Mota - Beduínos, Acervo do Museu Paulista da USP.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1878,
+  "title_language": "en",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Guitar player at the window",
+  "artist": "Agostinho José da Mota",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior_-_Violeiro_na_Janela_%28estudo%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Violeiro_na_Janela_(estudo).jpg",
+  "source_key": "wikidata:Q125101571",
+  "same_as": [
+   "commons:Almeida Júnior - Violeiro na Janela (estudo).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1878,
+  "title_language": "en"
+ },
+ {
+  "title": "Vista do Rio de Janeiro",
+  "artist": "Agostinho José da Mota",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agostinho_Jos%C3%A9_da_Mota_-_Vista_do_Rio_de_Janeiro.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agostinho_Jos%C3%A9_da_Mota_-_Vista_do_Rio_de_Janeiro.jpg",
+  "source_key": "wikidata:Q124355204",
+  "same_as": [
+   "commons:Agostinho José da Mota - Vista do Rio de Janeiro.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1878,
+  "title_language": "pt"
+ }
+]

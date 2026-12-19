@@ -1,0 +1,44 @@
+[
+ {
+  "title": "View of Rio de Janeiro",
+  "artist": "Alejandro Cicarelli",
+  "year": "1840",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandro_Ciccareli-_View_of_Rio_de_Janeiro_%28Cisneros%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alessandro_Ciccareli-_View_of_Rio_de_Janeiro_(Cisneros).jpg",
+  "source_key": "wikidata:Q52063357",
+  "same_as": [
+   "commons:Alessandro Ciccareli- View of Rio de Janeiro (Cisneros).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1879,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Colección Patricia Phelps de Cisneros"
+ },
+ {
+  "title": "View of Santiago from Peñalolén",
+  "artist": "Alejandro Cicarelli",
+  "year": "1853",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alejandro_Ciccarelli_-_Vista_de_Santiago_desde_Pe%C3%B1alol%C3%A9n.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alejandro_Ciccarelli_-_Vista_de_Santiago_desde_Pe%C3%B1alol%C3%A9n.jpg",
+  "source_key": "wikidata:Q124463021",
+  "same_as": [
+   "commons:Alejandro Ciccarelli - Vista de Santiago desde Peñalolén.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1879,
+  "title_language": "en",
+  "gallery": "Fundación Banco Santander",
+  "city": "Madrid"
+ }
+]

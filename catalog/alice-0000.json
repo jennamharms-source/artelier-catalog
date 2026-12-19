@@ -1,0 +1,22 @@
+[
+ {
+  "title": "The Death of Güemes",
+  "artist": "Antonio Alice",
+  "year": "1910",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_muerte_de_G%C3%BCemes.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_muerte_de_G%C3%BCemes.jpg",
+  "source_key": "wikidata:Q17266469",
+  "same_as": [
+   "commons:La muerte de Güemes.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1943,
+  "title_language": "en",
+  "gallery": "Palacio de la Legislatura de Salta"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "title": "Conquest of Mexico. Reception of Moctezuma",
+  "artist": "Juan González",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conquista_de_M%C3%A9xico._Recibimiento_de_Moctezuma_%28Juan_y_Miguel_Gonz%C3%A1lez%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Conquista_de_M%C3%A9xico._Recibimiento_de_Moctezuma_(Juan_y_Miguel_Gonz%C3%A1lez).jpg",
+  "source_key": "wikidata:Q60023006",
+  "same_as": [
+   "commons:Conquista de México. Recibimiento de Moctezuma (Juan y Miguel González).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1680,
+  "title_language": "en",
+  "gallery": "Prado Museum",
+  "city": "Madrid"
+ },
+ {
+  "title": "Conquista de México",
+  "artist": "Juan González",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Conquista_de_M%C3%A9xico_%28Tabla_14%29%2C_Ollas_de_carne_de_sacrificados_para_sus_sacerdotes._Queman_dos_indios_por_traidores_a_Cort%C3%A9s%2C_Miguel_Gonz%C3%A1lez_%26_Juan_Gonz%C3%A1lez_%281698%29.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Conquista_de_M%C3%A9xico_(Tabla_14),_Ollas_de_carne_de_sacrificados_para_sus_sacerdotes._Queman_dos_indios_por_traidores_a_Cort%C3%A9s,_Miguel_Gonz%C3%A1lez_%26_Juan_Gonz%C3%A1lez_(1698).png",
+  "source_key": "wikidata:Q112762856",
+  "same_as": [
+   "commons:Conquista de México (Tabla 14), Ollas de carne de sacrificados para sus sacerdotes. Queman dos indios por traidores a Cortés, Miguel González & Juan González (1698).png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1680,
+  "title_language": "es",
+  "gallery": "Museo de América",
+  "city": "Madrid"
+ }
+]

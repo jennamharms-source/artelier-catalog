@@ -1,0 +1,97 @@
+[
+ {
+  "title": "Selbstporträt",
+  "artist": "Martin Tovar y Tovar",
+  "year": "1853",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato_1853_by_Mart%C3%ADn_Tovar_y_Tovar.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Self-portrait_of_Mart%C3%ADn_Tovar_y_Tovar_(1853).jpg",
+  "source_key": "wikidata:Q131132136",
+  "same_as": [
+   "commons:Autorretrato 1853 by Martín Tovar y Tovar.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Venezuela",
+  "artist_death_year": 1902,
+  "title_language": "en"
+ },
+ {
+  "title": "Carlota Blanco de Guzmán",
+  "artist": "Martin Tovar y Tovar",
+  "year": "1867",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlota_Blanco_de_Guzm%C3%A1n_by_Mart%C3%ADn_Tovar_y_Tovar.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlota_Blanco_de_Guzm%C3%A1n_by_Mart%C3%ADn_Tovar_y_Tovar.jpg",
+  "source_key": "wikidata:Q138104153",
+  "same_as": [
+   "commons:Carlota Blanco de Guzmán by Martín Tovar y Tovar.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Venezuela",
+  "artist_death_year": 1902,
+  "title_language": "en",
+  "gallery": "National Art Gallery"
+ },
+ {
+  "title": "General Antonio Ricaurte",
+  "artist": "Martin Tovar y Tovar",
+  "year": "1874",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Ricaurte.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Ricaurte.jpg",
+  "source_key": "wikidata:Q128755079",
+  "same_as": [
+   "commons:Antonio Ricaurte.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Venezuela",
+  "artist_death_year": 1902,
+  "title_language": "en"
+ },
+ {
+  "title": "Batalla de Boyaca de Martin y",
+  "artist": "Martin Tovar y Tovar",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg",
+  "source_key": "wikidata:Q131726190",
+  "same_as": [
+   "commons:Batalla de Boyaca de Martin Tovar y Tovar.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Venezuela",
+  "artist_death_year": 1902,
+  "genre": "History",
+  "gallery": "Palacio Federal Legislativo"
+ },
+ {
+  "title": "Boceto para la Batalla de Carabobo",
+  "artist": "Martin Tovar y Tovar",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Boceto_para_la_Batalla_de_Carabobo_by_Mart%C3%ADn_Tovar_y_Tovar.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Boceto_para_la_Batalla_de_Carabobo_by_Mart%C3%ADn_Tovar_y_Tovar.jpg",
+  "source_key": "wikidata:Q134177087",
+  "same_as": [
+   "commons:Boceto para la Batalla de Carabobo by Martín Tovar y Tovar.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-US",
+  "attribution": "Wikimedia Commons",
+  "country": "Venezuela",
+  "artist_death_year": 1902,
+  "gallery": "National Art Gallery"
+ }
+]

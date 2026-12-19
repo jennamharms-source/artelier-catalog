@@ -1,0 +1,104 @@
+[
+ {
+  "title": "Matches!",
+  "artist": "Antônio Firmino Monteiro",
+  "year": "1884",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ant%C3%B4nio_Firmino_Monteiro_-_F%C3%B3sforos.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Firmino_Monteiro_-_F%C3%B3sforos.jpg",
+  "source_key": "wikidata:Q55021111",
+  "same_as": [
+   "commons:Antônio Firmino Monteiro - Fósforos.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en"
+ },
+ {
+  "title": "View of the entrance of the Guanabara Bay",
+  "artist": "Antônio Firmino Monteiro",
+  "year": "1884",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ant%C3%B4nio_Firmino_Monteiro_-_Vista_da_entrada_da_Ba%C3%ADa_de_Guanabara%2C_1884.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Firmino_Monteiro_-_Vista_da_entrada_da_Ba%C3%ADa_de_Guanabara,_1884.JPG",
+  "source_key": "wikidata:Q129262042",
+  "same_as": [
+   "commons:Antônio Firmino Monteiro - Vista da entrada da Baía de Guanabara, 1884.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "gallery": "Museu Antônio Parreiras",
+  "city": "Niterói"
+ },
+ {
+  "title": "Vista da Entrada da Baía do Rio de Janeiro",
+  "artist": "Antônio Firmino Monteiro",
+  "year": "1884",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_da_Entrada_da_Ba%C3%ADa_do_Rio_de_Janeiro_%28MAP%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vista_da_Entrada_da_Ba%C3%ADa_do_Rio_de_Janeiro_(MAP).jpg",
+  "source_key": "wikidata:Q56878486",
+  "same_as": [
+   "commons:Vista da Entrada da Baía do Rio de Janeiro (MAP).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "gallery": "Museu Antônio Parreiras",
+  "city": "Niterói"
+ },
+ {
+  "title": "Landscape",
+  "artist": "Antônio Firmino Monteiro",
+  "year": "1885",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Firmino_Monteiro_-_Paisagem%2C_1885.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Firmino_Monteiro_-_Paisagem,_1885.jpg",
+  "source_key": "wikidata:Q55021193",
+  "same_as": [
+   "commons:Firmino Monteiro - Paisagem, 1885.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "genre": "Landscape"
+ },
+ {
+  "title": "Natureza-morta",
+  "artist": "Antônio Firmino Monteiro",
+  "year": "1885",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Firmino_Monteiro_-_Natureza-morta%2C_1885_%282%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Firmino_Monteiro_-_Natureza-morta,_1885_(2).jpg",
+  "source_key": "wikidata:Q55021306",
+  "same_as": [
+   "commons:Firmino Monteiro - Natureza-morta, 1885 (2).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "pt",
+  "gallery": "Museu Afro Brasil Emanoel Araujo",
+  "city": "São Paulo"
+ }
+]

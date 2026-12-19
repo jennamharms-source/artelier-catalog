@@ -1,0 +1,22 @@
+[
+ {
+  "title": "La muerte de Marat",
+  "artist": "Santiago Rebull",
+  "year": "1875",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebull_-_La_muerte_de_Marat.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rebull_-_La_muerte_de_Marat.jpg",
+  "source_key": "wikidata:Q113588996",
+  "same_as": [
+   "commons:Rebull - La muerte de Marat.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1902,
+  "title_language": "fr",
+  "genre": "History"
+ }
+]

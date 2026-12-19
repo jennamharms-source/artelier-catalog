@@ -1,0 +1,87 @@
+[
+ {
+  "title": "Saint Christopher",
+  "artist": "Melchor Pérez de Holguín",
+  "year": "1710",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melchor_P%C3%A9rez_Holguin_-_Saint_Christopher_-_2018.652.2_-_Metropolitan_Museum_of_Art.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Melchor_P%C3%A9rez_Holguin_-_Saint_Christopher_-_2018.652.2_-_Metropolitan_Museum_of_Art.jpg",
+  "source_key": "wikidata:Q104413131",
+  "same_as": [
+   "commons:Melchor Pérez Holguin - Saint Christopher - 2018.652.2 - Metropolitan Museum of Art.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Bolivia",
+  "artist_death_year": 1732,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "The Metropolitan Museum of Art",
+  "city": "New York"
+ },
+ {
+  "title": "Entrada del Virrey arzobispo Morcillo en Potosí",
+  "artist": "Melchor Pérez de Holguín",
+  "year": "1716",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Entrada_Virrey_Arzobispo_Morcillo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Entrada_Virrey_Arzobispo_Morcillo.jpg",
+  "source_key": "wikidata:Q76754240",
+  "same_as": [
+   "commons:Entrada Virrey Arzobispo Morcillo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Bolivia",
+  "artist_death_year": 1732,
+  "title_language": "en",
+  "gallery": "Museo de América",
+  "city": "Madrid"
+ },
+ {
+  "title": "Saint Peter of Alcántara and Saint Teresa",
+  "artist": "Melchor Pérez de Holguín",
+  "year": "1724",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melchor_P%C3%A9rez_Holgu%C3%ADn_-_Saint_Peter_of_Alc%C3%A1ntara_and_Saint_Teresa_-_A1837_-_Hispanic_Society_of_America.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Melchor_P%C3%A9rez_Holgu%C3%ADn_-_Saint_Peter_of_Alc%C3%A1ntara_and_Saint_Teresa_-_A1837_-_Hispanic_Society_of_America.jpg",
+  "source_key": "wikidata:Q105611650",
+  "same_as": [
+   "commons:Melchor Pérez Holguín - Saint Peter of Alcántara and Saint Teresa - A1837 - Hispanic Society of America.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Bolivia",
+  "artist_death_year": 1732,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ },
+ {
+  "title": "Virgin of the Rosary",
+  "artist": "Melchor Pérez de Holguín",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Melchor_P%C3%A9rez_Holgu%C3%ADn_-_Virgin_of_the_Rosary_-_1994.37.3_-_Dallas_Museum_of_Art.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Melchor_P%C3%A9rez_Holgu%C3%ADn_-_Virgin_of_the_Rosary_-_1994.37.3_-_Dallas_Museum_of_Art.jpg",
+  "source_key": "wikidata:Q79136024",
+  "same_as": [
+   "commons:Melchor Pérez Holguín - Virgin of the Rosary - 1994.37.3 - Dallas Museum of Art.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Bolivia",
+  "artist_death_year": 1732,
+  "title_language": "en",
+  "gallery": "Dallas Museum of Art",
+  "city": "Dallas"
+ }
+]

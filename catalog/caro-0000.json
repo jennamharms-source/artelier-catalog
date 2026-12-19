@@ -1,0 +1,65 @@
+[
+ {
+  "title": "Abdication of O'Higgins",
+  "artist": "Manuel Antonio Caro",
+  "year": "1875",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdicaci%C3%B3n_de_O%C2%B4higgins.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abdicaci%C3%B3n_de_O%C2%B4higgins.jpg",
+  "source_key": "wikidata:Q112066763",
+  "same_as": [
+   "commons:Abdicación de O´higgins.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1903,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Chilean National History Museum"
+ },
+ {
+  "title": "Abdication of Supreme Director Bernardo O'Higgins",
+  "artist": "Manuel Antonio Caro",
+  "year": "1875",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdicaci%C3%B3n_de_O%C2%B4Higgins_%2829880203695%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abdicaci%C3%B3n_de_O%C2%B4Higgins_(29880203695).jpg",
+  "source_key": "wikidata:Q99607342",
+  "same_as": [
+   "commons:Abdicación de O´Higgins (29880203695).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1903,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Chilean National History Museum"
+ },
+ {
+  "title": "Retrato de Arturo Edwards Ross",
+  "artist": "Manuel Antonio Caro",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Caro%2C_Manuel_Antonio_-_Retrato_de_Arturo_Edwards_Ross_01.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Caro,_Manuel_Antonio_-_Retrato_de_Arturo_Edwards_Ross_01.jpg",
+  "source_key": "wikidata:Q137711341",
+  "same_as": [
+   "commons:Caro, Manuel Antonio - Retrato de Arturo Edwards Ross 01.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Chile",
+  "artist_death_year": 1903,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "Museo de Bellas Artes de Valparaíso",
+  "city": "Valparaíso"
+ }
+]

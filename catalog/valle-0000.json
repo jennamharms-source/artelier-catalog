@@ -1,0 +1,43 @@
+[
+ {
+  "title": "Indians with Herd and Oxen",
+  "artist": "Ángel della Valle",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Indios_con_tropilla_y_bueyes_-_%C3%81ngel_Della_Valle_-_Google_Arts_%26_Culture.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Indios_con_tropilla_y_bueyes_-_%C3%81ngel_Della_Valle_-_Google_Arts_%26_Culture.jpg",
+  "source_key": "wikidata:Q135472541",
+  "same_as": [
+   "commons:Indios con tropilla y bueyes - Ángel Della Valle - Google Arts & Culture.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1903,
+  "title_language": "en",
+  "genre": "Genre scene",
+  "gallery": "AMALITA Collection",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "The Game of Pato",
+  "artist": "Ángel della Valle",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%81ngel_DELLA_Valle_-_El_juego_del_pato_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_DELLA_Valle_-_El_juego_del_pato_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q17630215",
+  "same_as": [
+   "commons:Ángel DELLA Valle - El juego del pato - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1903,
+  "title_language": "en",
+  "gallery": "National Museum of Fine Arts, Argentina",
+  "city": "Buenos Aires"
+ }
+]

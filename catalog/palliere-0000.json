@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Carretas en los suburbios",
+  "artist": "Juan León Pallière",
+  "year": "1850",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carretas_en_los_suburbios_%281850%29.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carretas_en_los_suburbios_(1850).png",
+  "source_key": "wikidata:Q138307330",
+  "same_as": [
+   "commons:Carretas en los suburbios (1850).png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1887,
+  "title_language": "es"
+ },
+ {
+  "title": "Camino al reñidero",
+  "artist": "Juan León Pallière",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_al_re%C3%B1idero.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Camino_al_re%C3%B1idero.jpg",
+  "source_key": "wikidata:Q135973572",
+  "same_as": [
+   "commons:Camino al reñidero.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1887,
+  "title_language": "es"
+ }
+]

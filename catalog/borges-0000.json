@@ -1,0 +1,43 @@
+[
+ {
+  "title": "Paisagem - Olaria",
+  "artist": "Pedro Alexandrino Borges",
+  "year": "1894",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Borges%2C_Pedro_Alexandrino_-_Paisagem_-_Olaria.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Borges,_Pedro_Alexandrino_-_Paisagem_-_Olaria.jpg",
+  "source_key": "wikidata:Q52302907",
+  "same_as": [
+   "commons:Borges, Pedro Alexandrino - Paisagem - Olaria.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1942,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Retrato de Júlio Conceição (Piracicaba)",
+  "artist": "Pedro Alexandrino Borges",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Borges%2C_Pedro_Alexandrino_-_Retrato_de_J%C3%BAlio_Concei%C3%A7%C3%A3o_%28Piracicaba%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Borges,_Pedro_Alexandrino_-_Retrato_de_J%C3%BAlio_Concei%C3%A7%C3%A3o_(Piracicaba).jpg",
+  "source_key": "wikidata:Q52302600",
+  "same_as": [
+   "commons:Borges, Pedro Alexandrino - Retrato de Júlio Conceição (Piracicaba).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1942,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Paulista collection"
+ }
+]

@@ -1,0 +1,83 @@
+[
+ {
+  "title": "Viejo republicano",
+  "artist": "Rebeca Oquendo",
+  "year": "1878",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viejo_republicano.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Viejo_republicano.jpg",
+  "source_key": "wikidata:Q123479623",
+  "same_as": [
+   "commons:Viejo republicano.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1941,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "National Museum of Archaeology, Anthropology, and History of Peru"
+ },
+ {
+  "title": "Bambino napolitano",
+  "artist": "Rebeca Oquendo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bambino_napolitano_de_Rebeca_Oquendo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bambino_napolitano_de_Rebeca_Oquendo.jpg",
+  "source_key": "wikidata:Q123486031",
+  "same_as": [
+   "commons:Bambino napolitano de Rebeca Oquendo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1941,
+  "title_language": "en",
+  "gallery": "National Museum of Archaeology, Anthropology, and History of Peru"
+ },
+ {
+  "title": "Margarita",
+  "artist": "Rebeca Oquendo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Margarita_de_Rebeca_Oquendo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Margarita_de_Rebeca_Oquendo.jpg",
+  "source_key": "wikidata:Q123473610",
+  "same_as": [
+   "commons:Margarita de Rebeca Oquendo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1941,
+  "title_language": "es",
+  "gallery": "Torre Tagle Palace",
+  "city": "Lima"
+ },
+ {
+  "title": "Retrato de Sara Oquendo",
+  "artist": "Rebeca Oquendo",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Sara_Oquendo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Sara_Oquendo.jpg",
+  "source_key": "wikidata:Q123473766",
+  "same_as": [
+   "commons:Retrato de Sara Oquendo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1941,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ }
+]

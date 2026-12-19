@@ -1,0 +1,40 @@
+[
+ {
+  "title": "The Nude Ballerina",
+  "artist": "Ángel Zárraga",
+  "year": "1907",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%81ngel_Z%C3%A1rraga_-_The_Naked_Dancer_-_1907-09.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Z%C3%A1rraga_-_The_Naked_Dancer_-_1907-09.jpg",
+  "source_key": "wikidata:Q66545486",
+  "same_as": [
+   "commons:Ángel Zárraga - The Naked Dancer - 1907-09.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-US-expired",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1946,
+  "title_language": "en",
+  "genre": "Nude"
+ },
+ {
+  "title": "Andromeda",
+  "artist": "Ángel Zárraga",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Androm%C3%A8de_.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Androm%C3%A8de_.jpg",
+  "source_key": "wikidata:Q105426777",
+  "same_as": [
+   "commons:Andromède .jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1946,
+  "title_language": "en"
+ }
+]

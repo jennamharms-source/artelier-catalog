@@ -1,0 +1,65 @@
+[
+ {
+  "title": "Seascape (1915)",
+  "artist": "Mário Navarro da Costa",
+  "year": "1915",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Navarro_da_Costa_-_Marinha%2C_1915.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Navarro_da_Costa_-_Marinha,_1915.jpg",
+  "source_key": "wikidata:Q112066362",
+  "same_as": [
+   "commons:Mário Navarro da Costa - Marinha, 1915.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1931,
+  "title_language": "en",
+  "gallery": "Museu de História e Artes do Estado do Rio de Janeiro",
+  "city": "Niterói"
+ },
+ {
+  "title": "Paquetá",
+  "artist": "Mário Navarro da Costa",
+  "year": "1917",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Navarro_da_Costa_-_Paquet%C3%A1%2C_1917.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Navarro_da_Costa_-_Paquet%C3%A1,_1917.jpg",
+  "source_key": "wikidata:Q112066370",
+  "same_as": [
+   "commons:Mário Navarro da Costa - Paquetá, 1917.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1931,
+  "title_language": "en",
+  "gallery": "Museu Antônio Parreiras",
+  "city": "Niterói"
+ },
+ {
+  "title": "Summer Sun, Venice, Titian's house",
+  "artist": "Mário Navarro da Costa",
+  "year": "1923",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Navarro_da_Costa_-_Sol_de_Ver%C3%A3o%2C_Veneza%2C_Casa_de_Tiziano%2C_1923.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Navarro_da_Costa_-_Sol_de_Ver%C3%A3o,_Veneza,_Casa_de_Tiziano,_1923.jpg",
+  "source_key": "wikidata:Q112066375",
+  "same_as": [
+   "commons:Mário Navarro da Costa - Sol de Verão, Veneza, Casa de Tiziano, 1923.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1931,
+  "title_language": "en",
+  "gallery": "Itamaraty Historical and Diplomatic Museum",
+  "city": "Rio de Janeiro"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "title": "(Choupana com sol ao fundo)",
+  "artist": "Carlo De Servi",
+  "year": "1890",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Choupana_com_sol_ao_fundo%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:(Choupana_com_sol_ao_fundo),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096622",
+  "same_as": [
+   "commons:(Choupana com sol ao fundo), da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Retrato de Dona Veridiana Prado",
+  "artist": "Carlo De Servi",
+  "year": "1899",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Servi%2C_Carlo_de_-_Retrato_de_Dona_Veridiana_Prado.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Servi,_Carlo_de_-_Retrato_de_Dona_Veridiana_Prado.jpg",
+  "source_key": "wikidata:Q52302809",
+  "same_as": [
+   "commons:Servi, Carlo de - Retrato de Dona Veridiana Prado.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Paulista collection"
+ },
+ {
+  "title": "Figura de mulher",
+  "artist": "Carlo De Servi",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Figura_de_mulher%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Figura_de_mulher,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096538",
+  "same_as": [
+   "commons:Figura de mulher, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Retrato do Dr. Bernardino de Campos",
+  "artist": "Carlo De Servi",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Servi%2C_Carlo_de_-_Retrato_do_Dr._Bernardino_de_Campos.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Servi,_Carlo_de_-_Retrato_do_Dr._Bernardino_de_Campos.jpg",
+  "source_key": "wikidata:Q52301989",
+  "same_as": [
+   "commons:Servi, Carlo de - Retrato do Dr. Bernardino de Campos.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Retrato do Conselheiro Rodrigues Alves",
+  "artist": "Carlo De Servi",
+  "year": "1913",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Servi%2C_Carlo_de_-_Retrato_do_Conselheiro_Rodrigues_Alves_%28cropped%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Servi,_Carlo_de_-_Retrato_do_Conselheiro_Rodrigues_Alves_(cropped).jpg",
+  "source_key": "wikidata:Q52302610",
+  "same_as": [
+   "commons:Servi, Carlo de - Retrato do Conselheiro Rodrigues Alves (cropped).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Paulista Museum Fund Collection"
+ }
+]

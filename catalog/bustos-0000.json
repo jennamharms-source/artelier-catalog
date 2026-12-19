@@ -1,0 +1,24 @@
+[
+ {
+  "title": "Retrato de Dolores Hoyos",
+  "artist": "Hermenegildo Bustos",
+  "year": "1864",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hermenegildo_Bustos_-_Portrait_of_Dolores_Hollos.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hermenegildo_Bustos_-_Portrait_of_Dolores_Hollos.jpg",
+  "source_key": "wikidata:Q122165302",
+  "same_as": [
+   "commons:Hermenegildo Bustos - Portrait of Dolores Hollos.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1907,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Colección Andrés Blaisten",
+  "city": "Mexico City"
+ }
+]

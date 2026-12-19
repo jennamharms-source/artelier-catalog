@@ -1,0 +1,86 @@
+[
+ {
+  "title": "The Spinner",
+  "artist": "Francisco Laso",
+  "year": "1849",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Laso_-_The_Spinner_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Laso_-_The_Spinner_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q18689485",
+  "same_as": [
+   "commons:Francisco Laso - The Spinner - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1869,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ },
+ {
+  "title": "Dweller in the Cordillera",
+  "artist": "Francisco Laso",
+  "year": "1855",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Laso_-_Indio_alfarero.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Laso_-_Indio_alfarero.jpg",
+  "source_key": "wikidata:Q76003099",
+  "same_as": [
+   "commons:Francisco Laso - Indio alfarero.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1869,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ },
+ {
+  "title": "The Laundress",
+  "artist": "Francisco Laso",
+  "year": "1858",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Laso_-_The_Laundress_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Laso_-_The_Laundress_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q18689397",
+  "same_as": [
+   "commons:Francisco Laso - The Laundress - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1869,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ },
+ {
+  "title": "The Three Races or Equality before the Law",
+  "artist": "Francisco Laso",
+  "year": "1859",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Laso_-_The_Three_Races_or_Equality_before_the_Law_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Laso_-_The_Three_Races_or_Equality_before_the_Law_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q18689460",
+  "same_as": [
+   "commons:Francisco Laso - The Three Races or Equality before the Law - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1869,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ }
+]

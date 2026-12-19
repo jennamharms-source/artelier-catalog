@@ -1,0 +1,20 @@
+[
+ {
+  "title": "Potters",
+  "artist": "Alfredo Ramos Martínez",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ALFAREROS_.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ALFAREROS_.jpg",
+  "source_key": "wikidata:Q105512526",
+  "same_as": [
+   "commons:ALFAREROS .jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1946,
+  "title_language": "en"
+ }
+]

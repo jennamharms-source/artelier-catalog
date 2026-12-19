@@ -1,0 +1,59 @@
+[
+ {
+  "title": "Kapelle von Guadalupe - Hochgelegene Kirche in Mexiko",
+  "artist": "August Lohr",
+  "year": "1890",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/August_Lohr_Kapelle_von_Guadalupe_1890.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:August_Lohr_Kapelle_von_Guadalupe_1890.jpg",
+  "source_key": "wikidata:Q130744810",
+  "same_as": [
+   "commons:August Lohr Kapelle von Guadalupe 1890.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1920,
+  "title_language": "de"
+ },
+ {
+  "title": "Xalapa",
+  "artist": "August Lohr",
+  "year": "1891",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/August_Lohr_Jalapa_1891.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:August_Lohr_Jalapa_1891.jpg",
+  "source_key": "wikidata:Q130744812",
+  "same_as": [
+   "commons:August Lohr Jalapa 1891.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1920,
+  "title_language": "en"
+ },
+ {
+  "title": "Platz vor einer Kirche (Mexiko)",
+  "artist": "August Lohr",
+  "year": "1920",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/August_Lohr_Mexiko_Platz_vor_einer_Kirche.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:August_Lohr_Mexiko_Platz_vor_einer_Kirche.jpg",
+  "source_key": "wikidata:Q130772590",
+  "same_as": [
+   "commons:August Lohr Mexiko Platz vor einer Kirche.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1920,
+  "title_language": "de"
+ }
+]

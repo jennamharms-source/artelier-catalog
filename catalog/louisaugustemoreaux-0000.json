@@ -1,0 +1,64 @@
+[
+ {
+  "title": "Dom Pedro II (2)",
+  "artist": "Louis-Auguste Moreaux",
+  "year": "1840",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dom_Pedro_II_%282%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dom_Pedro_II_(2),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62097013",
+  "same_as": [
+   "commons:Dom Pedro II (2), da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1877,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Capitão de Fragata Henrique Antônio Baptista",
+  "artist": "Louis-Auguste Moreaux",
+  "year": "1875",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Capit%C3%A3o_de_Fragata_Henrique_Ant%C3%B4nio_Baptista%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Capit%C3%A3o_de_Fragata_Henrique_Ant%C3%B4nio_Baptista,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62092119",
+  "same_as": [
+   "commons:Capitão de Fragata Henrique Antônio Baptista, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1877,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "O escritor Alfredo d'Escragnolle Taunay (1843-1899)",
+  "artist": "Louis-Auguste Moreaux",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfredo_Taunay.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alfredo_Taunay.JPG",
+  "source_key": "wikidata:Q124842318",
+  "same_as": [
+   "commons:Alfredo Taunay.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1877,
+  "title_language": "pt",
+  "gallery": "Imperial Museum of Brazil",
+  "city": "Petrópolis"
+ }
+]

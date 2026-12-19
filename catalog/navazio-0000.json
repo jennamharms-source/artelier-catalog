@@ -1,0 +1,43 @@
+[
+ {
+  "title": "Gray Moment",
+  "artist": "Walter de Navazio",
+  "year": "1913",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter_de_Navazio_-_Momento_gris_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Walter_de_Navazio_-_Momento_gris_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q27954352",
+  "same_as": [
+   "commons:Walter de Navazio - Momento gris - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1921,
+  "title_language": "en",
+  "gallery": "National Museum of Fine Arts, Argentina",
+  "city": "Buenos Aires"
+ },
+ {
+  "title": "Alamos",
+  "artist": "Walter de Navazio",
+  "year": "1921",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walter_de_Navazio_-_Alamos.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Walter_de_Navazio_-_Alamos.jpg",
+  "source_key": "wikidata:Q55582859",
+  "same_as": [
+   "commons:Walter de Navazio - Alamos.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1921,
+  "title_language": "en",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]

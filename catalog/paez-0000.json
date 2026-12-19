@@ -1,0 +1,46 @@
+[
+ {
+  "title": "Annunciation and Saints",
+  "artist": "José de Páez",
+  "year": "1755",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_de_P%C3%A1ez_-_Annunciation_and_Saints_-_A3074_-_Hispanic_Society_of_America.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_P%C3%A1ez_-_Annunciation_and_Saints_-_A3074_-_Hispanic_Society_of_America.jpg",
+  "source_key": "wikidata:Q105611090",
+  "same_as": [
+   "commons:José de Páez - Annunciation and Saints - A3074 - Hispanic Society of America.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1790,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ },
+ {
+  "title": "Allegory of the Continents: Asia and Africa",
+  "artist": "José de Páez",
+  "year": "1775",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_de_P%C3%A1ez_-_Allegory_of_the_Continents%2C_Asia_and_Africa_-_LA2210_-_Hispanic_Society_of_America.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_P%C3%A1ez_-_Allegory_of_the_Continents,_Asia_and_Africa_-_LA2210_-_Hispanic_Society_of_America.jpg",
+  "source_key": "wikidata:Q105611590",
+  "same_as": [
+   "commons:José de Páez - Allegory of the Continents, Asia and Africa - LA2210 - Hispanic Society of America.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1790,
+  "title_language": "en",
+  "genre": "Allegory",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ }
+]

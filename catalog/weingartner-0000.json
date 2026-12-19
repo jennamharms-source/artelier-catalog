@@ -1,0 +1,83 @@
+[
+ {
+  "title": "Ballerinas",
+  "artist": "Pedro Weingärtner",
+  "year": "1896",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bailarinas_Pedro_Weing%C3%A4rtner.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bailarinas_Pedro_Weing%C3%A4rtner.jpg",
+  "source_key": "wikidata:Q110842921",
+  "same_as": [
+   "commons:Bailarinas Pedro Weingärtner.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1929,
+  "title_language": "en",
+  "gallery": "Pinacoteca Barão de Santo Ângelo",
+  "city": "Porto Alegre"
+ },
+ {
+  "title": "Pompeianas no Frigirarium",
+  "artist": "Pedro Weingärtner",
+  "year": "1897",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Weing%C3%A4rtner_-_Pompeianas_no_Frigirarium%2C_1897.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Weing%C3%A4rtner_-_Pompeianas_no_Frigirarium,_1897.jpg",
+  "source_key": "wikidata:Q112052168",
+  "same_as": [
+   "commons:Pedro Weingärtner - Pompeianas no Frigirarium, 1897.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1929,
+  "title_language": "pt",
+  "gallery": "Pinacoteca APLUB"
+ },
+ {
+  "title": "Caçadora de Borboletas",
+  "artist": "Pedro Weingärtner",
+  "year": "1904",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Weing%C3%A4rtner_Ca%C3%A7adora_de_borboletas.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Weing%C3%A4rtner_Ca%C3%A7adora_de_borboletas.jpg",
+  "source_key": "wikidata:Q112052139",
+  "same_as": [
+   "commons:Pedro Weingärtner Caçadora de borboletas.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1929,
+  "title_language": "pt",
+  "gallery": "Pinacoteca APLUB"
+ },
+ {
+  "title": "No Caldarium - Ninfas surpreendidas",
+  "artist": "Pedro Weingärtner",
+  "year": "1908",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Weing%C3%A4rtner_-_No_Caldarium%2C_1900.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Weing%C3%A4rtner_-_No_Caldarium,_1900.jpg",
+  "source_key": "wikidata:Q112052341",
+  "same_as": [
+   "commons:Pedro Weingärtner - No Caldarium, 1900.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1929,
+  "title_language": "pt",
+  "gallery": "Pinacoteca APLUB"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "title": "Esquadra americana",
+  "artist": "Gustavo Dall'Ara",
+  "year": "1908",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Esquadra_americana%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Esquadra_americana,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096769",
+  "same_as": [
+   "commons:Esquadra americana, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1923,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Museu Histórico Nacional collection"
+ }
+]

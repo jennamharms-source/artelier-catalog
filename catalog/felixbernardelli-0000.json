@@ -1,0 +1,82 @@
+[
+ {
+  "title": "Arredores de Guadalajara (México)",
+  "artist": "Felix Bernardelli",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Atiliano_Bernardelli_-_Arredores_de_Guadalajara_%28M%C3%A9xico%29%2C_Acervo_do_Museu_Paulista_da_USP.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Atiliano_Bernardelli_-_Arredores_de_Guadalajara_(M%C3%A9xico),_Acervo_do_Museu_Paulista_da_USP.jpg",
+  "source_key": "wikidata:Q42713655",
+  "same_as": [
+   "commons:Félix Atiliano Bernardelli - Arredores de Guadalajara (México), Acervo do Museu Paulista da USP.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1908,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Museu Paulista collection"
+ },
+ {
+  "title": "Chioggia",
+  "artist": "Felix Bernardelli",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Bernardelli_-_Chioggia.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bernardelli_-_Chioggia.jpg",
+  "source_key": "wikidata:Q114975119",
+  "same_as": [
+   "commons:Félix Bernardelli - Chioggia.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1908,
+  "title_language": "en",
+  "gallery": "Museu Antônio Parreiras",
+  "city": "Niterói"
+ },
+ {
+  "title": "Lago de Chapala - México",
+  "artist": "Felix Bernardelli",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Atiliano_Bernardelli_-_Lago_de_Chapala_-_M%C3%A9xico%2C_Acervo_do_Museu_Paulista_da_USP_%28cropped%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Atiliano_Bernardelli_-_Lago_de_Chapala_-_M%C3%A9xico,_Acervo_do_Museu_Paulista_da_USP_(cropped).jpg",
+  "source_key": "wikidata:Q42713666",
+  "same_as": [
+   "commons:Félix Atiliano Bernardelli - Lago de Chapala - México, Acervo do Museu Paulista da USP (cropped).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1908,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Museu Paulista collection"
+ },
+ {
+  "title": "Mexican Dance",
+  "artist": "Felix Bernardelli",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/F%C3%A9lix_Bernardelli_-_Dan%C3%A7a_Mexicana.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bernardelli_-_Dan%C3%A7a_Mexicana.jpg",
+  "source_key": "wikidata:Q43229587",
+  "same_as": [
+   "commons:Félix Bernardelli - Dança Mexicana.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1908,
+  "title_language": "en",
+  "gallery": "Mariano Procópio Museum",
+  "city": "Juiz de Fora"
+ }
+]

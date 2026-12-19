@@ -1,0 +1,78 @@
+[
+ {
+  "title": "Juca Pato",
+  "artist": "Belmonte",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juca_Pato%2C_de_Belmonte.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Juca_Pato,_de_Belmonte.jpg",
+  "source_key": "wikidata:Q58336197",
+  "same_as": [
+   "commons:Juca Pato, de Belmonte.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en"
+ },
+ {
+  "title": "Princesa Isabel - a Redentora - (Distribuição do Departamento Estadual de Informações, S. Paulo)",
+  "artist": "Belmonte",
+  "medium": "Print",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princesa_Isabel_-_a_Redentora_-_%28Distribui%C3%A7%C3%A3o_do_Departamento_Estadual_de_Informa%C3%A7%C3%B5es%2C_S._Paulo%29_%283%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Princesa_Isabel_-_a_Redentora_-_(Distribui%C3%A7%C3%A3o_do_Departamento_Estadual_de_Informa%C3%A7%C3%B5es,_S._Paulo)_(3).jpg",
+  "source_key": "wikidata:Q55763489",
+  "same_as": [
+   "commons:Princesa Isabel - a Redentora - (Distribuição do Departamento Estadual de Informações, S. Paulo) (3).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "gallery": "João Baptista de Campos Aguirra Collection"
+ },
+ {
+  "title": "Princesa Isabel - a Redentora - (Distribuição do Departamento Estadual de Informações, S. Paulo) (2)",
+  "artist": "Belmonte",
+  "medium": "Print",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princesa_Isabel_-_a_Redentora_-_%28Distribui%C3%A7%C3%A3o_do_Departamento_Estadual_de_Informa%C3%A7%C3%B5es%2C_S._Paulo%29_%282%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Princesa_Isabel_-_a_Redentora_-_(Distribui%C3%A7%C3%A3o_do_Departamento_Estadual_de_Informa%C3%A7%C3%B5es,_S._Paulo)_(2).jpg",
+  "source_key": "wikidata:Q55763490",
+  "same_as": [
+   "commons:Princesa Isabel - a Redentora - (Distribuição do Departamento Estadual de Informações, S. Paulo) (2).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "gallery": "Museu Paulista collection"
+ },
+ {
+  "title": "Princesa Isabel - a Redentora - (Distribuição do Departamento Estadual de Informações, S. Paulo) (3)",
+  "artist": "Belmonte",
+  "medium": "Print",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Princesa_Isabel_-_a_Redentora_-_%28Distribui%C3%A7%C3%A3o_do_Departamento_Estadual_de_Informa%C3%A7%C3%B5es%2C_S._Paulo%29_%281%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Princesa_Isabel_-_a_Redentora_-_(Distribui%C3%A7%C3%A3o_do_Departamento_Estadual_de_Informa%C3%A7%C3%B5es,_S._Paulo)_(1).jpg",
+  "source_key": "wikidata:Q55763491",
+  "same_as": [
+   "commons:Princesa Isabel - a Redentora - (Distribuição do Departamento Estadual de Informações, S. Paulo) (1).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1947,
+  "title_language": "en",
+  "gallery": "Postcards Collection of Paulista Museum",
+  "city": "São Paulo"
+ }
+]

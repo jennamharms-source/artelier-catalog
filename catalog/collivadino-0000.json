@@ -1,0 +1,21 @@
+[
+ {
+  "title": "Factories",
+  "artist": "Pío Collivadino",
+  "year": "1914",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Usinas_collivadino.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Usinas_collivadino.jpg",
+  "source_key": "wikidata:Q113761993",
+  "same_as": [
+   "commons:Usinas collivadino.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1945,
+  "title_language": "en"
+ }
+]

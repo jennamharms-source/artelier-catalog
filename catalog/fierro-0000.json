@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Lady bathing at Chorrillos",
+  "artist": "Pancho Fierro",
+  "year": "1840",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Fierro_-_Lady_bathing_at_Chorrillos_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Fierro_-_Lady_bathing_at_Chorrillos_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q28802754",
+  "same_as": [
+   "commons:Francisco Fierro - Lady bathing at Chorrillos - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1879,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ },
+ {
+  "title": "Tapada limeña",
+  "artist": "Pancho Fierro",
+  "year": "1840",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Fierro_-_Tapada_lime%C3%B1a_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Fierro_-_Tapada_lime%C3%B1a_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q28802755",
+  "same_as": [
+   "commons:Francisco Fierro - Tapada limeña - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1879,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "title": "Panorama de São Luiz do Maranhão",
+  "artist": "Giuseppe Leone Righini",
+  "year": "1863",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_de_S%C3%A3o_Luiz_do_Maranh%C3%A3o%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_de_S%C3%A3o_Luiz_do_Maranh%C3%A3o,_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59857319",
+  "same_as": [
+   "commons:Panorama de São Luiz do Maranhão, da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1884,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Brasiliana Itaú Collection",
+  "city": "São Paulo"
+ },
+ {
+  "title": "Vista panorâmica da baía de Belém",
+  "artist": "Giuseppe Leone Righini",
+  "year": "1870",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_panor%C3%A2mica_da_ba%C3%ADa_de_Bel%C3%A9m%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A2mica_da_ba%C3%ADa_de_Bel%C3%A9m,_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59829090",
+  "same_as": [
+   "commons:Vista panorâmica da baía de Belém, da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1884,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Brasiliana Itaú Collection",
+  "city": "São Paulo"
+ }
+]

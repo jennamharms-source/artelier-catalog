@@ -1,0 +1,83 @@
+[
+ {
+  "title": "Marechal Floriano Peixoto",
+  "artist": "Eduardo de Sá",
+  "year": "1894",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marechal_Floriano_Peixoto%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Marechal_Floriano_Peixoto,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096639",
+  "same_as": [
+   "commons:Marechal Floriano Peixoto, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1940,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "A Fundação da Pátria Brasileira",
+  "artist": "Eduardo de Sá",
+  "year": "1899",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Funda%C3%A7%C3%A3o_da_P%C3%A1tria_Brasileira_%28Eduardo_S%C3%A1%2C_1899%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_Funda%C3%A7%C3%A3o_da_P%C3%A1tria_Brasileira_(Eduardo_S%C3%A1,_1899).jpg",
+  "source_key": "wikidata:Q132010384",
+  "same_as": [
+   "commons:A Fundação da Pátria Brasileira (Eduardo Sá, 1899).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1940,
+  "title_language": "en",
+  "gallery": "Pedro Ernesto Palace",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Leitura da sentença dos inconfidentes",
+  "artist": "Eduardo de Sá",
+  "year": "1921",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leitura_da_senten%C3%A7a_dos_inconfidentes%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Leitura_da_senten%C3%A7a_dos_inconfidentes,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096768",
+  "same_as": [
+   "commons:Leitura da sentença dos inconfidentes, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1940,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "View of the Entrance of Guanabara Bay",
+  "artist": "Eduardo de Sá",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_de_S%C3%A1_-_Vista_da_Entrada_da_Ba%C3%ADa_de_Guanabara.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_de_S%C3%A1_-_Vista_da_Entrada_da_Ba%C3%ADa_de_Guanabara.jpg",
+  "source_key": "wikidata:Q104920384",
+  "same_as": [
+   "commons:Eduardo de Sá - Vista da Entrada da Baía de Guanabara.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1940,
+  "title_language": "en"
+ }
+]

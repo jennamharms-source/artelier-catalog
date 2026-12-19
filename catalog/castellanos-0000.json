@@ -1,0 +1,42 @@
+[
+ {
+  "title": "La dama del abanico",
+  "artist": "Carlos Alberto Castellanos",
+  "year": "1914",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Alberto_Castellanos_-_La_dama_del_abanico.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_Castellanos_-_La_dama_del_abanico.png",
+  "source_key": "wikidata:Q136334492",
+  "same_as": [
+   "commons:Carlos Alberto Castellanos - La dama del abanico.png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1945,
+  "title_language": "es",
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "Tamborilero",
+  "artist": "Carlos Alberto Castellanos",
+  "year": "1940",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Alberto_Castellanos_-_Tamborilero.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_Castellanos_-_Tamborilero.jpg",
+  "source_key": "wikidata:Q136334521",
+  "same_as": [
+   "commons:Carlos Alberto Castellanos - Tamborilero.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1945,
+  "title_language": "es",
+  "gallery": "National Museum of Visual Arts"
+ }
+]

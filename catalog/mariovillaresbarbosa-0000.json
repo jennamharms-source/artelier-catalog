@@ -1,0 +1,39 @@
+[
+ {
+  "title": "Jardim de Luxemburgo",
+  "artist": "Mário Villares Barbosa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Barbosa_-_Jardim_de_Luxemburgo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Barbosa_-_Jardim_de_Luxemburgo.jpg",
+  "source_key": "wikidata:Q131379268",
+  "same_as": [
+   "commons:Mário Barbosa - Jardim de Luxemburgo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1917,
+  "title_language": "pt"
+ },
+ {
+  "title": "Nude study",
+  "artist": "Mário Villares Barbosa",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1rio_Barbosa_-_Estudo_de_nu.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Barbosa_-_Estudo_de_nu.jpg",
+  "source_key": "wikidata:Q131391052",
+  "same_as": [
+   "commons:Mário Barbosa - Estudo de nu.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1917,
+  "title_language": "en",
+  "genre": "Nude"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "title": "Tenente-Coronel José Carlos de Carvalho (2)",
+  "artist": "Antônio de Souza Lobo",
+  "year": "1873",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenente-Coronel_Jos%C3%A9_Carlos_de_Carvalho_%282%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tenente-Coronel_Jos%C3%A9_Carlos_de_Carvalho_(2),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096835",
+  "same_as": [
+   "commons:Tenente-Coronel José Carlos de Carvalho (2), da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1909,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Busto de Moça",
+  "artist": "Antônio de Souza Lobo",
+  "year": "1878",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Busto_de_Mo%C3%A7a%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Busto_de_Mo%C3%A7a,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096714",
+  "same_as": [
+   "commons:Busto de Moça, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1909,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Retrato de D. Pedro II, 1879",
+  "artist": "Antônio de Souza Lobo",
+  "year": "1878",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lobo%2C_Antonio_Ara%C3%BAjo_Souza_-_Retrato_de_D.Pedro_II%2C_1879.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lobo,_Antonio_Ara%C3%BAjo_Souza_-_Retrato_de_D.Pedro_II,_1879.jpg",
+  "source_key": "wikidata:Q52302055",
+  "same_as": [
+   "commons:Lobo, Antonio Araújo Souza - Retrato de D.Pedro II, 1879.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1909,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Paulista Museum Fund Collection"
+ }
+]

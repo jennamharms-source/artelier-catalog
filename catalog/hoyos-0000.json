@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Leonor Rivas Mercado de Torres Adalid",
+  "artist": "Juan Cordero de Hoyos",
+  "year": "1860",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonor_Rivas_Mercado_de_Torres_Adalid.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Leonor_Rivas_Mercado_de_Torres_Adalid.jpg",
+  "source_key": "wikidata:Q111337445",
+  "same_as": [
+   "commons:Leonor Rivas Mercado de Torres Adalid.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1884,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museo Nacional de Historia",
+  "city": "Mexico City"
+ },
+ {
+  "title": "Portrait of a Woman with a Dog and a Letter",
+  "artist": "Juan Cordero de Hoyos",
+  "year": "1884",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordero-letter.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cordero-letter.jpg",
+  "source_key": "wikidata:Q139256372",
+  "same_as": [
+   "commons:Cordero-letter.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1884,
+  "title_language": "en",
+  "genre": "Portrait"
+ }
+]

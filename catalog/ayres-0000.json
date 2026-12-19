@@ -1,0 +1,86 @@
+[
+ {
+  "title": "Retrato da Baronesa de Sabará",
+  "artist": "Campos Ayres",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayres%2C_Campos_-_Retrato_da_Baronesa_de_Sabar%C3%A1%2C_Acervo_do_Museu_Paulista_da_USP.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ayres,_Campos_-_Retrato_da_Baronesa_de_Sabar%C3%A1,_Acervo_do_Museu_Paulista_da_USP.jpg",
+  "source_key": "wikidata:Q52302347",
+  "same_as": [
+   "commons:Ayres, Campos - Retrato da Baronesa de Sabará, Acervo do Museu Paulista da USP.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Vista de Atibaia, 1829",
+  "artist": "Campos Ayres",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayres%2C_Campos_-_Vista_de_Atibaia%2C_1829%2C_Acervo_do_Museu_Paulista_da_USP.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ayres,_Campos_-_Vista_de_Atibaia,_1829,_Acervo_do_Museu_Paulista_da_USP.jpg",
+  "source_key": "wikidata:Q52302470",
+  "same_as": [
+   "commons:Ayres, Campos - Vista de Atibaia, 1829, Acervo do Museu Paulista da USP.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Museu Paulista collection"
+ },
+ {
+  "title": "Vista de São Vicente, 1870",
+  "artist": "Campos Ayres",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayres%2C_Campos_-_Vista_de_S%C3%A3o_Vicente%2C_1870%2C_Acervo_do_Museu_Paulista_da_USP.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ayres,_Campos_-_Vista_de_S%C3%A3o_Vicente,_1870,_Acervo_do_Museu_Paulista_da_USP.jpg",
+  "source_key": "wikidata:Q52302442",
+  "same_as": [
+   "commons:Ayres, Campos - Vista de São Vicente, 1870, Acervo do Museu Paulista da USP.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "genre": "History",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Landscape",
+  "artist": "Campos Ayres",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Campos_Ayres_-_Paisagem_%28PBSA_1%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Campos_Ayres_-_Paisagem_(PBSA_1).jpg",
+  "source_key": "wikidata:Q43360042",
+  "same_as": [
+   "commons:Campos Ayres - Paisagem (PBSA 1).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Pinacoteca Barão de Santo Ângelo",
+  "city": "Porto Alegre"
+ }
+]

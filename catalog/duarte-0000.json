@@ -1,0 +1,64 @@
+[
+ {
+  "title": "Visconde de Souto",
+  "artist": "Augusto Rodrigues Duarte",
+  "year": "1873",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Visconde_de_Souto%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Visconde_de_Souto,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62096545",
+  "same_as": [
+   "commons:Visconde de Souto, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Viscondessa de Souto",
+  "artist": "Augusto Rodrigues Duarte",
+  "year": "1873",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viscondessa_de_Souto%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Viscondessa_de_Souto,_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+  "source_key": "wikidata:Q62092768",
+  "same_as": [
+   "commons:Viscondessa de Souto, da coleção Museu Histórico Nacional.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Museu Histórico Nacional collection"
+ },
+ {
+  "title": "Landscape of Rio de Janeiro",
+  "artist": "Augusto Rodrigues Duarte",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_Rodrigues_Duarte_-_Paisagem_do_Rio_de_Janeiro.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Augusto_Rodrigues_Duarte_-_Paisagem_do_Rio_de_Janeiro.jpg",
+  "source_key": "wikidata:Q101423144",
+  "same_as": [
+   "commons:Augusto Rodrigues Duarte - Paisagem do Rio de Janeiro.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1888,
+  "title_language": "en",
+  "gallery": "Museu Antônio Parreiras",
+  "city": "Niterói"
+ }
+]

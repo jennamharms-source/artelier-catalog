@@ -1,0 +1,64 @@
+[
+ {
+  "title": "Ecstasy of Saint Camillus de Lellis",
+  "artist": "Cristóbal Lozano",
+  "year": "1762",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crist%C3%B3bal_Lozano_-_Ecstasy_of_Saint_Camillus_de_Lellis_-_Google_Art_Project.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Crist%C3%B3bal_Lozano_-_Ecstasy_of_Saint_Camillus_de_Lellis_-_Google_Art_Project.jpg",
+  "source_key": "wikidata:Q18689389",
+  "same_as": [
+   "commons:Cristóbal Lozano - Ecstasy of Saint Camillus de Lellis - Google Art Project.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1776,
+  "title_language": "en",
+  "gallery": "Lima Art Museum",
+  "city": "Lima"
+ },
+ {
+  "title": "Retrato de Agustín de Salazar y Muñatones, I conde de Monteblanco (1702-1771)",
+  "artist": "Cristóbal Lozano",
+  "year": "1765",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Agust%C3%ADn_de_Salazar_y_Mu%C3%B1atones%2C_I_conde_de_Monteblanco.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_de_Salazar_y_Mu%C3%B1atones,_I_conde_de_Monteblanco.jpg",
+  "source_key": "wikidata:Q124392948",
+  "same_as": [
+   "commons:Agustín de Salazar y Muñatones, I conde de Monteblanco.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1776,
+  "title_language": "es",
+  "genre": "Portrait"
+ },
+ {
+  "title": "Rosa de Salazar y Gabiño, Countess of Monteblanco and Montemar",
+  "artist": "Cristóbal Lozano",
+  "year": "1775",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria_salazar_condesa_monteblanco_%28lozano_1765-1770%29.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Maria_salazar_condesa_monteblanco_(lozano_1765-1770).jpg",
+  "source_key": "wikidata:Q122241525",
+  "same_as": [
+   "commons:Maria salazar condesa monteblanco (lozano 1765-1770).jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Peru",
+  "artist_death_year": 1776,
+  "title_language": "en",
+  "gallery": "The Metropolitan Museum of Art",
+  "city": "New York"
+ }
+]

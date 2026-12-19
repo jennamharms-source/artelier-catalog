@@ -1,0 +1,84 @@
+[
+ {
+  "title": "Nicola Antonio Cascata do Bulhões, Petrópolis",
+  "artist": "Nicola Antonio Facchinetti",
+  "year": "1869",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicola_Antonio_Facchinetti_-_Cascata_do_Bulh%C3%B5es%2C_Petr%C3%B3polis.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nicola_Antonio_Facchinetti_-_Cascata_do_Bulh%C3%B5es,_Petr%C3%B3polis.JPG",
+  "source_key": "wikidata:Q117007835",
+  "same_as": [
+   "commons:Nicola Antonio Facchinetti - Cascata do Bulhões, Petrópolis.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1900,
+  "gallery": "Pinacoteca de São Paulo - Pina Luz",
+  "city": "São Paulo"
+ },
+ {
+  "title": "Nicola Antonio Cascata do Itamaraty, Petrópolis",
+  "artist": "Nicola Antonio Facchinetti",
+  "year": "1869",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicola_Antonio_Facchinetti_-_Cascata_do_Itamaraty%2C_Petr%C3%B3polis.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nicola_Antonio_Facchinetti_-_Cascata_do_Itamaraty,_Petr%C3%B3polis.JPG",
+  "source_key": "wikidata:Q117007830",
+  "same_as": [
+   "commons:Nicola Antonio Facchinetti - Cascata do Itamaraty, Petrópolis.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1900,
+  "gallery": "Pinacoteca de São Paulo - Pina Luz",
+  "city": "São Paulo"
+ },
+ {
+  "title": "Lagoa Rodrigo de Freitas (Corcovado) (atribuído)",
+  "artist": "Nicola Antonio Facchinetti",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa_Rodrigo_de_Freitas_%28Corcovado%29_%28atribu%C3%ADdo%29%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lagoa_Rodrigo_de_Freitas_(Corcovado)_(atribu%C3%ADdo),_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59856705",
+  "same_as": [
+   "commons:Lagoa Rodrigo de Freitas (Corcovado) (atribuído), da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1900,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Pinacoteca de São Paulo - Pina Luz",
+  "city": "São Paulo"
+ },
+ {
+  "title": "Lagoa Rodrigo de Freitas (Morro Dois Irmãos) (atribuído)",
+  "artist": "Nicola Antonio Facchinetti",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa_Rodrigo_de_Freitas_%28Morro_Dois_Irm%C3%A3os%29_%28atribu%C3%ADdo%29%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lagoa_Rodrigo_de_Freitas_(Morro_Dois_Irm%C3%A3os)_(atribu%C3%ADdo),_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59856708",
+  "same_as": [
+   "commons:Lagoa Rodrigo de Freitas (Morro Dois Irmãos) (atribuído), da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1900,
+  "title_language": "en",
+  "genre": "Landscape",
+  "gallery": "Pinacoteca de São Paulo - Pina Luz",
+  "city": "São Paulo"
+ }
+]

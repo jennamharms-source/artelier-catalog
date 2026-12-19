@@ -1,0 +1,106 @@
+[
+ {
+  "title": "La dama de los guantes grise",
+  "artist": "Modesto Brocos Gómez",
+  "year": "1880",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_dama_de_los_guantes_grises%2C_Modesto_Brocos%2C_1880%2C_Museo_de_Belas_Artes_da_Coru%C3%B1a.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:La_dama_de_los_guantes_grises,_Modesto_Brocos,_1880,_Museo_de_Belas_Artes_da_Coru%C3%B1a.jpg",
+  "source_key": "wikidata:Q63098549",
+  "same_as": [
+   "commons:La dama de los guantes grises, Modesto Brocos, 1880, Museo de Belas Artes da Coruña.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1936,
+  "title_language": "pt",
+  "genre": "Portrait",
+  "gallery": "Museum of Fine Arts, A Coruña"
+ },
+ {
+  "title": "(Marechal Deodoro da Fonseca )",
+  "artist": "Modesto Brocos Gómez",
+  "year": "1891",
+  "medium": "Print",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Marechal_Deodoro_da_Fonseca_%29%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:(Marechal_Deodoro_da_Fonseca_),_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59825066",
+  "same_as": [
+   "commons:(Marechal Deodoro da Fonseca ), da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1936,
+  "title_language": "en",
+  "gallery": "National Library of Brazil",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Portrait of Alberto Torres",
+  "artist": "Modesto Brocos Gómez",
+  "year": "1900",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alberto_torres.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Alberto_torres.jpg",
+  "source_key": "wikidata:Q124453867",
+  "same_as": [
+   "commons:Alberto torres.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1936,
+  "title_language": "en",
+  "genre": "Portrait"
+ },
+ {
+  "title": "Mal. Deodoro",
+  "artist": "Modesto Brocos Gómez",
+  "year": "1902",
+  "medium": "Print",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mal._Deodoro%2C_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mal._Deodoro,_da_Cole%C3%A7%C3%A3o_Brasiliana_Iconogr%C3%A1fica.jpg",
+  "source_key": "wikidata:Q59856861",
+  "same_as": [
+   "commons:Mal. Deodoro, da Coleção Brasiliana Iconográfica.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1936,
+  "title_language": "en",
+  "gallery": "National Library of Brazil",
+  "city": "Rio de Janeiro"
+ },
+ {
+  "title": "Seascape - Icaraí Beach'",
+  "artist": "Modesto Brocos Gómez",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Modesto_Brocos_-_Marinha_-_Praia_de_Icara%C3%AD.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Modesto_Brocos_-_Marinha_-_Praia_de_Icara%C3%AD.jpg",
+  "source_key": "wikidata:Q63098608",
+  "same_as": [
+   "commons:Modesto Brocos - Marinha - Praia de Icaraí.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1936,
+  "title_language": "en",
+  "genre": "Marine",
+  "gallery": "Pinacoteca de São Paulo - Pina Luz",
+  "city": "São Paulo"
+ }
+]

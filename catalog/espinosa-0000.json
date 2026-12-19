@@ -1,0 +1,46 @@
+[
+ {
+  "title": "Hail Queen of Latin America",
+  "artist": "Gonzalo Carrasco Espinosa",
+  "year": "1910",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciudad_de_M%C3%A9xico_-_Santuario_de_Santa_Mar%C3%ADa_de_Guadalupe_0809.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico_-_Santuario_de_Santa_Mar%C3%ADa_de_Guadalupe_0809.JPG",
+  "source_key": "wikidata:Q135964091",
+  "same_as": [
+   "commons:Ciudad de México - Santuario de Santa María de Guadalupe 0809.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1936,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Museo de la Basílica de Guadalupe",
+  "city": "Mexico City"
+ },
+ {
+  "title": "The canonical coronation of the Virgin of Guadalupe, 12 October 1895 (sketch)",
+  "artist": "Gonzalo Carrasco Espinosa",
+  "year": "1924",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciudad_de_M%C3%A9xico_-_Santuario_de_Santa_Mar%C3%ADa_de_Guadalupe_0885.JPG?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_M%C3%A9xico_-_Santuario_de_Santa_Mar%C3%ADa_de_Guadalupe_0885.JPG",
+  "source_key": "wikidata:Q135963893",
+  "same_as": [
+   "commons:Ciudad de México - Santuario de Santa María de Guadalupe 0885.JPG"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1936,
+  "title_language": "en",
+  "genre": "Religious",
+  "gallery": "Museo de la Basílica de Guadalupe",
+  "city": "Mexico City"
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "title": "Retrato de Fernando José Sampaio",
+  "artist": "José Joaquim Monteiro França",
+  "year": "1901",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7a%2C_Joaquim_Monteiro_-_Retrato_de_Fernando_Jos%C3%A9_Sampaio.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7a,_Joaquim_Monteiro_-_Retrato_de_Fernando_Jos%C3%A9_Sampaio.jpg",
+  "source_key": "wikidata:Q52302522",
+  "same_as": [
+   "commons:França, Joaquim Monteiro - Retrato de Fernando José Sampaio.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Retrato de Francisco de Paula Camargo",
+  "artist": "José Joaquim Monteiro França",
+  "year": "1923",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7a%2C_Joaquim_Monteiro_-_Retrato_de_Francisco_de_Paula_Camargo.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7a,_Joaquim_Monteiro_-_Retrato_de_Francisco_de_Paula_Camargo.jpg",
+  "source_key": "wikidata:Q52302503",
+  "same_as": [
+   "commons:França, Joaquim Monteiro - Retrato de Francisco de Paula Camargo.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "genre": "Portrait",
+  "gallery": "Paulista Museum Fund Collection"
+ },
+ {
+  "title": "Jacy Camacan - Índio",
+  "artist": "José Joaquim Monteiro França",
+  "year": "1938",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joaquim_Monteiro_Fran%C3%A7a_-_Jacy_Camacan_-_%C3%8Dndio%2C_Acervo_do_Museu_Paulista_da_USP.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaquim_Monteiro_Fran%C3%A7a_-_Jacy_Camacan_-_%C3%8Dndio,_Acervo_do_Museu_Paulista_da_USP.jpg",
+  "source_key": "wikidata:Q59925560",
+  "same_as": [
+   "commons:Joaquim Monteiro França - Jacy Camacan - Índio, Acervo do Museu Paulista da USP.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1944,
+  "title_language": "en",
+  "gallery": "Museu Paulista collection"
+ }
+]

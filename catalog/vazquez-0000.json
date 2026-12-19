@@ -1,0 +1,43 @@
+[
+ {
+  "title": "Don Juan Crisóstomo Domingo Martínez",
+  "artist": "José María Vázquez",
+  "year": "1800",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Don_Juan_Cris%C3%B3stomo_Domingo_Mart%C3%ADnez_by_Jos%C3%A9_Mar%C3%ADa_V%C3%A1squez.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Don_Juan_Cris%C3%B3stomo_Domingo_Mart%C3%ADnez_by_Jos%C3%A9_Mar%C3%ADa_V%C3%A1squez.jpg",
+  "source_key": "wikidata:Q140954485",
+  "same_as": [
+   "commons:Don Juan Crisóstomo Domingo Martínez by José María Vásquez.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1840,
+  "title_language": "es",
+  "gallery": "Museo Nacional del Virreinato"
+ },
+ {
+  "title": "The Miraculous Image of the Virgen de los Remedios",
+  "artist": "José María Vázquez",
+  "year": "1826",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9_Mar%C3%ADa_V%C3%A1squez_-_The_Miraculous_Image_of_the_Virgen_de_los_Remedios_-_LA1666_-_Hispanic_Society_of_America.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_V%C3%A1squez_-_The_Miraculous_Image_of_the_Virgen_de_los_Remedios_-_LA1666_-_Hispanic_Society_of_America.jpg",
+  "source_key": "wikidata:Q105609134",
+  "same_as": [
+   "commons:José María Vásquez - The Miraculous Image of the Virgen de los Remedios - LA1666 - Hispanic Society of America.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1840,
+  "title_language": "en",
+  "gallery": "Hispanic Society of America",
+  "city": "New York City"
+ }
+]

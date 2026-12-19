@@ -1,0 +1,23 @@
+[
+ {
+  "title": "Great young man I",
+  "artist": "Ernesto de Fiori",
+  "year": "1926",
+  "medium": "Sculpture",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_young_man_I.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Great_young_man_I.jpg",
+  "source_key": "wikidata:Q137285824",
+  "same_as": [
+   "commons:Great young man I.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "CC0",
+  "license_basis": "CC0",
+  "attribution": "Wikimedia Commons",
+  "country": "Brazil",
+  "artist_death_year": 1945,
+  "title_language": "en",
+  "gallery": "National Museum in Szczecin",
+  "city": "Szczecin"
+ }
+]

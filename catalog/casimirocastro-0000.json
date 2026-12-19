@@ -1,0 +1,97 @@
+[
+ {
+  "title": "Cathedral of Mexico by Casimiro Castro",
+  "artist": "Casimiro Castro",
+  "year": "1869",
+  "medium": "Lithograph",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_M%C3%A9xico_por_Casimiro_Castro.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_M%C3%A9xico_por_Casimiro_Castro.jpg",
+  "source_key": "wikidata:Q109110099",
+  "same_as": [
+   "commons:Catedral de México por Casimiro Castro.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889,
+  "title_language": "en"
+ },
+ {
+  "title": "Main square of Mexico by Casimiro Castro",
+  "artist": "Casimiro Castro",
+  "year": "1869",
+  "medium": "Lithograph",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_armas_de_M%C3%A9xico.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Plaza_de_armas_de_M%C3%A9xico.jpg",
+  "source_key": "wikidata:Q109110091",
+  "same_as": [
+   "commons:Plaza de armas de México.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889,
+  "title_language": "en"
+ },
+ {
+  "title": "Municipal house of Mexico",
+  "artist": "Casimiro Castro",
+  "year": "1869",
+  "medium": "Lithograph",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_municipal%2C_%C3%B3_Diputacion_de_M%C3%A9xico.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Casa_municipal,_%C3%B3_Diputacion_de_M%C3%A9xico.jpg",
+  "source_key": "wikidata:Q109110112",
+  "same_as": [
+   "commons:Casa municipal, ó Diputacion de México.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889,
+  "title_language": "en"
+ },
+ {
+  "title": "National Palace of Mexico",
+  "artist": "Casimiro Castro",
+  "year": "1869",
+  "medium": "Lithograph",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palacio_Nacional_de_M%C3%A9xico.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Palacio_Nacional_de_M%C3%A9xico.jpg",
+  "source_key": "wikidata:Q109110095",
+  "same_as": [
+   "commons:Palacio Nacional de México.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889,
+  "title_language": "en"
+ },
+ {
+  "title": "The chains by moonlight",
+  "artist": "Casimiro Castro",
+  "year": "1869",
+  "medium": "Lithograph",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/El_paseo_de_las_cadenas_en_una_noche_de_luna.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:El_paseo_de_las_cadenas_en_una_noche_de_luna.jpg",
+  "source_key": "wikidata:Q109110102",
+  "same_as": [
+   "commons:El paseo de las cadenas en una noche de luna.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-70",
+  "attribution": "Wikimedia Commons",
+  "country": "Mexico",
+  "artist_death_year": 1889,
+  "title_language": "en"
+ }
+]

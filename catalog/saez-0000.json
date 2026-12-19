@@ -1,0 +1,121 @@
+[
+ {
+  "title": "Parvas",
+  "artist": "Carlos Federico Sáez",
+  "year": "1893",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Federico_S%C3%A1ez_-_Parvas.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Federico_S%C3%A1ez_-_Parvas.jpg",
+  "source_key": "wikidata:Q137767118",
+  "same_as": [
+   "commons:Carlos Federico Sáez - Parvas.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1901,
+  "title_language": "en",
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "Selbstporträt",
+  "artist": "Carlos Federico Sáez",
+  "year": "1893",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CarlosFedericoSaez.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CarlosFedericoSaez.jpg",
+  "source_key": "wikidata:Q137700662",
+  "same_as": [
+   "commons:CarlosFedericoSaez.jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1901,
+  "title_language": "en"
+ },
+ {
+  "title": "Arequita",
+  "artist": "Carlos Federico Sáez",
+  "year": "1899",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arequita%281899%29.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Arequita(1899).png",
+  "source_key": "wikidata:Q130272038",
+  "same_as": [
+   "commons:Arequita(1899).png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1901,
+  "title_language": "es",
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "Porträt des J. C. M",
+  "artist": "Carlos Federico Sáez",
+  "year": "1899",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Federico_S%C3%A1ez_-_Retrato_de_J._C._M..jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Federico_S%C3%A1ez_-_Retrato_de_J._C._M..jpg",
+  "source_key": "wikidata:Q137767113",
+  "same_as": [
+   "commons:Carlos Federico Sáez - Retrato de J. C. M..jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1901,
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "Retrato del Sr. Juan Carlos Muñoz",
+  "artist": "Carlos Federico Sáez",
+  "year": "1899",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Federico_S%C3%A1ez_-_Retrato_del_Sr._J._C._M..jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Federico_S%C3%A1ez_-_Retrato_del_Sr._J._C._M..jpg",
+  "source_key": "wikidata:Q137767073",
+  "same_as": [
+   "commons:Carlos Federico Sáez - Retrato del Sr. J. C. M..jpg"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-old-100",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1901,
+  "title_language": "es",
+  "genre": "Portrait",
+  "gallery": "National Museum of Visual Arts"
+ },
+ {
+  "title": "Study",
+  "artist": "Carlos Federico Sáez",
+  "year": "1899",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Federico_Saez_-_Estudio.png?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Federico_Saez_-_Estudio.png",
+  "source_key": "wikidata:Q137768771",
+  "same_as": [
+   "commons:Carlos Federico Saez - Estudio.png"
+  ],
+  "is_age_restricted": false,
+  "license": "Public domain",
+  "license_basis": "PD-US-expired",
+  "attribution": "Wikimedia Commons",
+  "country": "Uruguay",
+  "artist_death_year": 1901,
+  "title_language": "en",
+  "gallery": "National Museum of Visual Arts"
+ }
+]

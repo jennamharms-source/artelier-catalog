@@ -1,0 +1,23 @@
+[
+ {
+  "title": "Halbakt",
+  "artist": "Eduardo Schiaffino",
+  "year": "1888",
+  "medium": "Painting",
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Schiaffino_-_Desnudo%2C_1888.jpg?width=1200",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Schiaffino_-_Desnudo,_1888.jpg",
+  "source_key": "wikidata:Q55594534",
+  "same_as": [
+   "commons:Eduardo Schiaffino - Desnudo, 1888.jpg"
+  ],
+  "is_age_restricted": true,
+  "license": "Public domain",
+  "license_basis": "PD-old-80",
+  "attribution": "Wikimedia Commons",
+  "country": "Argentina",
+  "artist_death_year": 1935,
+  "title_language": "de",
+  "genre": "Nude",
+  "gallery": "Juan B. Castagnino Fine Arts Museum"
+ }
+]
