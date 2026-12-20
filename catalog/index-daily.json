@@ -2005,5 +2005,463 @@
    "image_license": "public_domain",
    "image_credit": "Dámaso Imitela"
   }
+ },
+ {
+  "shard": "sanroman-0000",
+  "artist": "Josefa Sanromán",
+  "qid": "Q123585838",
+  "added": "2026-12-20",
+  "birth_year": 1829,
+  "death_year": 1889,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1829–1889)"
+ },
+ {
+  "shard": "posada-0000",
+  "artist": "José Guadalupe Posada",
+  "qid": "Q732526",
+  "added": "2026-12-20",
+  "birth_year": 1851,
+  "death_year": 1913,
+  "nationality": "Mexico",
+  "description": "Mexican lithographer (1852–1913)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/JOS%C3%89_GUADALUPE_POSADA.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:JOS%C3%89_GUADALUPE_POSADA.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Author unknown"
+  }
+ },
+ {
+  "shard": "correa-0000",
+  "artist": "Juan Correa",
+  "qid": "Q2837164",
+  "added": "2026-12-20",
+  "birth_year": 1646,
+  "death_year": 1716,
+  "nationality": "New Spain",
+  "description": "Mexican artist (1646-1716)"
+ },
+ {
+  "shard": "casimirocastro-0000",
+  "artist": "Casimiro Castro",
+  "qid": "Q5756211",
+  "added": "2026-12-20",
+  "birth_year": 1826,
+  "death_year": 1889,
+  "nationality": "New Spain",
+  "description": "Mexican artist (1826-1889)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casimir_Castro0.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Casimir_Castro0.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "lohr-0000",
+  "artist": "August Lohr",
+  "qid": "Q18572003",
+  "added": "2026-12-20",
+  "birth_year": 1842,
+  "death_year": 1920,
+  "nationality": "Austria–Hungary",
+  "description": "German artist, 1843-1919"
+ },
+ {
+  "shard": "mendoza-0000",
+  "artist": "José Francisco Xavier de Salazar y Mendoza",
+  "qid": "Q65560377",
+  "added": "2026-12-20",
+  "birth_year": 1750,
+  "death_year": 1802,
+  "nationality": "New Spain",
+  "description": "Mexican portrait painter (1750-1802)"
+ },
+ {
+  "shard": "luisjuarez-0000",
+  "artist": "Luis Juárez",
+  "qid": "Q18575660",
+  "added": "2026-12-20",
+  "birth_year": 1585,
+  "death_year": 1638,
+  "nationality": "New Spain",
+  "description": "Nueva España painter (1585–1638)"
+ },
+ {
+  "shard": "hoyos-0000",
+  "artist": "Juan Cordero de Hoyos",
+  "qid": "Q5658286",
+  "added": "2026-12-20",
+  "birth_year": 1822,
+  "death_year": 1884,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1822-1884)"
+ },
+ {
+  "shard": "zarraga-0000",
+  "artist": "Ángel Zárraga",
+  "qid": "Q251967",
+  "added": "2026-12-20",
+  "birth_year": 1886,
+  "death_year": 1946,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1886-1946)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Angel_Zarraga.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Angel_Zarraga.jpg",
+   "image_license": "public_domain",
+   "image_credit": "http://www.museoblaisten.com/v2008/indexESP.asp?myURL=artistDetailSpanish&artistId=5"
+  }
+ },
+ {
+  "shard": "angel-0000",
+  "artist": "Abraham Ángel",
+  "qid": "Q330902",
+  "added": "2026-12-20",
+  "birth_year": 1905,
+  "death_year": 1924,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1905-1924)"
+ },
+ {
+  "shard": "paez-0000",
+  "artist": "José de Páez",
+  "qid": "Q21464211",
+  "added": "2026-12-20",
+  "birth_year": 1721,
+  "death_year": 1790,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1720-1790)"
+ },
+ {
+  "shard": "vazquez-0000",
+  "artist": "José María Vázquez",
+  "qid": "Q30907152",
+  "added": "2026-12-20",
+  "birth_year": 1765,
+  "death_year": 1840,
+  "nationality": "New Spain",
+  "description": "Mexican painter"
+ },
+ {
+  "shard": "espinosa-0000",
+  "artist": "Gonzalo Carrasco Espinosa",
+  "qid": "Q1537338",
+  "added": "2026-12-20",
+  "birth_year": 1859,
+  "death_year": 1936,
+  "nationality": "Mexico",
+  "description": "Mexican painter, priest (1859–1936)"
+ },
+ {
+  "shard": "juangonzalez-0000",
+  "artist": "Juan González",
+  "qid": "Q22085482",
+  "added": "2026-12-20",
+  "birth_year": 1630,
+  "death_year": 1680,
+  "nationality": "Mexico",
+  "description": "Mexican painter (17th century)"
+ },
+ {
+  "shard": "alcibar-0000",
+  "artist": "José de Alcíbar",
+  "qid": "Q18281751",
+  "added": "2026-12-20",
+  "birth_year": 1725,
+  "death_year": 1803,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1725–1803)"
+ },
+ {
+  "shard": "bustos-0000",
+  "artist": "Hermenegildo Bustos",
+  "qid": "Q16574734",
+  "added": "2026-12-20",
+  "birth_year": 1832,
+  "death_year": 1907,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1832–1907)"
+ },
+ {
+  "shard": "gedovius-0000",
+  "artist": "Germán Gedovius",
+  "qid": "Q5552296",
+  "added": "2026-12-20",
+  "birth_year": 1867,
+  "death_year": 1937,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1867-1937)"
+ },
+ {
+  "shard": "coto-0000",
+  "artist": "Luis Coto",
+  "qid": "Q5983130",
+  "added": "2026-12-20",
+  "birth_year": 1830,
+  "death_year": 1891,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1830-1891)"
+ },
+ {
+  "shard": "martinez-0000",
+  "artist": "Alfredo Ramos Martínez",
+  "qid": "Q1685716",
+  "added": "2026-12-20",
+  "birth_year": 1871,
+  "death_year": 1946,
+  "nationality": "Mexico",
+  "art_movement": "modernism",
+  "description": "Mexican artist (1871-1946)"
+ },
+ {
+  "shard": "clausell-0000",
+  "artist": "Joaquín Clausell",
+  "qid": "Q1838351",
+  "added": "2026-12-20",
+  "birth_year": 1866,
+  "death_year": 1935,
+  "nationality": "Mexico",
+  "description": "Mexican artist (1866-1935)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Joaqu%C3%ADn_Clausell.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Joaqu%C3%ADn_Clausell.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "nicolasrodriguezjuarez-0000",
+  "artist": "Nicolás Rodríguez Juárez",
+  "qid": "Q18575674",
+  "added": "2026-12-20",
+  "birth_year": 1667,
+  "death_year": 1734,
+  "nationality": "New Spain",
+  "description": "Mexican painter (1667–1734)"
+ },
+ {
+  "shard": "josemariaobregon-0000",
+  "artist": "Jose Maria Obregon",
+  "qid": "Q5944348",
+  "added": "2026-12-20",
+  "birth_year": 1832,
+  "death_year": 1902,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1832-1902)"
+ },
+ {
+  "shard": "rebull-0000",
+  "artist": "Santiago Rebull",
+  "qid": "Q764029",
+  "added": "2026-12-20",
+  "birth_year": 1829,
+  "death_year": 1902,
+  "nationality": "Mexico",
+  "description": "Mexican painter (1829-1902)"
+ },
+ {
+  "shard": "andrade-0000",
+  "artist": "Abigail de Andrade",
+  "qid": "Q8184049",
+  "added": "2026-12-20",
+  "birth_year": 1862,
+  "death_year": 1891,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1864-1890)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abigail-de-Andrade_seated_behind_a_desk1890_%28sq_cropped%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Abigail-de-Andrade_seated_behind_a_desk1890_%28sq_cropped%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Abigail de Andrade"
+  }
+ },
+ {
+  "shard": "oquendo-0000",
+  "artist": "Rebeca Oquendo",
+  "qid": "Q23009506",
+  "added": "2026-12-20",
+  "birth_year": 1847,
+  "death_year": 1941,
+  "nationality": "Peru",
+  "description": "Peruvian painter (1847–1941)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rebeca_Oquendo_de_Subercaseaux.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Rebeca_Oquendo_de_Subercaseaux.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Desconocido"
+  }
+ },
+ {
+  "shard": "calixto-0000",
+  "artist": "Benedito Calixto",
+  "qid": "Q3325858",
+  "added": "2026-12-20",
+  "birth_year": 1853,
+  "death_year": 1927,
+  "nationality": "Brazil",
+  "description": "Brazilian artist (1853-1927)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedito_Calixto.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Benedito_Calixto.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "parreiras-0000",
+  "artist": "Antônio Parreiras",
+  "qid": "Q612023",
+  "added": "2026-12-20",
+  "birth_year": 1860,
+  "death_year": 1937,
+  "nationality": "Brazil",
+  "description": "Brazilian painter, draftsman, illustrator, writer and teacher (1860-1937)"
+ },
+ {
+  "shard": "dutra-0000",
+  "artist": "Miguelzinho Dutra",
+  "qid": "Q10329927",
+  "added": "2026-12-20",
+  "birth_year": 1812,
+  "death_year": 1875,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1812–1875)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguelzinho-dutra.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Miguelzinho-dutra.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Antônio de Pádua Dutra (1906-1939) [1]"
+  }
+ },
+ {
+  "shard": "meirelles-0000",
+  "artist": "Victor Meirelles",
+  "qid": "Q727060",
+  "added": "2026-12-20",
+  "birth_year": 1832,
+  "death_year": 1903,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1832–1903)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RETRATO_DE_VICTOR_MEIRELLES_-_A._Pelliciari_-_1915.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:RETRATO_DE_VICTOR_MEIRELLES_-_A._Pelliciari_-_1915.jpg",
+   "image_license": "public_domain",
+   "image_credit": "https://museuvictormeirelles.acervos.museus.gov.br/mvm-acervo/retrato-de-victor-meirelles-6/ via http://www.museuvictormeirelles.org.br/acervo.htm"
+  }
+ },
+ {
+  "shard": "junior-0000",
+  "artist": "José Ferraz de Almeida Júnior",
+  "qid": "Q569859",
+  "added": "2026-12-20",
+  "birth_year": 1850,
+  "death_year": 1899,
+  "nationality": "Brazil",
+  "art_movement": "realism",
+  "description": "Brazilian painter (1850–1899)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Almeida_J%C3%BAnior%2C_foto.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior%2C_foto.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "michelena-0000",
+  "artist": "Arturo Michelena",
+  "qid": "Q715363",
+  "added": "2026-12-20",
+  "birth_year": 1863,
+  "death_year": 1898,
+  "nationality": "Venezuela",
+  "description": "Venezuelan painter (1863-1898)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arturo_Michelena1.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Arturo_Michelena1.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "teive-0000",
+  "artist": "Cabral Teive",
+  "qid": "Q10307275",
+  "added": "2026-12-20",
+  "birth_year": 1816,
+  "death_year": 1863,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1816-1863)"
+ },
+ {
+  "shard": "florence-0000",
+  "artist": "Hércules Florence",
+  "qid": "Q2585665",
+  "added": "2026-12-20",
+  "birth_year": 1804,
+  "death_year": 1879,
+  "nationality": "France",
+  "description": "French artist, photographer and inventor (1804-1879)"
+ },
+ {
+  "shard": "portoalegre-0000",
+  "artist": "Manuel de Araújo Porto-Alegre",
+  "qid": "Q1797092",
+  "added": "2026-12-20",
+  "birth_year": 1806,
+  "death_year": 1879,
+  "nationality": "Brazil",
+  "art_movement": "Romanticism",
+  "description": "Brazilian poet, playwright and painter (1806-1879)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Krumholz_-_Retrato_de_Manuel_de_Ara%C3%BAjo_Porto-alegre_-_1848.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ferdinand_Krumholz_-_Retrato_de_Manuel_de_Ara%C3%BAjo_Porto-alegre_-_1848.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Fundação Bienal de São Paulo"
+  }
+ },
+ {
+  "shard": "silva-0000",
+  "artist": "Oscar Pereira da Silva",
+  "qid": "Q3357022",
+  "added": "2026-12-20",
+  "birth_year": 1867,
+  "death_year": 1939,
+  "nationality": "Brazil",
+  "description": "Brazilian painter, illustrator, professor (1867-1939)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar_Pereira_da_Silva_-_1936_-_Auto-retrato.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Oscar_Pereira_da_Silva_-_1936_-_Auto-retrato.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Oscar Pereira da Silva"
+  }
+ },
+ {
+  "shard": "rojas-0000",
+  "artist": "Cristóbal Rojas",
+  "qid": "Q655986",
+  "added": "2026-12-20",
+  "birth_year": 1857,
+  "death_year": 1890,
+  "nationality": "Venezuela",
+  "art_movement": "Romanticism",
+  "description": "Venezuelan painter (1857-1890)"
+ },
+ {
+  "shard": "costa-0000",
+  "artist": "Artur Timóteo da Costa",
+  "qid": "Q16494471",
+  "added": "2026-12-20",
+  "birth_year": 1882,
+  "death_year": 1922,
+  "nationality": "Brazil",
+  "description": "Afro-Brazilian painter and decorator (1882-1922)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_timotheo.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Arthur_timotheo.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Silva, M. Nogueira da, 1880-"
+  }
  }
 ]
