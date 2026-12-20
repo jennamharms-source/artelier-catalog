@@ -2812,5 +2812,17 @@
   "museum": "Wadsworth Atheneum Museum of Art",
   "gallery": "Wadsworth Atheneum Museum of Art",
   "added": "2026-12-18"
+ },
+ {
+  "shard": "kimbell-0000",
+  "museum": "Kimbell Art Museum",
+  "gallery": "Kimbell Art Museum",
+  "added": "2026-12-20"
+ },
+ {
+  "shard": "mnbacuba-0000",
+  "museum": "National Museum of Fine Arts of Cuba",
+  "gallery": "National Museum of Fine Arts of Cuba",
+  "added": "2026-12-20"
  }
 ]
