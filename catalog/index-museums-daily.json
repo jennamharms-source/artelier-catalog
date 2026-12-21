@@ -2824,5 +2824,17 @@
   "museum": "National Museum of Fine Arts of Cuba",
   "gallery": "National Museum of Fine Arts of Cuba",
   "added": "2026-12-20"
+ },
+ {
+  "shard": "yale-0000",
+  "museum": "Yale University Art Gallery",
+  "gallery": "Yale University Art Gallery",
+  "added": "2026-12-21"
+ },
+ {
+  "shard": "mali-0000",
+  "museum": "Lima Art Museum",
+  "gallery": "Lima Art Museum",
+  "added": "2026-12-21"
  }
 ]
