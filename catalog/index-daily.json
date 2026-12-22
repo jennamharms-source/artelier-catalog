@@ -2953,5 +2953,505 @@
    "image_license": "public_domain",
    "image_credit": "Carlos Baca Flor"
   }
+ },
+ {
+  "shard": "driendl-0000",
+  "artist": "Thomas Georg Driendl",
+  "qid": "Q105427",
+  "added": "2026-12-22",
+  "birth_year": 1849,
+  "death_year": 1916,
+  "nationality": "German Reich",
+  "description": "German architect, restorer and painter (1849-1916)"
+ },
+ {
+  "shard": "lepiani-0000",
+  "artist": "Juan Lepiani",
+  "qid": "Q18223979",
+  "added": "2026-12-22",
+  "birth_year": 1864,
+  "death_year": 1932,
+  "nationality": "Peru",
+  "description": "Peruvian painter (1864-1932)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Lepiani.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Juan_Lepiani.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Desconocido, c. 1890"
+  }
+ },
+ {
+  "shard": "filho-0000",
+  "artist": "José Canella Filho",
+  "qid": "Q37762749",
+  "added": "2026-12-22",
+  "birth_year": 1897,
+  "death_year": 1942,
+  "nationality": "Brazil",
+  "description": "Brazilian painter"
+ },
+ {
+  "shard": "bauch-0000",
+  "artist": "Emil Bauch",
+  "qid": "Q5371171",
+  "added": "2026-12-22",
+  "birth_year": 1823,
+  "death_year": 1890,
+  "nationality": "Brazil",
+  "description": "painter (1823-ca.1890)"
+ },
+ {
+  "shard": "fernandez-0000",
+  "artist": "Arístides Fernández",
+  "qid": "Q87110932",
+  "added": "2026-12-22",
+  "birth_year": 1904,
+  "death_year": 1934,
+  "nationality": "Cuba",
+  "description": "Cuban painter (1904–1934)"
+ },
+ {
+  "shard": "mota-0000",
+  "artist": "Agostinho José da Mota",
+  "qid": "Q14244088",
+  "added": "2026-12-22",
+  "birth_year": 1824,
+  "death_year": 1878,
+  "nationality": "Brazil",
+  "description": "Brazilian painter and draughtsman (1824–1878)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/COMMENDADOR_AGOSTINHO_JOSE_DA_MOTTA_%28cropped%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:COMMENDADOR_AGOSTINHO_JOSE_DA_MOTTA_%28cropped%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "August Off"
+  }
+ },
+ {
+  "shard": "llanos-0000",
+  "artist": "Alberto Valenzuela Llanos",
+  "qid": "Q1531988",
+  "added": "2026-12-22",
+  "birth_year": 1869,
+  "death_year": 1925,
+  "nationality": "Chile",
+  "description": "Chilean painter (1869-1925)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfredo_valenzuela_llanos.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Alfredo_valenzuela_llanos.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Parker, William Belmont. Chileans of to-day. New York ; London : G. P. Putnam's sons ; Santiago de Chile : [Impr. Universitaria], 1920."
+  }
+ },
+ {
+  "shard": "hagedorn-0000",
+  "artist": "Friedrich Hagedorn",
+  "qid": "Q5503816",
+  "added": "2026-12-22",
+  "birth_year": 1814,
+  "death_year": 1889,
+  "nationality": "Brazil",
+  "description": "German painter (1814-1889)"
+ },
+ {
+  "shard": "capinam-0000",
+  "artist": "Bento José Rufino Capinam",
+  "qid": "Q16497862",
+  "added": "2026-12-22",
+  "birth_year": 1791,
+  "death_year": 1874,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1791–1874)"
+ },
+ {
+  "shard": "saez-0000",
+  "artist": "Carlos Federico Sáez",
+  "qid": "Q5750303",
+  "added": "2026-12-22",
+  "birth_year": 1878,
+  "death_year": 1901,
+  "nationality": "Uruguay",
+  "description": "Uruguayan painter (1878-1901)"
+ },
+ {
+  "shard": "muller-0000",
+  "artist": "Augusto Müller",
+  "qid": "Q16495261",
+  "added": "2026-12-22",
+  "birth_year": 1815,
+  "death_year": 1883,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1815–1883)"
+ },
+ {
+  "shard": "gomez-0000",
+  "artist": "Modesto Brocos Gómez",
+  "qid": "Q10331431",
+  "added": "2026-12-22",
+  "birth_year": 1852,
+  "death_year": 1936,
+  "nationality": "Brazil",
+  "art_movement": "realism",
+  "description": "Spanish author (1852-1936)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Modesto_Brocos.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Modesto_Brocos.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "monteiro-0000",
+  "artist": "Antônio Firmino Monteiro",
+  "qid": "Q8961727",
+  "added": "2026-12-22",
+  "birth_year": 1855,
+  "death_year": 1888,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1855-1888)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo_Agostini_-_A._F._Monteiro%2C_1882_%28litografia%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Angelo_Agostini_-_A._F._Monteiro%2C_1882_%28litografia%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Angelo Agostini"
+  }
+ },
+ {
+  "shard": "servi-0000",
+  "artist": "Carlo De Servi",
+  "qid": "Q16929956",
+  "added": "2026-12-22",
+  "birth_year": 1871,
+  "death_year": 1947,
+  "nationality": "Brazil",
+  "description": "Italian painter",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlo_De_Servi.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Carlo_De_Servi.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Silva, M. Nogueira da, 1880-"
+  }
+ },
+ {
+  "shard": "tovar-0000",
+  "artist": "Martin Tovar y Tovar",
+  "qid": "Q2750960",
+  "added": "2026-12-22",
+  "birth_year": 1827,
+  "death_year": 1902,
+  "nationality": "Venezuela",
+  "description": "Venezuelan painter (1827-1902)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Herrera_Toro_1878_000.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Herrera_Toro_1878_000.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Antonio Herrera Toro"
+  }
+ },
+ {
+  "shard": "carbajal-0000",
+  "artist": "Eduardo Dionisio Carbajal",
+  "qid": "Q42381227",
+  "added": "2026-12-22",
+  "birth_year": 1831,
+  "death_year": 1895,
+  "nationality": "Uruguay",
+  "description": "Uruguayan painter (1831–1895)"
+ },
+ {
+  "shard": "fragoso-0000",
+  "artist": "Joaquim da Rocha Fragoso",
+  "qid": "Q61737086",
+  "added": "2026-12-22",
+  "birth_year": 1800,
+  "death_year": 1893,
+  "nationality": "Brazil"
+ },
+ {
+  "shard": "facchinetti-0000",
+  "artist": "Nicola Antonio Facchinetti",
+  "qid": "Q10336739",
+  "added": "2026-12-22",
+  "birth_year": 1824,
+  "death_year": 1900,
+  "nationality": "Brazil",
+  "description": "Italian-born Brazilian painter and drawer (1824-1900)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Facchinetti.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Facchinetti.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "carcova-0000",
+  "artist": "Ernesto de la Cárcova",
+  "qid": "Q5394280",
+  "added": "2026-12-22",
+  "birth_year": 1866,
+  "death_year": 1927,
+  "nationality": "Argentina",
+  "art_movement": "realism",
+  "description": "Argentine artist (1866-1927)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_de_la_C%C3%A1rcova.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_de_la_C%C3%A1rcova.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "felixbernardelli-0000",
+  "artist": "Felix Bernardelli",
+  "qid": "Q5442140",
+  "added": "2026-12-22",
+  "birth_year": 1862,
+  "death_year": 1908,
+  "nationality": "Brazil",
+  "description": "Mexican artist (1862-1908)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_F%C3%A9lix_Bernardelli.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_F%C3%A9lix_Bernardelli.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown photographer"
+  }
+ },
+ {
+  "shard": "weingartner-0000",
+  "artist": "Pedro Weingärtner",
+  "qid": "Q634371",
+  "added": "2026-12-22",
+  "birth_year": 1853,
+  "death_year": 1929,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1853-1929)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_P._Weing%C3%A4rtner.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_P._Weing%C3%A4rtner.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "eduardodesa-0000",
+  "artist": "Eduardo de Sá",
+  "qid": "Q16940081",
+  "added": "2026-12-22",
+  "birth_year": 1866,
+  "death_year": 1940,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1866–1940)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Costa-DeSa.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Costa-DeSa.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Arthur Timótheo da Costa (1882-1922)"
+  }
+ },
+ {
+  "shard": "barandier-0000",
+  "artist": "Claude Joseph Barandier",
+  "qid": "Q35859524",
+  "added": "2026-12-22",
+  "birth_year": 1812,
+  "death_year": 1867,
+  "nationality": "France",
+  "description": "French-Brazilian painter (1812–1867)"
+ },
+ {
+  "shard": "holguin-0000",
+  "artist": "Melchor Pérez de Holguín",
+  "qid": "Q9031305",
+  "added": "2026-12-22",
+  "birth_year": 1660,
+  "death_year": 1732,
+  "nationality": "Bolivia",
+  "art_movement": "Potosi School",
+  "description": "Bolivian painter (1660-1732)"
+ },
+ {
+  "shard": "briggs-0000",
+  "artist": "Frederico Guilherme Briggs",
+  "qid": "Q20047943",
+  "added": "2026-12-22",
+  "birth_year": 1813,
+  "death_year": 1870,
+  "nationality": "Brazil",
+  "description": "Brazilian painter"
+ },
+ {
+  "shard": "laso-0000",
+  "artist": "Francisco Laso",
+  "qid": "Q5483574",
+  "added": "2026-12-22",
+  "birth_year": 1823,
+  "death_year": 1869,
+  "nationality": "Peru",
+  "description": "Peruvian artist (1823-1869)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Laso.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Laso.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Evaristo San Cristóval (1848-1900)"
+  }
+ },
+ {
+  "shard": "arnaudpalliere-0000",
+  "artist": "Arnaud Pallière",
+  "qid": "Q9629925",
+  "added": "2026-12-22",
+  "birth_year": 1784,
+  "death_year": 1862,
+  "nationality": "France",
+  "description": "French-Brazilian painter, drawer, teacher (1784-1862)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auto-retrato_de_Arnaud_Julien_Palli%C3%A8re.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Auto-retrato_de_Arnaud_Julien_Palli%C3%A8re.png",
+   "image_license": "public_domain",
+   "image_credit": "Arnaud Pallière"
+  }
+ },
+ {
+  "shard": "ayres-0000",
+  "artist": "Campos Ayres",
+  "qid": "Q9693099",
+  "added": "2026-12-22",
+  "birth_year": 1881,
+  "death_year": 1944,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1881-1944)"
+ },
+ {
+  "shard": "belmonte-0000",
+  "artist": "Belmonte",
+  "qid": "Q16497582",
+  "added": "2026-12-22",
+  "birth_year": 1896,
+  "death_year": 1947,
+  "nationality": "Brazil",
+  "description": "Brazilian painter, caricaturist, cartoonist, chronicler, and illustrator (1896-1947)"
+ },
+ {
+  "shard": "fader-0000",
+  "artist": "Fernando Fader",
+  "qid": "Q2879180",
+  "added": "2026-12-22",
+  "birth_year": 1882,
+  "death_year": 1935,
+  "nationality": "France",
+  "description": "French artist (1882–1935)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_fader_portrait.JPG?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Fernando_fader_portrait.JPG",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "parlagreco-0000",
+  "artist": "Beniamino Parlagreco",
+  "qid": "Q16497778",
+  "added": "2026-12-22",
+  "birth_year": 1856,
+  "death_year": 1902,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1856–1902)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parlagreco-auto-pinac.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Parlagreco-auto-pinac.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Beniamino Parlagreco"
+  }
+ },
+ {
+  "shard": "marionavarrodacosta-0000",
+  "artist": "Mário Navarro da Costa",
+  "qid": "Q10334494",
+  "added": "2026-12-22",
+  "birth_year": 1883,
+  "death_year": 1931,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1883-1931)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Navarro_da_Costa.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Navarro_da_Costa.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "rencoret-0000",
+  "artist": "Pedro Lira Rencoret",
+  "qid": "Q1379000",
+  "added": "2026-12-22",
+  "birth_year": 1845,
+  "death_year": 1912,
+  "nationality": "Chile",
+  "art_movement": "realism",
+  "description": "painter and propeller of Chilean painting (1845-1912)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Lira_%282%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Lira_%282%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Archivo de Imágenes Digitales. Biblioteca MNBA"
+  }
+ },
+ {
+  "shard": "manzoni-0000",
+  "artist": "Ignacio Manzoni",
+  "qid": "Q16578153",
+  "added": "2026-12-22",
+  "birth_year": 1797,
+  "death_year": 1888,
+  "nationality": "Argentina",
+  "description": "Italian painter (1797-1888)"
+ },
+ {
+  "shard": "gonzalez-0000",
+  "artist": "Juan Francisco González",
+  "qid": "Q1710469",
+  "added": "2026-12-22",
+  "birth_year": 1853,
+  "death_year": 1933,
+  "nationality": "Chile",
+  "description": "Chilean painter (1853-1933)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Francisco_Gonzalez_de_Valenzuela_Puelma_%2C_1895.JPG?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Juan_Francisco_Gonzalez_de_Valenzuela_Puelma_%2C_1895.JPG",
+   "image_license": "public_domain",
+   "image_credit": "Alfredo Valenzuela Puelma"
+  }
+ },
+ {
+  "shard": "joaozeferinodacosta-0000",
+  "artist": "João Zeferino da Costa",
+  "qid": "Q3187332",
+  "added": "2026-12-22",
+  "birth_year": 1840,
+  "death_year": 1915,
+  "nationality": "Brazil",
+  "art_movement": "academic art",
+  "description": "Brazilian painter, teacher and decorator (1840-1915)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Jo%C3%A3o_Zeferino_da_Costa.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Jo%C3%A3o_Zeferino_da_Costa.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown (self-portrait?)"
+  }
+ },
+ {
+  "shard": "duarte-0000",
+  "artist": "Augusto Rodrigues Duarte",
+  "qid": "Q13473237",
+  "added": "2026-12-22",
+  "birth_year": 1848,
+  "death_year": 1888,
+  "nationality": "Brazil",
+  "description": "Brazilian painter (1848–1888)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Augusto_Rodrigues_Duarte.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Augusto_Rodrigues_Duarte.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown photographer (19th century)"
+  }
  }
 ]

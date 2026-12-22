@@ -112,6 +112,24 @@
   "image_license": "public_domain",
   "image_credit": "Antônio de Pádua Dutra (1906-1939) [1]"
  },
+ "Q10331431": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Modesto_Brocos.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Modesto_Brocos.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
+ "Q10334494": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Navarro_da_Costa.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Navarro_da_Costa.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
+ "Q10336739": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Facchinetti.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Facchinetti.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q1037081": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Bille_1815-1898_by_August_Birch.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Carl_Bille_1815-1898_by_August_Birch.jpg",
@@ -1735,6 +1753,12 @@
   "image_license": "public_domain",
   "image_credit": "Lous Marcoussis (1883-1941)"
  },
+ "Q13473237": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Augusto_Rodrigues_Duarte.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Augusto_Rodrigues_Duarte.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown photographer (19th century)"
+ },
  "Q134741": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pissarro-portrait-c1900.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Pissarro-portrait-c1900.jpg",
@@ -2023,6 +2047,12 @@
   "image_license": "public_domain",
   "image_credit": "Materialscientist"
  },
+ "Q1379000": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Lira_%282%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Lira_%282%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Archivo de Imágenes Digitales. Biblioteca MNBA"
+ },
  "Q1379395": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Philips_Galle_002.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Philips_Galle_002.jpg",
@@ -2216,6 +2246,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Paelinck.jpg",
   "image_license": "public_domain",
   "image_credit": "Joseph Paelinck"
+ },
+ "Q14244088": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/COMMENDADOR_AGOSTINHO_JOSE_DA_MOTTA_%28cropped%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:COMMENDADOR_AGOSTINHO_JOSE_DA_MOTTA_%28cropped%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "August Off"
  },
  "Q142710": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joannes_Meyssens%2C_Adam_Willaerts_%28after%29_-_Portrait_of_Roelant_Savery.jpg?width=500",
@@ -2519,6 +2555,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ramon_Casas_-_MNAC-_Francesc_Masriera-_027254-D_006403.jpg",
   "image_license": "public_domain",
   "image_credit": "Ramon Casas"
+ },
+ "Q1531988": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfredo_valenzuela_llanos.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Alfredo_valenzuela_llanos.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Parker, William Belmont. Chileans of to-day. New York ; London : G. P. Putnam's sons ; Santiago de Chile : [Impr. Universitaria], 1920."
  },
  "Q153472": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joos_van_Cleve_-_Self-Portrait_-_WGA5048.jpg?width=500",
@@ -3164,6 +3206,12 @@
   "image_license": "public_domain",
   "image_credit": "Friedrich Eduard Meyerheim"
  },
+ "Q16497778": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parlagreco-auto-pinac.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Parlagreco-auto-pinac.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Beniamino Parlagreco"
+ },
  "Q165367": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hendrick_Goltzius_-_Self-Portrait%2C_c._1593-1594_-_Google_Art_Project.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Hendrick_Goltzius_-_Self-Portrait%2C_c._1593-1594_-_Google_Art_Project.jpg",
@@ -3418,6 +3466,18 @@
   "image_license": "public_domain",
   "image_credit": "Carl Christian Vogel von Vogelstein"
  },
+ "Q16929956": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlo_De_Servi.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Carlo_De_Servi.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Silva, M. Nogueira da, 1880-"
+ },
+ "Q16940081": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Costa-DeSa.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Costa-DeSa.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Arthur Timótheo da Costa (1882-1922)"
+ },
  "Q1697296": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Johannes_Bosboom_by_Maurits_Verveer_RKD.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Johannes_Bosboom_by_Maurits_Verveer_RKD.jpg",
@@ -3490,6 +3550,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Joseph_rosa.jpg",
   "image_license": "public_domain",
   "image_credit": "Coloman Felner"
+ },
+ "Q1710469": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Francisco_Gonzalez_de_Valenzuela_Puelma_%2C_1895.JPG?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Juan_Francisco_Gonzalez_de_Valenzuela_Puelma_%2C_1895.JPG",
+  "image_license": "public_domain",
+  "image_credit": "Alfredo Valenzuela Puelma"
  },
  "Q171128": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_Rivera_-_Google_Art_Project_%28cropped%29.jpg?width=500",
@@ -3876,6 +3942,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Sears_Gallagher.jpg",
   "image_license": "public_domain",
   "image_credit": "Sears Gallagher"
+ },
+ "Q18223979": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Juan_Lepiani.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Juan_Lepiani.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Desconocido, c. 1890"
  },
  "Q1823098": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_l%27Admiral_001.jpg?width=500",
@@ -7494,6 +7566,12 @@
   "image_license": "public_domain",
   "image_credit": "Unknown authorUnknown author"
  },
+ "Q2750960": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Herrera_Toro_1878_000.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Herrera_Toro_1878_000.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Antonio Herrera Toro"
+ },
  "Q2750990": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Zelfportret_van_Jan_van_Ravenswaay%2C_RP-T-1940-362.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Zelfportret_van_Jan_van_Ravenswaay%2C_RP-T-1940-362.jpg",
@@ -7833,6 +7911,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_kunstenaar_Pieter_de_Molijn_Portretten_van_kunstenaars_%28serietitel%29%2C_RP-P-1940-1108.jpg",
   "image_license": "cc0",
   "image_credit": "Rijksmuseum"
+ },
+ "Q2879180": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fernando_fader_portrait.JPG?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Fernando_fader_portrait.JPG",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q287934": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/025_le_vite%2C_spinello_aretino.jpg?width=500",
@@ -8962,6 +9046,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:072_le_vite%2C_antonio_pollaiuolo.jpg",
   "image_license": "public_domain",
   "image_credit": "Giorgio Vasari"
+ },
+ "Q3187332": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Jo%C3%A3o_Zeferino_da_Costa.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Jo%C3%A3o_Zeferino_da_Costa.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown (self-portrait?)"
  },
  "Q318741": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_antoine_houdon-rembrandt_peale.jpg?width=500",
@@ -13222,6 +13312,12 @@
   "image_license": "public_domain",
   "image_credit": "Coenraet Waumans / After Herman Saftleven / Joannes Meyssens"
  },
+ "Q5394280": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_de_la_C%C3%A1rcova.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_de_la_C%C3%A1rcova.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q539474": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_K%C3%BCchler_Maleren_Constantin_Hansen_1837_SMK_KMS4964.tif?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Albert_K%C3%BCchler_Maleren_Constantin_Hansen_1837_SMK_KMS4964.tif",
@@ -13299,6 +13395,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Frans_Floris_%28after%29_-_Self-portrait.jpg",
   "image_license": "public_domain",
   "image_credit": "After Frans Floris (I)"
+ },
+ "Q5442140": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_F%C3%A9lix_Bernardelli.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_F%C3%A9lix_Bernardelli.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown photographer"
  },
  "Q544264": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dionisio_Calvart_-_felsinapittricev01malv_0274.jpg?width=500",
@@ -13385,6 +13487,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:El_pintor_Juan_Espina_y_Capo%2C_por_Sorolla.jpg",
   "image_license": "public_domain",
   "image_credit": "Joaquín Sorolla"
+ },
+ "Q5483574": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco_Laso.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Laso.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Evaristo San Cristóval (1848-1900)"
  },
  "Q5487949": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1906-04-21%2C_Blanco_y_Negro%2C_Tom%C3%A1s_Mu%C3%B1oz_y_Lucena_%28cropped%29.jpg?width=500",
@@ -15124,6 +15232,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Bracquemond_by_Nadar.jpg",
   "image_license": "public_domain",
   "image_credit": "Nadar"
+ },
+ "Q634371": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_P._Weing%C3%A4rtner.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_P._Weing%C3%A4rtner.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q63485945": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ana_Weiss_de_Rossi.png?width=500",
@@ -17171,6 +17285,12 @@
   "image_license": "public_domain",
   "image_credit": "«Grafito» (Juan Moreno Suárez)Fondo Antiguo de la Biblioteca de la Universida…"
  },
+ "Q8961727": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelo_Agostini_-_A._F._Monteiro%2C_1882_%28litografia%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Angelo_Agostini_-_A._F._Monteiro%2C_1882_%28litografia%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Angelo Agostini"
+ },
  "Q8963940": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurent-germ%C3%A1n_hern%C3%A1ndez.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Laurent-germ%C3%A1n_hern%C3%A1ndez.jpg",
@@ -17658,6 +17778,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_du_peintre_japonais_Kan%C5%8D_Tanny%C5%AB.jpg",
   "image_license": "public_domain",
   "image_credit": "Kon Midori"
+ },
+ "Q9629925": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auto-retrato_de_Arnaud_Julien_Palli%C3%A8re.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Auto-retrato_de_Arnaud_Julien_Palli%C3%A8re.png",
+  "image_license": "public_domain",
+  "image_credit": "Arnaud Pallière"
  },
  "Q963010": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maestro_del_1419%2C_san_giuliano_in_trono.jpg?width=500",
