@@ -42,6 +42,12 @@
   "image_license": "public_domain",
   "image_credit": "Friedrich Carl Gröger"
  },
+ "Q10264852": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Delfim_da_Camara_%28cropped%29.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Delfim_da_Camara_%28cropped%29.png",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q10269292": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_D%C3%A9cio_Villares.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_D%C3%A9cio_Villares.jpg",
@@ -86,6 +92,12 @@
   "image_credit": "Manuelvbotelho",
   "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "Q10293097": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dallara.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Dallara.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Silva, M. Nogueira da, 1880-"
+ },
  "Q10306860": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jesuino-carmelo.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Jesuino-carmelo.jpg",
@@ -98,6 +110,12 @@
   "image_license": "cc_by_sa",
   "image_credit": "Manuelvbotelho",
   "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Q10312266": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Jo%C3%A3o_Tim%C3%B3teo_da_Costa.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Jo%C3%A3o_Tim%C3%B3teo_da_Costa.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q10319937": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lourdes_Castro_08-07-2015_IMG_6486.JPG?width=500",
@@ -129,6 +147,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Facchinetti.jpg",
   "image_license": "public_domain",
   "image_credit": "Unknown author"
+ },
+ "Q10347301": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Alexandrino_-_Auto-retrato.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Pedro_Alexandrino_-_Auto-retrato.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Pedro Alexandrino Borges"
  },
  "Q1037081": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Bille_1815-1898_by_August_Birch.jpg?width=500",
@@ -3194,6 +3218,18 @@
   "image_credit": "Brooklyn Museum",
   "image_license_url": "https://creativecommons.org/licenses/by/4.0"
  },
+ "Q16489198": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augusto_Ballerini.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Augusto_Ballerini.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
+ "Q16494124": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato_de_Ars%C3%AAnio_Cintra_da_Silva.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_Ars%C3%AAnio_Cintra_da_Silva.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown (19th century)"
+ },
  "Q16494471": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_timotheo.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Arthur_timotheo.jpg",
@@ -3882,6 +3918,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Cecilio_Pizarro%2C_Juan_Laurent_%28cropped%29.JPG",
   "image_license": "public_domain",
   "image_credit": "Jean Laurent"
+ },
+ "Q1802941": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manuel_Antonio_Caro.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Manuel_Antonio_Caro.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Correo de la Exposición"
  },
  "Q1803038": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henrik_Olrik_by_Henneberg.jpg?width=500",
@@ -5224,6 +5266,12 @@
   "image_license": "cc0",
   "image_credit": "Henri ter Hall"
  },
+ "Q2054418": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael_barradas.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Rafael_barradas.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q2055376": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1800_circa_Friedrich_Georg_Weitsch_oil_on_canvas_Bildnis_des_Pascha_Johann_Friedrich_Weitsch_mit_Zeichenmappe_und_Kneifer.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:1800_circa_Friedrich_Georg_Weitsch_oil_on_canvas_Bildnis_des_Pascha_Johann_Friedrich_Weitsch_mit_Zeichenmappe_und_Kneifer.jpg",
@@ -5737,6 +5785,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Havell_Junior_1845.png",
   "image_license": "public_domain",
   "image_credit": "George Alfred Williams"
+ },
+ "Q216342": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_de_Fiori_-_M%C3%A4dchenbildnis.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_de_Fiori_-_M%C3%A4dchenbildnis.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Ernesto de Fiori (1884-1945) / Photographer not credited"
  },
  "Q216406": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Hollyer_portrait_of_Edward_Burne-Jones_c1882.jpg?width=500",
@@ -6725,6 +6779,12 @@
   "image_license": "public_domain",
   "image_credit": "Hendrik van de Sande Bakhuyzen"
  },
+ "Q24965": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/RAWSON_IMAGENES_001.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:RAWSON_IMAGENES_001.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Mariano Espina Rawson"
+ },
  "Q2500931": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Neuhuys.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Albert_Neuhuys.jpg",
@@ -7184,6 +7244,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:De_Gooische_schilder_Frans_Smissaert%2C_1932.jpg",
   "image_license": "public_domain",
   "image_credit": "Unknown photographer"
+ },
+ "Q2640681": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fotograf%C3%ADa_de_Alejandro_Cicarelli.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Fotograf%C3%ADa_de_Alejandro_Cicarelli.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q264193": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri_de_Toulouse-Lautrec_-_Portrait_de_%C3%89mile_Bernard.jpg?width=500",
@@ -7876,6 +7942,12 @@
   "image_license": "public_domain",
   "image_credit": "Didier Descouens"
  },
+ "Q28543079": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos_Alberto_Castellanos_-_autorretrato.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Carlos_Alberto_Castellanos_-_autorretrato.jpg",
+  "image_license": "cc0",
+  "image_credit": "Carlos Alberto Castellanos"
+ },
  "Q2856592": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Collectie_NMvWereldculturen%2C_RV-5030-1%2C_Olieverfschildering%2C_%27Een_olieverfportret_van_de_schilder_A.A.J._Payen%27%2C_Raden_Saleh%2C_1847.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Collectie_NMvWereldculturen%2C_RV-5030-1%2C_Olieverfschildering%2C_%27Een_olieverfportret_van_de_schilder_A.A.J._Payen%27%2C_Raden_Saleh%2C_1847.jpg",
@@ -7953,6 +8025,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Luna_1899.png",
   "image_license": "public_domain",
   "image_credit": "Unknown authorUnknown author"
+ },
+ "Q2891388": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giudici-Selfportrait.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Giudici-Selfportrait.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Reinaldo Giudici (1853-1921)"
  },
  "Q289441": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Hendrik_Breitner_-_photo_02.jpg?width=500",
@@ -8201,6 +8279,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg",
   "image_license": "public_domain",
   "image_credit": "El Greco"
+ },
+ "Q30127483": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/A._SOUZA_LOBO_%28cropped%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:A._SOUZA_LOBO_%28cropped%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q3013946": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Dezeuze_%281995%29.png?width=500",
@@ -11887,6 +11971,12 @@
   "image_license": "public_domain",
   "image_credit": "Robert Cooke"
  },
+ "Q46256915": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael_Frederico_-_Auto-retrato.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Rafael_Frederico_-_Auto-retrato.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Rafael Frederico"
+ },
  "Q463411": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/VanDoesburgMondriaanHoch1924.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:VanDoesburgMondriaanHoch1924.jpg",
@@ -12336,6 +12426,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Marcus_Tuscher.jpg",
   "image_license": "public_domain",
   "image_credit": "Carl Marcus Tuscher"
+ },
+ "Q4802464": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pancho_Fierro.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Pancho_Fierro.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Estudio Courret Hermanos This image was scanned by Miguel Alan Córdova Silva (user MiguelAlanCS ). Other scanned image see here"
  },
  "Q4802575": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Self_portrait%2C_by_Ary_de_Vois.jpg?width=500",
@@ -13171,6 +13267,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Gerard_de_Lairesse_MET_rl1975.1.140.R.jpg",
   "image_license": "cc0",
   "image_credit": "Rembrandt"
+ },
+ "Q5340778": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/EduardoSivori001.JPG?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:EduardoSivori001.JPG",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q5341386": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Weie-Selfportrait.jpg?width=500",
@@ -14093,6 +14195,12 @@
   "image_license": "public_domain",
   "image_credit": "Luca Signorelli"
  },
+ "Q5667743": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlfredoGuttero.JPG?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:AlfredoGuttero.JPG",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q566797": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ETH-BIB_Cuno_Amiet_Portraitfoto_Com_M01-0004-0013.tif?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:ETH-BIB_Cuno_Amiet_Portraitfoto_Com_M01-0004-0013.tif",
@@ -14111,6 +14219,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_Self-portrait_ca_1475.jpg",
   "image_license": "public_domain",
   "image_credit": "Sandro Botticelli"
+ },
+ "Q5671458": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%9Altimo_retrato_del_pintor_Amadeo_Gras_%28cropped%29.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:%C3%9Altimo_retrato_del_pintor_Amadeo_Gras_%28cropped%29.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q5676020": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Autorretrato_de_Andr%C3%A9s_Parlad%C3%A9_y_Heredia_%28Museo_de_Bellas_Artes_de_Sevilla%29.jpg?width=500",
@@ -15033,6 +15147,12 @@
   "image_license": "public_domain",
   "image_credit": "«B. y N.». (magazine Blanco y Negro) Unknown authorUnknown authorhttps://arch…"
  },
+ "Q6173611": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Angel-Della-Valle2.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Angel-Della-Valle2.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Ángel della Valle"
+ },
  "Q6176002": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Artist_Jeffrey_Gibson.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Artist_Jeffrey_Gibson.jpg",
@@ -15665,6 +15785,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Dutch_and_English_fleets_meet_on_the_way_to_Boulogne_-_Het_treffen_tussen_de_Hollandse_en_de_Engelse_vloot_tijdens_de_tocht_van_de_Hollandse_flottille_naar_Boulogne%2C_1805_%28Martinus_Schouman%2C_1806%29.jpg",
   "image_license": "public_domain",
   "image_credit": "Martinus Schouman"
+ },
+ "Q6777801": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MartinMalharro.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:MartinMalharro.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q6780882": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary-vaux-walcott.jpg?width=500",
@@ -17225,6 +17351,12 @@
   "image_license": "public_domain",
   "image_credit": "Rudolf Lehmann"
  },
+ "Q8777378": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernesto_Laroche.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Ernesto_Laroche.jpg",
+  "image_license": "public_domain",
+  "image_credit": "William Belmont Parker"
+ },
  "Q878197": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wilhelm_von_Kobell_Selfportrait.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Wilhelm_von_Kobell_Selfportrait.jpg",
@@ -17339,6 +17471,12 @@
   "image_license": "public_domain",
   "image_credit": "Juan Antonio Benlliure"
  },
+ "Q9015711": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%C3%B3n_Pallieri.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Pallieri.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q9025088": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Luis_Ferrant_y_Llaus%C3%A1s_by_Alejandro_Ferrant_y_Fischermans.JPG?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Luis_Ferrant_y_Llaus%C3%A1s_by_Alejandro_Ferrant_y_Fischermans.JPG",
@@ -17381,11 +17519,23 @@
   "image_license": "public_domain",
   "image_credit": "Federico de Madrazo y Kuntz"
  },
+ "Q9065048": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pio_collivadino_photo.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Pio_collivadino_photo.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q9068949": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ricardo_Balaca_y_Canseco_%281852-1903%29.JPG?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Ricardo_Balaca_y_Canseco_%281852-1903%29.JPG",
   "image_license": "public_domain",
   "image_credit": "Arturo Carretero"
+ },
+ "Q9086602": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Te%C3%B3filo_Castillo.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Te%C3%B3filo_Castillo.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Teófilo Castillo, Autorretrato, c. 1910"
  },
  "Q9093263": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vicente_Cutanda_Autorretrato.jpg?width=500",
