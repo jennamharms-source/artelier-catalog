@@ -2848,5 +2848,17 @@
   "museum": "Russian Museum",
   "gallery": "Russian Museum",
   "added": "2026-12-22"
+ },
+ {
+  "shard": "pushkin-0000",
+  "museum": "Pushkin Museum of Fine Arts",
+  "gallery": "Pushkin Museum of Fine Arts",
+  "added": "2026-12-23"
+ },
+ {
+  "shard": "speed-0000",
+  "museum": "Speed Art Museum",
+  "gallery": "Speed Art Museum",
+  "added": "2026-12-23"
  }
 ]
