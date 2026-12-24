@@ -12379,6 +12379,12 @@
   "image_license": "public_domain",
   "image_credit": "Giorgio Vasari"
  },
+ "Q4776401": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Alice.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Alice.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q47812": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bertel_Thorvaldsen_portrait.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Bertel_Thorvaldsen_portrait.jpg",
@@ -14237,6 +14243,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_049_detail_possible_self-portrait.jpg",
   "image_license": "public_domain",
   "image_credit": "Andrea Mantegna"
+ },
+ "Q568398": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Schiaffino.JPG?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Schiaffino.JPG",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q568575": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_Jan_Frans_van_Bloemen%2C_RP-T-1966-51.jpg?width=500",

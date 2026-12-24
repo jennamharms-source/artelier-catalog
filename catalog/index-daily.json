@@ -3974,5 +3974,37 @@
    "image_license": "public_domain",
    "image_credit": "Reinaldo Giudici (1853-1921)"
   }
+ },
+ {
+  "shard": "alice-0000",
+  "artist": "Antonio Alice",
+  "qid": "Q4776401",
+  "added": "2026-12-24",
+  "birth_year": 1886,
+  "death_year": 1943,
+  "nationality": "Argentina",
+  "description": "Argentine painter (1886-1943)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Alice.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Antonio_Alice.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "schiaffino-0000",
+  "artist": "Eduardo Schiaffino",
+  "qid": "Q568398",
+  "added": "2026-12-24",
+  "birth_year": 1858,
+  "death_year": 1935,
+  "nationality": "Argentina",
+  "description": "Argentine art historian (1858-1935)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eduardo_Schiaffino.JPG?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Eduardo_Schiaffino.JPG",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
  }
 ]
