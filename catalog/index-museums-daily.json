@@ -2860,5 +2860,17 @@
   "museum": "Speed Art Museum",
   "gallery": "Speed Art Museum",
   "added": "2026-12-23"
+ },
+ {
+  "shard": "chrysler-0000",
+  "museum": "Chrysler Museum of Art",
+  "gallery": "Chrysler Museum of Art",
+  "added": "2026-12-24"
+ },
+ {
+  "shard": "dallas-0000",
+  "museum": "Dallas Museum of Art",
+  "gallery": "Dallas Museum of Art",
+  "added": "2026-12-24"
  }
 ]
