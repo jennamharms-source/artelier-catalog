@@ -2151,6 +2151,12 @@
   "image_license": "public_domain",
   "image_credit": "Unknown author"
  },
+ "Q1388840": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Sadeler_%28I%29_-_Portrait_of_Joris_Hoefnagel.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Jan_Sadeler_%28I%29_-_Portrait_of_Joris_Hoefnagel.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Jan Sadeler"
+ },
  "Q1388937": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/1948%E5%B9%B4%E7%9A%84%E9%BB%84%E6%B0%B8%E7%8E%89.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:1948%E5%B9%B4%E7%9A%84%E9%BB%84%E6%B0%B8%E7%8E%89.jpg",
@@ -15522,6 +15528,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Richard_Collin_-_Portrait_of_Artus_Quellinus_the_Elder.jpg",
   "image_license": "public_domain",
   "image_credit": "Richard Collin / After Erasmus Quellinus II"
+ },
+ "Q652305": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz_Rugendas.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Rugendas.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Franz Hanfstaengl"
  },
  "Q6525806": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard_Wells_Volk_%281828%E2%80%931895%29.png?width=500",

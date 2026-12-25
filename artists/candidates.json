@@ -1932,7 +1932,7 @@
     "total": 288
    },
    "artelier_works": 1,
-   "artelier_checked": "2026-12-09"
+   "artelier_checked": "2026-12-25"
   },
   {
    "qid": "Q214905",
@@ -12403,7 +12403,9 @@
     "print": 52,
     "drawing": 21,
     "total": 92
-   }
+   },
+   "artelier_works": 3,
+   "artelier_checked": "2026-12-25"
   },
   {
    "qid": "Q705079",

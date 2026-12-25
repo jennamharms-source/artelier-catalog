@@ -4006,5 +4006,54 @@
    "image_license": "public_domain",
    "image_credit": "Unknown author"
   }
+ },
+ {
+  "shard": "rugendas-0000",
+  "artist": "Johann Moritz Rugendas",
+  "qid": "Q652305",
+  "added": "2026-12-25",
+  "birth_year": 1802,
+  "death_year": 1858,
+  "nationality": "Kingdom of Bavaria",
+  "description": "German painter (1802–1858)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moritz_Rugendas.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Moritz_Rugendas.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Franz Hanfstaengl"
+  }
+ },
+ {
+  "shard": "hoefnagel-0000",
+  "artist": "Joris Hoefnagel",
+  "qid": "Q1388840",
+  "added": "2026-12-25",
+  "birth_year": 1542,
+  "death_year": 1601,
+  "nationality": "Habsburg Netherlands",
+  "description": "Flemish painter, printmaker, miniaturist and draftsman",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jan_Sadeler_%28I%29_-_Portrait_of_Joris_Hoefnagel.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Jan_Sadeler_%28I%29_-_Portrait_of_Joris_Hoefnagel.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Jan Sadeler"
+  }
+ },
+ {
+  "shard": "juliamargaretcameron-0000",
+  "artist": "Julia Margaret Cameron",
+  "qid": "Q230120",
+  "added": "2026-12-25",
+  "birth_year": 1815,
+  "death_year": 1879,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "art_movement": "pictorialism",
+  "description": "British photographer (1815–1879)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Julia_Margaret_Cameron_MET_DP114480_%28cropped%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Julia_Margaret_Cameron_MET_DP114480_%28cropped%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Henry Herschel Hay Cameron"
+  }
  }
 ]
