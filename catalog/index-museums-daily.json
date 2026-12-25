@@ -2920,5 +2920,11 @@
   "museum": "Louvre Museum",
   "gallery": "Louvre Museum",
   "added": "2026-12-25"
+ },
+ {
+  "shard": "vaticanrooms-0000",
+  "museum": "Vatican Museums",
+  "gallery": "Vatican Museums",
+  "added": "2026-12-25"
  }
 ]
