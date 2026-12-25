@@ -2902,5 +2902,17 @@
   "museum": "The Metropolitan Museum of Art",
   "gallery": "The Metropolitan Museum of Art",
   "added": "2026-12-24"
+ },
+ {
+  "shard": "nortonsimon-0000",
+  "museum": "Norton Simon Museum",
+  "gallery": "Norton Simon Museum",
+  "added": "2026-12-25"
+ },
+ {
+  "shard": "high-0000",
+  "museum": "High Museum of Art",
+  "gallery": "High Museum of Art",
+  "added": "2026-12-25"
  }
 ]
