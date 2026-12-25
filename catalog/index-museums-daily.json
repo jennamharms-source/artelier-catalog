@@ -2914,5 +2914,11 @@
   "museum": "High Museum of Art",
   "gallery": "High Museum of Art",
   "added": "2026-12-25"
+ },
+ {
+  "shard": "louvrerooms-0000",
+  "museum": "Louvre Museum",
+  "gallery": "Louvre Museum",
+  "added": "2026-12-25"
  }
 ]
