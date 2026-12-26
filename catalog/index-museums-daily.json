@@ -2926,5 +2926,17 @@
   "museum": "Vatican Museums",
   "gallery": "Vatican Museums",
   "added": "2026-12-25"
+ },
+ {
+  "shard": "carnegie-0000",
+  "museum": "Carnegie Museum of Art",
+  "gallery": "Carnegie Museum of Art",
+  "added": "2026-12-26"
+ },
+ {
+  "shard": "denver-0000",
+  "museum": "Denver Art Museum",
+  "gallery": "Denver Art Museum",
+  "added": "2026-12-26"
  }
 ]
