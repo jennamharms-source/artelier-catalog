@@ -2481,8 +2481,8 @@
     "drawing": 6,
     "total": 251
    },
-   "artelier_works": 5,
-   "artelier_checked": "2026-11-15"
+   "artelier_works": 7,
+   "artelier_checked": "2026-12-26"
   },
   {
    "qid": "Q346808",
@@ -11601,7 +11601,9 @@
     "print": 0,
     "drawing": 17,
     "total": 96
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2026-12-26"
   },
   {
    "qid": "Q1378723",

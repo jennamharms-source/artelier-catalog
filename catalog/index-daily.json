@@ -4055,5 +4055,56 @@
    "image_license": "public_domain",
    "image_credit": "Henry Herschel Hay Cameron"
   }
+ },
+ {
+  "shard": "beham-0000",
+  "artist": "Sebald Beham",
+  "qid": "Q507825",
+  "added": "2026-12-26",
+  "birth_year": 1500,
+  "death_year": 1550,
+  "nationality": "Germany",
+  "art_movement": "German Renaissance",
+  "description": "German artist (1500-1550)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Sebald_Beham.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sebald_Beham.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Scan by Nick Michael"
+  }
+ },
+ {
+  "shard": "shevchenko-0000",
+  "artist": "Taras Shevchenko",
+  "qid": "Q134958",
+  "added": "2026-12-26",
+  "birth_year": 1814,
+  "death_year": 1861,
+  "nationality": "Ukraine",
+  "art_movement": "Romanticism",
+  "description": "Ukrainian poet and artist (1814–1861)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A2._%D0%93._%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE._%D0%9A%D0%B2%D1%96%D1%82%D0%B5%D0%BD%D1%8C_1859.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:%D0%A2._%D0%93._%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE._%D0%9A%D0%B2%D1%96%D1%82%D0%B5%D0%BD%D1%8C_1859.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Andrey Denyer"
+  }
+ },
+ {
+  "shard": "demorgan-0000",
+  "artist": "Evelyn De Morgan",
+  "qid": "Q235903",
+  "added": "2026-12-26",
+  "birth_year": 1855,
+  "death_year": 1919,
+  "nationality": "United Kingdom of Great Britain and Ireland",
+  "art_movement": "Pre-Raphaelite Brotherhood",
+  "description": "English Pre-Raphaelite painter (1855–1919)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Evelyndemorgan.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Evelyndemorgan.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
  }
 ]
