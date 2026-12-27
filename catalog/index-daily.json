@@ -4106,5 +4106,55 @@
    "image_license": "public_domain",
    "image_credit": "Unknown author"
   }
+ },
+ {
+  "shard": "kasebier-0000",
+  "artist": "Gertrude Käsebier",
+  "qid": "Q271918",
+  "added": "2026-12-27",
+  "birth_year": 1852,
+  "death_year": 1934,
+  "nationality": "United States",
+  "art_movement": "pictorialism",
+  "description": "American photographer (1852-1934)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gertrude_Kasebier-Portrait.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Gertrude_Kasebier-Portrait.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Gertrude Käsebier"
+  }
+ },
+ {
+  "shard": "buhot-0000",
+  "artist": "Félix Hilaire Buhot",
+  "qid": "Q1479447",
+  "added": "2026-12-27",
+  "birth_year": 1847,
+  "death_year": 1898,
+  "nationality": "France",
+  "description": "French painter (1847-1898)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Felix_Buhot01.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Felix_Buhot01.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Loÿs Delteil"
+  }
+ },
+ {
+  "shard": "rudolfswoboda-0000",
+  "artist": "Rudolf Swoboda the Younger",
+  "qid": "Q872914",
+  "added": "2026-12-27",
+  "birth_year": 1859,
+  "death_year": 1914,
+  "nationality": "Austrian Empire",
+  "art_movement": "Orientalism",
+  "description": "Austrian artist (1859-1914)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudolf-Swoboda%2C-Maler%2C-1859-1914-%28o.-J.%29.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Rudolf-Swoboda%2C-Maler%2C-1859-1914-%28o.-J.%29.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
  }
 ]
