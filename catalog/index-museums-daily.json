@@ -2950,5 +2950,29 @@
   "museum": "North Carolina Museum of Art",
   "gallery": "North Carolina Museum of Art",
   "added": "2026-12-27"
+ },
+ {
+  "shard": "famsf-0000",
+  "museum": "Fine Arts Museums of San Francisco",
+  "gallery": "Fine Arts Museums of San Francisco",
+  "added": "2026-12-29"
+ },
+ {
+  "shard": "legionofhonor-0000",
+  "museum": "Legion of Honor",
+  "gallery": "Legion of Honor",
+  "added": "2026-12-29"
+ },
+ {
+  "shard": "deyoung-0000",
+  "museum": "de Young Museum",
+  "gallery": "de Young Museum",
+  "added": "2026-12-29"
+ },
+ {
+  "shard": "milwaukee-0000",
+  "museum": "Milwaukee Art Museum",
+  "gallery": "Milwaukee Art Museum",
+  "added": "2026-12-29"
  }
 ]
