@@ -7577,6 +7577,12 @@
   "image_license": "public_domain",
   "image_credit": "Jens Juel"
  },
+ "Q273552": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Bracquemond_2.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Marie_Bracquemond_2.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
+ },
  "Q273696": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/IVAM_-_Mona_Hatoum.jpg?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:IVAM_-_Mona_Hatoum.jpg",
@@ -8316,6 +8322,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Daniel_Saint_-_Self-portrait%2C_1817.jpg",
   "image_license": "public_domain",
   "image_credit": "Daniel Saint"
+ },
+ "Q3018099": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/D._Howard_Hitchcock.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:D._Howard_Hitchcock.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Unknown author"
  },
  "Q3023427": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denys_Puech_b_Meurisse_1921.jpg?width=500",

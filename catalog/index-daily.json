@@ -4204,5 +4204,49 @@
    "image_license": "public_domain",
    "image_credit": "Fradelle & Young (printed just beneath the image)"
   }
+ },
+ {
+  "shard": "aldegrever-0000",
+  "artist": "Heinrich Aldegrever",
+  "qid": "Q62514",
+  "added": "2026-12-30",
+  "birth_year": 1502,
+  "death_year": 1558,
+  "nationality": "Germany",
+  "description": "German painter and engraver"
+ },
+ {
+  "shard": "hitchcock-0000",
+  "artist": "D. Howard Hitchcock",
+  "qid": "Q3018099",
+  "added": "2026-12-30",
+  "birth_year": 1861,
+  "death_year": 1943,
+  "nationality": "United States",
+  "art_movement": "Volcano school",
+  "description": "American artist (1861-1943)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/D._Howard_Hitchcock.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:D._Howard_Hitchcock.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
+ },
+ {
+  "shard": "mariebracquemond-0000",
+  "artist": "Marie Bracquemond",
+  "qid": "Q273552",
+  "added": "2026-12-30",
+  "birth_year": 1840,
+  "death_year": 1916,
+  "nationality": "France",
+  "art_movement": "Impressionism",
+  "description": "French painter (1840–1916)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Bracquemond_2.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Marie_Bracquemond_2.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Unknown author"
+  }
  }
 ]
