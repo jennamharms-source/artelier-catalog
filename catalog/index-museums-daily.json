@@ -2980,5 +2980,17 @@
   "museum": "Provence, Basque Country and Mallorca museums (18)",
   "gallery": "Musée Réattu",
   "added": "2026-12-29"
+ },
+ {
+  "shard": "clark-0000",
+  "museum": "Clark Art Institute",
+  "gallery": "Clark Art Institute",
+  "added": "2026-12-30"
+ },
+ {
+  "shard": "sandiego-0000",
+  "museum": "San Diego Museum of Art",
+  "gallery": "San Diego Museum of Art",
+  "added": "2026-12-30"
  }
 ]
