@@ -4248,5 +4248,48 @@
    "image_license": "public_domain",
    "image_credit": "Unknown author"
   }
+ },
+ {
+  "shard": "cabotperry-0000",
+  "artist": "Lilla Cabot Perry",
+  "qid": "Q431705",
+  "added": "2026-12-31",
+  "birth_year": 1848,
+  "death_year": 1933,
+  "nationality": "United States",
+  "art_movement": "Impressionism",
+  "description": "American artist (1848-1933)"
+ },
+ {
+  "shard": "molk-0000",
+  "artist": "Kamal-ol-molk",
+  "qid": "Q1659496",
+  "added": "2026-12-31",
+  "birth_year": 1848,
+  "death_year": 1940,
+  "nationality": "Iran",
+  "description": "Iranian artist (1847–1940)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kamal-ol-molk-2.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Kamal-ol-molk-2.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Kamal-ol-molk"
+  }
+ },
+ {
+  "shard": "celommi-0000",
+  "artist": "Pasquale Celommi",
+  "qid": "Q3897025",
+  "added": "2026-12-31",
+  "birth_year": 1851,
+  "death_year": 1928,
+  "nationality": "Kingdom of Italy",
+  "description": "Italian painter (1851-1928)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pasquale_Celommi.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Pasquale_Celommi.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Roberto Celommi, figlio di Pasquale"
+  }
  }
 ]
