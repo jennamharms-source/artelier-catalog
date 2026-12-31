@@ -2992,5 +2992,17 @@
   "museum": "San Diego Museum of Art",
   "gallery": "San Diego Museum of Art",
   "added": "2026-12-30"
+ },
+ {
+  "shard": "gardner-0000",
+  "museum": "Isabella Stewart Gardner Museum",
+  "gallery": "Isabella Stewart Gardner Museum",
+  "added": "2026-12-31"
+ },
+ {
+  "shard": "hispanicsociety-0000",
+  "museum": "Hispanic Society Museum & Library",
+  "gallery": "Hispanic Society Museum & Library",
+  "added": "2026-12-31"
  }
 ]
