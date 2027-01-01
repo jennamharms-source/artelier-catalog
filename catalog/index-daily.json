@@ -4291,5 +4291,48 @@
    "image_license": "public_domain",
    "image_credit": "Roberto Celommi, figlio di Pasquale"
   }
+ },
+ {
+  "shard": "demontbreton-0000",
+  "artist": "Virginie Demont-Breton",
+  "qid": "Q3560732",
+  "added": "2027-01-01",
+  "birth_year": 1859,
+  "death_year": 1935,
+  "nationality": "France",
+  "art_movement": "Wissant school",
+  "description": "French painter (1859-1935)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginie_Demont-Breton_1883.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Virginie_Demont-Breton_1883.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Charles-Louis Michelez"
+  }
+ },
+ {
+  "shard": "catesby-0000",
+  "artist": "Mark Catesby",
+  "qid": "Q334914",
+  "added": "2027-01-01",
+  "birth_year": 1683,
+  "death_year": 1749,
+  "nationality": "Kingdom of Great Britain",
+  "description": "English naturalist, painter and etcher (1683–1749)"
+ },
+ {
+  "shard": "blache-0000",
+  "artist": "Christian Blache",
+  "qid": "Q5578404",
+  "added": "2027-01-01",
+  "birth_year": 1838,
+  "death_year": 1920,
+  "nationality": "Kingdom of Denmark",
+  "description": "Danish marine painter (1838-1920)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Blache_by_A._Sbracia_e_Co..jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Christian_Blache_by_A._Sbracia_e_Co..jpg",
+   "image_license": "public_domain",
+   "image_credit": "A. Sbracia e Co."
+  }
  }
 ]

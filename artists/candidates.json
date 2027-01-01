@@ -9062,7 +9062,9 @@
     "print": 1,
     "drawing": 0,
     "total": 116
-   }
+   },
+   "artelier_works": 2,
+   "artelier_checked": "2027-01-01"
   },
   {
    "qid": "Q974195",
@@ -11674,7 +11676,9 @@
     "print": 96,
     "drawing": 0,
     "total": 96
-   }
+   },
+   "artelier_works": 0,
+   "artelier_checked": "2027-01-01"
   },
   {
    "qid": "Q5339596",
