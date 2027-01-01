@@ -3004,5 +3004,17 @@
   "museum": "Hispanic Society Museum & Library",
   "gallery": "Hispanic Society Museum & Library",
   "added": "2026-12-31"
+ },
+ {
+  "shard": "phillips-0000",
+  "museum": "The Phillips Collection",
+  "gallery": "The Phillips Collection",
+  "added": "2027-01-01"
+ },
+ {
+  "shard": "newbritain-0000",
+  "museum": "New Britain Museum of American Art",
+  "gallery": "New Britain Museum of American Art",
+  "added": "2027-01-01"
  }
 ]
