@@ -3016,5 +3016,17 @@
   "museum": "New Britain Museum of American Art",
   "gallery": "New Britain Museum of American Art",
   "added": "2027-01-01"
+ },
+ {
+  "shard": "worcester-0000",
+  "museum": "Worcester Art Museum",
+  "gallery": "Worcester Art Museum",
+  "added": "2027-01-02"
+ },
+ {
+  "shard": "crystalbridges-0000",
+  "museum": "Crystal Bridges Museum of American Art",
+  "gallery": "Crystal Bridges Museum of American Art",
+  "added": "2027-01-02"
  }
 ]
