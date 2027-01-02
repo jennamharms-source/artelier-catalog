@@ -13096,7 +13096,9 @@
     "print": 0,
     "drawing": 83,
     "total": 88
-   }
+   },
+   "artelier_works": 2,
+   "artelier_checked": "2027-01-02"
   },
   {
    "qid": "Q367865",
@@ -25269,7 +25271,7 @@
     "total": 52
    },
    "artelier_works": 1,
-   "artelier_checked": "2026-12-14",
+   "artelier_checked": "2027-01-02",
    "commons_clean": 52,
    "commons_checked": "2026-12-14"
   },

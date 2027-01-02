@@ -10457,6 +10457,12 @@
   "image_license": "public_domain",
   "image_credit": "Anonymus; Anoniem"
  },
+ "Q3609561": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helen_Hyde.jpg?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Helen_Hyde.jpg",
+  "image_license": "public_domain",
+  "image_credit": "Helen Hyde"
+ },
  "Q3609923": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandro_cesati%2C_didone%2C_regina_di_cartagine%2C_1550_circa.JPG?width=500",
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Alessandro_cesati%2C_didone%2C_regina_di_cartagine%2C_1550_circa.JPG",
@@ -10505,6 +10511,12 @@
   "image_source_url": "https://commons.wikimedia.org/wiki/File:Self_portrait%2C_by_Christoffer_Wilhelm_Eckersberg.jpg",
   "image_license": "public_domain",
   "image_credit": "Christoffer Wilhelm Eckersberg"
+ },
+ "Q363968": {
+  "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_Ludvig_Dardel_-_from_Svenskt_Portr%C3%A4ttgalleri_II.png?width=500",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Fritz_Ludvig_Dardel_-_from_Svenskt_Portr%C3%A4ttgalleri_II.png",
+  "image_license": "public_domain",
+  "image_credit": "Scanned by user AlphaZeta, photographer unknown"
  },
  "Q364139": {
   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Adriaen_Brouwer_by_Anthony_van_Dyck.jpg?width=500",

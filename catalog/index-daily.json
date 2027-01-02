@@ -4334,5 +4334,54 @@
    "image_license": "public_domain",
    "image_credit": "A. Sbracia e Co."
   }
+ },
+ {
+  "shard": "hyde-0000",
+  "artist": "Helen Hyde",
+  "qid": "Q3609561",
+  "added": "2027-01-02",
+  "birth_year": 1868,
+  "death_year": 1919,
+  "nationality": "United States",
+  "art_movement": "Japonisme",
+  "description": "American artist (1868-1919)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Helen_Hyde.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Helen_Hyde.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Helen Hyde"
+  }
+ },
+ {
+  "shard": "raimondi-0000",
+  "artist": "Marcantonio Raimondi",
+  "qid": "Q728375",
+  "added": "2027-01-02",
+  "birth_year": 1480,
+  "death_year": 1534,
+  "nationality": "Italy",
+  "description": "16th-century Italian engraver and printmaker (1480–1534)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/125_le_vite%2C_marcantonio_bolognese.jpg?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:125_le_vite%2C_marcantonio_bolognese.jpg",
+   "image_license": "public_domain",
+   "image_credit": "Giorgio Vasari"
+  }
+ },
+ {
+  "shard": "dardel-0000",
+  "artist": "Fritz von Dardel",
+  "qid": "Q363968",
+  "added": "2027-01-02",
+  "birth_year": 1817,
+  "death_year": 1901,
+  "nationality": "Sweden",
+  "description": "Swedish artist (1817–1901)",
+  "portrait": {
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fritz_Ludvig_Dardel_-_from_Svenskt_Portr%C3%A4ttgalleri_II.png?width=500",
+   "image_source_url": "https://commons.wikimedia.org/wiki/File:Fritz_Ludvig_Dardel_-_from_Svenskt_Portr%C3%A4ttgalleri_II.png",
+   "image_license": "public_domain",
+   "image_credit": "Scanned by user AlphaZeta, photographer unknown"
+  }
  }
 ]
